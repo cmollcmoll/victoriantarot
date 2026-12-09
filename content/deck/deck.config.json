@@ -1,11 +1,11 @@
 {
   "id": "late-victorian",
   "name": {
-    "ru": "Позднее викторианское Таро",
+    "ru": "Позднее викторианское таро",
     "en": "Late Victorian Tarot"
   },
   "author": "Marina Anders",
-  "copyright": "© Marina Anders. All rights reserved.",
+  "copyright": "MagicApps. All rights reserved.",
   "version": "0.3.0",
   "count": 78,
   "back": "assets/deck/cover.jpg",
