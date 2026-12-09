@@ -1,5 +1,5 @@
 {
-  "daily": "Daily Card",
+  "daily": "Card of the Day",
   "spreads": "Spreads",
   "history": "History",
   "profile": "Profile",
@@ -50,5 +50,11 @@
   "storageError": "Local storage unavailable. Data may not persist.",
   "newSpread": "New spread",
   "position": "Position",
-  "locked": "Available in Premium"
+  "locked": "Available in Premium",
+  "relationships": "Relationships",
+  "work": "Work",
+  "relationshipsDesc": "Three cards explore reciprocity, needs, and a considerate next step.",
+  "workDesc": "Three cards explore your resources, current focus, and a practical next step.",
+  "combination": "How the cards work together",
+  "combinationIntro": "Read the three positions as one story: the first sets context, the second shows the dynamic, and the third suggests a direction to consider. This is not a prediction; the choice remains yours."
 }
