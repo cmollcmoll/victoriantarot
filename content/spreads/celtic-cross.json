@@ -1,0 +1,98 @@
+{
+  "id": "celtic-cross",
+  "name": {
+    "ru": "Кельтский крест",
+    "en": "Celtic Cross"
+  },
+  "description": {
+    "ru": "Десять позиций для исследования ситуации.",
+    "en": "Ten positions for exploring a situation."
+  },
+  "count": 10,
+  "premium": true,
+  "positions": [
+    {
+      "id": "p1",
+      "name": {
+        "ru": "Ситуация",
+        "en": "Situation"
+      }
+    },
+    {
+      "id": "p2",
+      "name": {
+        "ru": "Вызов",
+        "en": "Challenge"
+      }
+    },
+    {
+      "id": "p3",
+      "name": {
+        "ru": "Основа",
+        "en": "Foundation"
+      }
+    },
+    {
+      "id": "p4",
+      "name": {
+        "ru": "Прошлое",
+        "en": "Past"
+      }
+    },
+    {
+      "id": "p5",
+      "name": {
+        "ru": "Цель",
+        "en": "Aim"
+      }
+    },
+    {
+      "id": "p6",
+      "name": {
+        "ru": "Возможность",
+        "en": "Possibility"
+      }
+    },
+    {
+      "id": "p7",
+      "name": {
+        "ru": "Ваш взгляд",
+        "en": "Your perspective"
+      }
+    },
+    {
+      "id": "p8",
+      "name": {
+        "ru": "Окружение",
+        "en": "Environment"
+      }
+    },
+    {
+      "id": "p9",
+      "name": {
+        "ru": "Надежды и опасения",
+        "en": "Hopes and fears"
+      }
+    },
+    {
+      "id": "p10",
+      "name": {
+        "ru": "Итог для размышления",
+        "en": "Reflection"
+      }
+    }
+  ],
+  "interpretations": "content/interpretations/spreads.json",
+  "order": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "p9",
+    "p10"
+  ]
+}

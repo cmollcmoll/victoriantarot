@@ -1,0 +1,42 @@
+{
+  "id": "three-cards",
+  "name": {
+    "ru": "Три карты",
+    "en": "Three cards"
+  },
+  "description": {
+    "ru": "Три перспективы для размышления.",
+    "en": "Three perspectives for reflection."
+  },
+  "count": 3,
+  "premium": false,
+  "positions": [
+    {
+      "id": "p1",
+      "name": {
+        "ru": "Прошлое",
+        "en": "Past"
+      }
+    },
+    {
+      "id": "p2",
+      "name": {
+        "ru": "Настоящее",
+        "en": "Present"
+      }
+    },
+    {
+      "id": "p3",
+      "name": {
+        "ru": "Будущее как возможность",
+        "en": "Future as possibility"
+      }
+    }
+  ],
+  "interpretations": "content/interpretations/spreads.json",
+  "order": [
+    "p1",
+    "p2",
+    "p3"
+  ]
+}

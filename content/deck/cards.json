@@ -1,0 +1,860 @@
+[
+  {
+    "id": "major-00",
+    "name": {
+      "ru": "Шут",
+      "en": "The Fool"
+    },
+    "number": 0,
+    "category": "major",
+    "rank": 0,
+    "image": "assets/deck/cards/major-00.jpg"
+  },
+  {
+    "id": "major-01",
+    "name": {
+      "ru": "Маг",
+      "en": "The Magician"
+    },
+    "number": 1,
+    "category": "major",
+    "rank": 1,
+    "image": "assets/deck/cards/major-01.jpg"
+  },
+  {
+    "id": "major-02",
+    "name": {
+      "ru": "Верховная Жрица",
+      "en": "The High Priestess"
+    },
+    "number": 2,
+    "category": "major",
+    "rank": 2,
+    "image": "assets/deck/cards/major-02.jpg"
+  },
+  {
+    "id": "major-03",
+    "name": {
+      "ru": "Императрица",
+      "en": "The Empress"
+    },
+    "number": 3,
+    "category": "major",
+    "rank": 3,
+    "image": "assets/deck/cards/major-03.jpg"
+  },
+  {
+    "id": "major-04",
+    "name": {
+      "ru": "Император",
+      "en": "The Emperor"
+    },
+    "number": 4,
+    "category": "major",
+    "rank": 4,
+    "image": "assets/deck/cards/major-04.jpg"
+  },
+  {
+    "id": "major-05",
+    "name": {
+      "ru": "Иерофант",
+      "en": "The Hierophant"
+    },
+    "number": 5,
+    "category": "major",
+    "rank": 5,
+    "image": "assets/deck/cards/major-05.jpg"
+  },
+  {
+    "id": "major-06",
+    "name": {
+      "ru": "Влюблённые",
+      "en": "The Lovers"
+    },
+    "number": 6,
+    "category": "major",
+    "rank": 6,
+    "image": "assets/deck/cards/major-06.jpg"
+  },
+  {
+    "id": "major-07",
+    "name": {
+      "ru": "Колесница",
+      "en": "The Chariot"
+    },
+    "number": 7,
+    "category": "major",
+    "rank": 7,
+    "image": "assets/deck/cards/major-07.jpg"
+  },
+  {
+    "id": "major-08",
+    "name": {
+      "ru": "Сила",
+      "en": "Strength"
+    },
+    "number": 8,
+    "category": "major",
+    "rank": 8,
+    "image": "assets/deck/cards/major-08.jpg"
+  },
+  {
+    "id": "major-09",
+    "name": {
+      "ru": "Отшельник",
+      "en": "The Hermit"
+    },
+    "number": 9,
+    "category": "major",
+    "rank": 9,
+    "image": "assets/deck/cards/major-09.jpg"
+  },
+  {
+    "id": "major-10",
+    "name": {
+      "ru": "Колесо Фортуны",
+      "en": "Wheel of Fortune"
+    },
+    "number": 10,
+    "category": "major",
+    "rank": 10,
+    "image": "assets/deck/cards/major-10.jpg"
+  },
+  {
+    "id": "major-11",
+    "name": {
+      "ru": "Справедливость",
+      "en": "Justice"
+    },
+    "number": 11,
+    "category": "major",
+    "rank": 11,
+    "image": "assets/deck/cards/major-11.jpg"
+  },
+  {
+    "id": "major-12",
+    "name": {
+      "ru": "Повешенный",
+      "en": "The Hanged Man"
+    },
+    "number": 12,
+    "category": "major",
+    "rank": 12,
+    "image": "assets/deck/cards/major-12.jpg"
+  },
+  {
+    "id": "major-13",
+    "name": {
+      "ru": "Смерть",
+      "en": "Death"
+    },
+    "number": 13,
+    "category": "major",
+    "rank": 13,
+    "image": "assets/deck/cards/major-13.jpg"
+  },
+  {
+    "id": "major-14",
+    "name": {
+      "ru": "Умеренность",
+      "en": "Temperance"
+    },
+    "number": 14,
+    "category": "major",
+    "rank": 14,
+    "image": "assets/deck/cards/major-14.jpg"
+  },
+  {
+    "id": "major-15",
+    "name": {
+      "ru": "Дьявол",
+      "en": "The Devil"
+    },
+    "number": 15,
+    "category": "major",
+    "rank": 15,
+    "image": "assets/deck/cards/major-15.jpg"
+  },
+  {
+    "id": "major-16",
+    "name": {
+      "ru": "Башня",
+      "en": "The Tower"
+    },
+    "number": 16,
+    "category": "major",
+    "rank": 16,
+    "image": "assets/deck/cards/major-16.jpg"
+  },
+  {
+    "id": "major-17",
+    "name": {
+      "ru": "Звезда",
+      "en": "The Star"
+    },
+    "number": 17,
+    "category": "major",
+    "rank": 17,
+    "image": "assets/deck/cards/major-17.jpg"
+  },
+  {
+    "id": "major-18",
+    "name": {
+      "ru": "Луна",
+      "en": "The Moon"
+    },
+    "number": 18,
+    "category": "major",
+    "rank": 18,
+    "image": "assets/deck/cards/major-18.jpg"
+  },
+  {
+    "id": "major-19",
+    "name": {
+      "ru": "Солнце",
+      "en": "The Sun"
+    },
+    "number": 19,
+    "category": "major",
+    "rank": 19,
+    "image": "assets/deck/cards/major-19.jpg"
+  },
+  {
+    "id": "major-20",
+    "name": {
+      "ru": "Суд",
+      "en": "Judgement"
+    },
+    "number": 20,
+    "category": "major",
+    "rank": 20,
+    "image": "assets/deck/cards/major-20.jpg"
+  },
+  {
+    "id": "major-21",
+    "name": {
+      "ru": "Мир",
+      "en": "The World"
+    },
+    "number": 21,
+    "category": "major",
+    "rank": 21,
+    "image": "assets/deck/cards/major-21.jpg"
+  },
+  {
+    "id": "wands-01",
+    "name": {
+      "ru": "Туз Жезлов",
+      "en": "Ace of Wands"
+    },
+    "number": 22,
+    "category": "wands",
+    "rank": 1,
+    "image": "assets/deck/cards/wands-01.jpg"
+  },
+  {
+    "id": "wands-02",
+    "name": {
+      "ru": "Двойка Жезлов",
+      "en": "Two of Wands"
+    },
+    "number": 23,
+    "category": "wands",
+    "rank": 2,
+    "image": "assets/deck/cards/wands-02.jpg"
+  },
+  {
+    "id": "wands-03",
+    "name": {
+      "ru": "Тройка Жезлов",
+      "en": "Three of Wands"
+    },
+    "number": 24,
+    "category": "wands",
+    "rank": 3,
+    "image": "assets/deck/cards/wands-03.jpg"
+  },
+  {
+    "id": "wands-04",
+    "name": {
+      "ru": "Четвёрка Жезлов",
+      "en": "Four of Wands"
+    },
+    "number": 25,
+    "category": "wands",
+    "rank": 4,
+    "image": "assets/deck/cards/wands-04.jpg"
+  },
+  {
+    "id": "wands-05",
+    "name": {
+      "ru": "Пятёрка Жезлов",
+      "en": "Five of Wands"
+    },
+    "number": 26,
+    "category": "wands",
+    "rank": 5,
+    "image": "assets/deck/cards/wands-05.jpg"
+  },
+  {
+    "id": "wands-06",
+    "name": {
+      "ru": "Шестёрка Жезлов",
+      "en": "Six of Wands"
+    },
+    "number": 27,
+    "category": "wands",
+    "rank": 6,
+    "image": "assets/deck/cards/wands-06.jpg"
+  },
+  {
+    "id": "wands-07",
+    "name": {
+      "ru": "Семёрка Жезлов",
+      "en": "Seven of Wands"
+    },
+    "number": 28,
+    "category": "wands",
+    "rank": 7,
+    "image": "assets/deck/cards/wands-07.jpg"
+  },
+  {
+    "id": "wands-08",
+    "name": {
+      "ru": "Восьмёрка Жезлов",
+      "en": "Eight of Wands"
+    },
+    "number": 29,
+    "category": "wands",
+    "rank": 8,
+    "image": "assets/deck/cards/wands-08.jpg"
+  },
+  {
+    "id": "wands-09",
+    "name": {
+      "ru": "Девятка Жезлов",
+      "en": "Nine of Wands"
+    },
+    "number": 30,
+    "category": "wands",
+    "rank": 9,
+    "image": "assets/deck/cards/wands-09.jpg"
+  },
+  {
+    "id": "wands-10",
+    "name": {
+      "ru": "Десятка Жезлов",
+      "en": "Ten of Wands"
+    },
+    "number": 31,
+    "category": "wands",
+    "rank": 10,
+    "image": "assets/deck/cards/wands-10.jpg"
+  },
+  {
+    "id": "wands-11",
+    "name": {
+      "ru": "Паж Жезлов",
+      "en": "Page of Wands"
+    },
+    "number": 32,
+    "category": "wands",
+    "rank": 11,
+    "image": "assets/deck/cards/wands-11.jpg"
+  },
+  {
+    "id": "wands-12",
+    "name": {
+      "ru": "Рыцарь Жезлов",
+      "en": "Knight of Wands"
+    },
+    "number": 33,
+    "category": "wands",
+    "rank": 12,
+    "image": "assets/deck/cards/wands-12.jpg"
+  },
+  {
+    "id": "wands-13",
+    "name": {
+      "ru": "Королева Жезлов",
+      "en": "Queen of Wands"
+    },
+    "number": 34,
+    "category": "wands",
+    "rank": 13,
+    "image": "assets/deck/cards/wands-13.jpg"
+  },
+  {
+    "id": "wands-14",
+    "name": {
+      "ru": "Король Жезлов",
+      "en": "King of Wands"
+    },
+    "number": 35,
+    "category": "wands",
+    "rank": 14,
+    "image": "assets/deck/cards/wands-14.jpg"
+  },
+  {
+    "id": "cups-01",
+    "name": {
+      "ru": "Туз Кубков",
+      "en": "Ace of Cups"
+    },
+    "number": 36,
+    "category": "cups",
+    "rank": 1,
+    "image": "assets/deck/cards/cups-01.jpg"
+  },
+  {
+    "id": "cups-02",
+    "name": {
+      "ru": "Двойка Кубков",
+      "en": "Two of Cups"
+    },
+    "number": 37,
+    "category": "cups",
+    "rank": 2,
+    "image": "assets/deck/cards/cups-02.jpg"
+  },
+  {
+    "id": "cups-03",
+    "name": {
+      "ru": "Тройка Кубков",
+      "en": "Three of Cups"
+    },
+    "number": 38,
+    "category": "cups",
+    "rank": 3,
+    "image": "assets/deck/cards/cups-03.jpg"
+  },
+  {
+    "id": "cups-04",
+    "name": {
+      "ru": "Четвёрка Кубков",
+      "en": "Four of Cups"
+    },
+    "number": 39,
+    "category": "cups",
+    "rank": 4,
+    "image": "assets/deck/cards/cups-04.jpg"
+  },
+  {
+    "id": "cups-05",
+    "name": {
+      "ru": "Пятёрка Кубков",
+      "en": "Five of Cups"
+    },
+    "number": 40,
+    "category": "cups",
+    "rank": 5,
+    "image": "assets/deck/cards/cups-05.jpg"
+  },
+  {
+    "id": "cups-06",
+    "name": {
+      "ru": "Шестёрка Кубков",
+      "en": "Six of Cups"
+    },
+    "number": 41,
+    "category": "cups",
+    "rank": 6,
+    "image": "assets/deck/cards/cups-06.jpg"
+  },
+  {
+    "id": "cups-07",
+    "name": {
+      "ru": "Семёрка Кубков",
+      "en": "Seven of Cups"
+    },
+    "number": 42,
+    "category": "cups",
+    "rank": 7,
+    "image": "assets/deck/cards/cups-07.jpg"
+  },
+  {
+    "id": "cups-08",
+    "name": {
+      "ru": "Восьмёрка Кубков",
+      "en": "Eight of Cups"
+    },
+    "number": 43,
+    "category": "cups",
+    "rank": 8,
+    "image": "assets/deck/cards/cups-08.jpg"
+  },
+  {
+    "id": "cups-09",
+    "name": {
+      "ru": "Девятка Кубков",
+      "en": "Nine of Cups"
+    },
+    "number": 44,
+    "category": "cups",
+    "rank": 9,
+    "image": "assets/deck/cards/cups-09.jpg"
+  },
+  {
+    "id": "cups-10",
+    "name": {
+      "ru": "Десятка Кубков",
+      "en": "Ten of Cups"
+    },
+    "number": 45,
+    "category": "cups",
+    "rank": 10,
+    "image": "assets/deck/cards/cups-10.jpg"
+  },
+  {
+    "id": "cups-11",
+    "name": {
+      "ru": "Паж Кубков",
+      "en": "Page of Cups"
+    },
+    "number": 46,
+    "category": "cups",
+    "rank": 11,
+    "image": "assets/deck/cards/cups-11.jpg"
+  },
+  {
+    "id": "cups-12",
+    "name": {
+      "ru": "Рыцарь Кубков",
+      "en": "Knight of Cups"
+    },
+    "number": 47,
+    "category": "cups",
+    "rank": 12,
+    "image": "assets/deck/cards/cups-12.jpg"
+  },
+  {
+    "id": "cups-13",
+    "name": {
+      "ru": "Королева Кубков",
+      "en": "Queen of Cups"
+    },
+    "number": 48,
+    "category": "cups",
+    "rank": 13,
+    "image": "assets/deck/cards/cups-13.jpg"
+  },
+  {
+    "id": "cups-14",
+    "name": {
+      "ru": "Король Кубков",
+      "en": "King of Cups"
+    },
+    "number": 49,
+    "category": "cups",
+    "rank": 14,
+    "image": "assets/deck/cards/cups-14.jpg"
+  },
+  {
+    "id": "swords-01",
+    "name": {
+      "ru": "Туз Мечей",
+      "en": "Ace of Swords"
+    },
+    "number": 50,
+    "category": "swords",
+    "rank": 1,
+    "image": "assets/deck/cards/swords-01.jpg"
+  },
+  {
+    "id": "swords-02",
+    "name": {
+      "ru": "Двойка Мечей",
+      "en": "Two of Swords"
+    },
+    "number": 51,
+    "category": "swords",
+    "rank": 2,
+    "image": "assets/deck/cards/swords-02.jpg"
+  },
+  {
+    "id": "swords-03",
+    "name": {
+      "ru": "Тройка Мечей",
+      "en": "Three of Swords"
+    },
+    "number": 52,
+    "category": "swords",
+    "rank": 3,
+    "image": "assets/deck/cards/swords-03.jpg"
+  },
+  {
+    "id": "swords-04",
+    "name": {
+      "ru": "Четвёрка Мечей",
+      "en": "Four of Swords"
+    },
+    "number": 53,
+    "category": "swords",
+    "rank": 4,
+    "image": "assets/deck/cards/swords-04.jpg"
+  },
+  {
+    "id": "swords-05",
+    "name": {
+      "ru": "Пятёрка Мечей",
+      "en": "Five of Swords"
+    },
+    "number": 54,
+    "category": "swords",
+    "rank": 5,
+    "image": "assets/deck/cards/swords-05.jpg"
+  },
+  {
+    "id": "swords-06",
+    "name": {
+      "ru": "Шестёрка Мечей",
+      "en": "Six of Swords"
+    },
+    "number": 55,
+    "category": "swords",
+    "rank": 6,
+    "image": "assets/deck/cards/swords-06.jpg"
+  },
+  {
+    "id": "swords-07",
+    "name": {
+      "ru": "Семёрка Мечей",
+      "en": "Seven of Swords"
+    },
+    "number": 56,
+    "category": "swords",
+    "rank": 7,
+    "image": "assets/deck/cards/swords-07.jpg"
+  },
+  {
+    "id": "swords-08",
+    "name": {
+      "ru": "Восьмёрка Мечей",
+      "en": "Eight of Swords"
+    },
+    "number": 57,
+    "category": "swords",
+    "rank": 8,
+    "image": "assets/deck/cards/swords-08.jpg"
+  },
+  {
+    "id": "swords-09",
+    "name": {
+      "ru": "Девятка Мечей",
+      "en": "Nine of Swords"
+    },
+    "number": 58,
+    "category": "swords",
+    "rank": 9,
+    "image": "assets/deck/cards/swords-09.jpg"
+  },
+  {
+    "id": "swords-10",
+    "name": {
+      "ru": "Десятка Мечей",
+      "en": "Ten of Swords"
+    },
+    "number": 59,
+    "category": "swords",
+    "rank": 10,
+    "image": "assets/deck/cards/swords-10.jpg"
+  },
+  {
+    "id": "swords-11",
+    "name": {
+      "ru": "Паж Мечей",
+      "en": "Page of Swords"
+    },
+    "number": 60,
+    "category": "swords",
+    "rank": 11,
+    "image": "assets/deck/cards/swords-11.jpg"
+  },
+  {
+    "id": "swords-12",
+    "name": {
+      "ru": "Рыцарь Мечей",
+      "en": "Knight of Swords"
+    },
+    "number": 61,
+    "category": "swords",
+    "rank": 12,
+    "image": "assets/deck/cards/swords-12.jpg"
+  },
+  {
+    "id": "swords-13",
+    "name": {
+      "ru": "Королева Мечей",
+      "en": "Queen of Swords"
+    },
+    "number": 62,
+    "category": "swords",
+    "rank": 13,
+    "image": "assets/deck/cards/swords-13.jpg"
+  },
+  {
+    "id": "swords-14",
+    "name": {
+      "ru": "Король Мечей",
+      "en": "King of Swords"
+    },
+    "number": 63,
+    "category": "swords",
+    "rank": 14,
+    "image": "assets/deck/cards/swords-14.jpg"
+  },
+  {
+    "id": "pentacles-01",
+    "name": {
+      "ru": "Туз Пентаклей",
+      "en": "Ace of Pentacles"
+    },
+    "number": 64,
+    "category": "pentacles",
+    "rank": 1,
+    "image": "assets/deck/cards/pentacles-01.jpg"
+  },
+  {
+    "id": "pentacles-02",
+    "name": {
+      "ru": "Двойка Пентаклей",
+      "en": "Two of Pentacles"
+    },
+    "number": 65,
+    "category": "pentacles",
+    "rank": 2,
+    "image": "assets/deck/cards/pentacles-02.jpg"
+  },
+  {
+    "id": "pentacles-03",
+    "name": {
+      "ru": "Тройка Пентаклей",
+      "en": "Three of Pentacles"
+    },
+    "number": 66,
+    "category": "pentacles",
+    "rank": 3,
+    "image": "assets/deck/cards/pentacles-03.jpg"
+  },
+  {
+    "id": "pentacles-04",
+    "name": {
+      "ru": "Четвёрка Пентаклей",
+      "en": "Four of Pentacles"
+    },
+    "number": 67,
+    "category": "pentacles",
+    "rank": 4,
+    "image": "assets/deck/cards/pentacles-04.jpg"
+  },
+  {
+    "id": "pentacles-05",
+    "name": {
+      "ru": "Пятёрка Пентаклей",
+      "en": "Five of Pentacles"
+    },
+    "number": 68,
+    "category": "pentacles",
+    "rank": 5,
+    "image": "assets/deck/cards/pentacles-05.jpg"
+  },
+  {
+    "id": "pentacles-06",
+    "name": {
+      "ru": "Шестёрка Пентаклей",
+      "en": "Six of Pentacles"
+    },
+    "number": 69,
+    "category": "pentacles",
+    "rank": 6,
+    "image": "assets/deck/cards/pentacles-06.jpg"
+  },
+  {
+    "id": "pentacles-07",
+    "name": {
+      "ru": "Семёрка Пентаклей",
+      "en": "Seven of Pentacles"
+    },
+    "number": 70,
+    "category": "pentacles",
+    "rank": 7,
+    "image": "assets/deck/cards/pentacles-07.jpg"
+  },
+  {
+    "id": "pentacles-08",
+    "name": {
+      "ru": "Восьмёрка Пентаклей",
+      "en": "Eight of Pentacles"
+    },
+    "number": 71,
+    "category": "pentacles",
+    "rank": 8,
+    "image": "assets/deck/cards/pentacles-08.jpg"
+  },
+  {
+    "id": "pentacles-09",
+    "name": {
+      "ru": "Девятка Пентаклей",
+      "en": "Nine of Pentacles"
+    },
+    "number": 72,
+    "category": "pentacles",
+    "rank": 9,
+    "image": "assets/deck/cards/pentacles-09.jpg"
+  },
+  {
+    "id": "pentacles-10",
+    "name": {
+      "ru": "Десятка Пентаклей",
+      "en": "Ten of Pentacles"
+    },
+    "number": 73,
+    "category": "pentacles",
+    "rank": 10,
+    "image": "assets/deck/cards/pentacles-10.jpg"
+  },
+  {
+    "id": "pentacles-11",
+    "name": {
+      "ru": "Паж Пентаклей",
+      "en": "Page of Pentacles"
+    },
+    "number": 74,
+    "category": "pentacles",
+    "rank": 11,
+    "image": "assets/deck/cards/pentacles-11.jpg"
+  },
+  {
+    "id": "pentacles-12",
+    "name": {
+      "ru": "Рыцарь Пентаклей",
+      "en": "Knight of Pentacles"
+    },
+    "number": 75,
+    "category": "pentacles",
+    "rank": 12,
+    "image": "assets/deck/cards/pentacles-12.jpg"
+  },
+  {
+    "id": "pentacles-13",
+    "name": {
+      "ru": "Королева Пентаклей",
+      "en": "Queen of Pentacles"
+    },
+    "number": 76,
+    "category": "pentacles",
+    "rank": 13,
+    "image": "assets/deck/cards/pentacles-13.jpg"
+  },
+  {
+    "id": "pentacles-14",
+    "name": {
+      "ru": "Король Пентаклей",
+      "en": "King of Pentacles"
+    },
+    "number": 77,
+    "category": "pentacles",
+    "rank": 14,
+    "image": "assets/deck/cards/pentacles-14.jpg"
+  }
+]
