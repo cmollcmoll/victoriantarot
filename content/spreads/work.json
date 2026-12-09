@@ -1,0 +1,42 @@
+{
+  "id": "work",
+  "name": {
+    "ru": "Работа",
+    "en": "Work"
+  },
+  "description": {
+    "ru": "Ваши ресурсы, текущая задача и практичный следующий шаг.",
+    "en": "Your resources, current focus, and a practical next step."
+  },
+  "count": 3,
+  "premium": false,
+  "positions": [
+    {
+      "id": "p1",
+      "name": {
+        "ru": "Ваши сильные стороны",
+        "en": "Your resources"
+      }
+    },
+    {
+      "id": "p2",
+      "name": {
+        "ru": "Текущая задача",
+        "en": "Current focus"
+      }
+    },
+    {
+      "id": "p3",
+      "name": {
+        "ru": "Практичный следующий шаг",
+        "en": "A practical next step"
+      }
+    }
+  ],
+  "interpretations": "content/interpretations/spreads.json",
+  "order": [
+    "p1",
+    "p2",
+    "p3"
+  ]
+}

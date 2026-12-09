@@ -1,0 +1,42 @@
+ {
+  "id": "relationships",
+  "name": {
+    "ru": "Отношения",
+    "en": "Relationships"
+  },
+  "description": {
+    "ru": "Взаимность, потребности и бережный следующий шаг — без предсказаний за другого человека.",
+    "en": "Reciprocity, needs, and a considerate next step—without predicting another person’s choices."
+  },
+  "count": 3,
+  "premium": false,
+  "positions": [
+    {
+      "id": "p1",
+      "name": {
+        "ru": "Ваши потребности",
+        "en": "Your needs"
+      }
+    },
+    {
+      "id": "p2",
+      "name": {
+        "ru": "Динамика взаимодействия",
+        "en": "The relationship dynamic"
+      }
+    },
+    {
+      "id": "p3",
+      "name": {
+        "ru": "Шаг к ясности",
+        "en": "A step toward clarity"
+      }
+    }
+  ],
+  "interpretations": "content/interpretations/spreads.json",
+  "order": [
+    "p1",
+    "p2",
+    "p3"
+  ]
+}
