@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Позднее викторианское Таро — карты</title>
+  <link rel="stylesheet" href="styles/cards-preview.css">
+</head>
+<body>
+  <main class="preview-page">
+    <header class="preview-header">
+      <div>
+        <p class="eyebrow">LVT · 78 карт</p>
+        <h1>Позднее викторианское Таро</h1>
+        <p class="intro">Матрица превью всех карт колоды. Нажмите на карту, чтобы увеличить изображение.</p>
+      </div>
+      <label class="language-control">
+        <span>Язык названий</span>
+        <select id="language" aria-label="Язык названий карт">
+          <option value="ru">Русский</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </header>
+
+    <section id="cards-grid" class="cards-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Увеличенное изображение карты">
+    <button id="close-lightbox" class="lightbox-close" type="button" aria-label="Закрыть">×</button>
+    <button id="previous-card" class="lightbox-nav lightbox-prev" type="button" aria-label="Предыдущая карта">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button id="next-card" class="lightbox-nav lightbox-next" type="button" aria-label="Следующая карта">›</button>
+  </div>
+
+  <script type="module" src="src/cards-preview.js"></script>
+</body>
+</html>
