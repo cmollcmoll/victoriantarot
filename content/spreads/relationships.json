@@ -1,4 +1,4 @@
- {
+{
   "id": "relationships",
   "name": {
     "ru": "Отношения",
@@ -9,7 +9,6 @@
     "en": "Reciprocity, needs, and a considerate next step—without predicting another person’s choices."
   },
   "count": 3,
-  "premium": false,
   "positions": [
     {
       "id": "p1",
