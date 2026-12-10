@@ -59,7 +59,46 @@ function screenHeader(){
 function render(){document.documentElement.lang=state.lang;lastDay=today();app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
 function record(h){if(!state.history.some(x=>x.id===h.id))state.history.unshift(h)}
 async function share(id){const h=state.history.find(x=>x.id===id);if(!h)return;const text=[l(deck.name),date(h.date),...h.cards.map(id=>l(card(id)?.name))].join('\n');try{if(navigator.share){await navigator.share({text});return}await navigator.clipboard.writeText(text);alert(t('copied'))}catch{if(!navigator.share)prompt(t('shareFail'),text)}}
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back')views[tab]=null;if(a==='daily-open'){track('daily_card_revealed');const d=today(),id=daily(state,cards,d);record({id:'daily:'+d,type:'daily',date:d,cards:[id]});persist();render();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)app.querySelector('.hero .card-art')?.animate?.([{transform:'rotateY(90deg)'},{transform:'rotateY(0)'}],{duration:450});return}if(a==='extended')views.daily=true;if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};views.spreads={id:v,session:true}}if(a==='reveal'){const s=spreads.find(s=>s.id===state.session?.spread);if(s){if(++state.session.revealed>=s.count){const h={id:'spread:'+(globalThis.crypto?.randomUUID?.()??Date.now()),type:'spread',spread:s.id,date:today(),cards:state.session.cards};record(h);track('spread_completed',{spread_type:s.id,card_count:s.count});state.session=null;views.spreads={record:h.id};window.scrollTo(0,0)}}}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view')views.settings=v;persist();render()});
+function animateCard(element){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  return element?.animate?.([{transform:'rotateY(90deg)'},{transform:'rotateY(0)'}],{duration:450});
+}
+
+async function revealSpreadCard(){
+  const session=state.session;
+  if(tab!=='spreads'||!views.spreads?.session||session?.spread!==views.spreads.id)return;
+  const spread=spreads.find(item=>item.id===session.spread);
+  if(!spread)return;
+
+  const index=session.revealed++;
+  render();
+  const animation=animateCard(app.querySelectorAll('.spread-grid .card-art')[index]);
+  const next=app.querySelector('[data-action="reveal"]');
+  if(animation&&next)next.disabled=true;
+
+  if(session.revealed<spread.count){
+    persist();
+    if(animation)await animation.finished.catch(()=>{});
+    if(next)next.disabled=false;
+    return;
+  }
+
+  const result={id:'spread:'+(globalThis.crypto?.randomUUID?.()??Date.now()),type:'spread',spread:spread.id,date:today(),cards:session.cards};
+  record(result);
+  track('spread_completed',{spread_type:spread.id,card_count:spread.count});
+  state.session=null;
+  const resultView={record:result.id};
+  views.spreads=resultView;
+  persist();
+
+  if(animation)await animation.finished.catch(()=>{});
+  if(tab==='spreads'&&views.spreads===resultView){
+    window.scrollTo(0,0);
+    render();
+  }
+}
+
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back')views[tab]=null;if(a==='daily-open'){track('daily_card_revealed');const d=today(),id=daily(state,cards,d);record({id:'daily:'+d,type:'daily',date:d,cards:[id]});persist();render();animateCard(app.querySelector('.hero .card-art'));return}if(a==='extended')views.daily=true;if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard();return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view')views.settings=v;persist();render()});
 document.addEventListener('change',e=>{if(e.target.id==='language')state.lang=e.target.value;else if(e.target.id==='zone')state.zone=e.target.value;else return;persist();render()});document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&deck&&!e.target.src.endsWith(deck.placeholder)){e.target.src=deck.placeholder;e.target.alt=t('placeholder')}},true);
 async function boot(){[locales,deck,cards,meanings,positionTexts,spreads]=await Promise.all([Promise.all(['ru','en'].map(x=>get(`locales/${x}.json`))).then(([ru,en])=>({ru,en})),get('content/deck/deck.config.json'),get('content/deck/cards.json'),get('content/interpretations/daily.json'),get('content/interpretations/spreads.json'),get('content/spreads/spreads.config.json').then(a=>Promise.all(a.map(get)))]);const ids=new Set(cards.map(c=>c.id));if(ids.size!==deck.count||cards.length!==deck.count)throw Error('Invalid deck');for(const [d,id] of Object.entries(state.daily))if(!ids.has(id))delete state.daily[d];state.history=state.history.filter(h=>h.cards.every(id=>ids.has(id))&&(h.type==='daily'?h.cards.length===1:spreads.some(s=>s.id===h.spread&&s.count===h.cards.length)));if(state.session&&!spreads.some(s=>s.id===state.session.spread&&s.count===state.session.cards.length&&state.session.cards.every(id=>ids.has(id))&&state.session.revealed>=0&&state.session.revealed<s.count))state.session=null;persist();init();if(tab==='daily')track('daily_screen_viewed');render();setInterval(()=>{if(today()!==lastDay)render()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&today()!==lastDay)render()})}boot().catch(err=>{console.error(err);app.textContent='Не удалось загрузить приложение / Unable to load app. Use HTTP hosting.'});
 
