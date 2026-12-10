@@ -22,7 +22,7 @@
   "zone": "Time zone",
   "about": "About",
   "support": "Help and support",
-  "noSupport": "Support contact has not been supplied.",
+  "noSupport": "Support bot: @victoriantarotbot. We usually answer your questions within a day.",
   "aboutTitle": "Late Victorian Tarot",
   "importantInfoTitle": "Important Information",
   "spreadAccessTitle": "Terms of Access to Spreads",
@@ -45,5 +45,6 @@
   "relationshipsDesc": "Three cards explore reciprocity, needs, and a considerate next step.",
   "workDesc": "Three cards explore your resources, current focus, and a practical next step.",
   "combination": "How the cards work together",
-  "combinationIntro": "Read the three positions as one story: the first sets context, the second shows the dynamic, and the third suggests a direction to consider. This is not a prediction; the choice remains yours."
+  "combinationIntro": "Read the three positions as one story: the first sets context, the second shows the dynamic, and the third suggests a direction to consider. This is not a prediction; the choice remains yours.",
+  "spreadQuestionIntro": "Focus on your question, and only then reveal the cards"
 }
