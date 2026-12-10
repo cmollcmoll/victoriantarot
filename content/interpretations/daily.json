@@ -7,8 +7,12 @@
       "en": "Curiosity gets you started; common sense helps you decide what you’re willing to risk."
     },
     "advice": {
-      "ru": "Выберите один небольшой и безопасный шаг к тому, что вас заинтересовало: например, узнайте подробности, прежде чем соглашаться на большое обязательство. Вопрос для размышления: Где мне стоит попробовать новое, а где сначала лучше присмотреться?",
-      "en": "Take one small, low-risk step toward something that interests you: for example, ask for more details before making a big commitment. Reflection question: Where could I try something new, and where would I be better off looking a little closer first?"
+      "ru": "Выберите один небольшой и безопасный шаг к тому, что вас заинтересовало: например, узнайте подробности, прежде чем соглашаться на большое обязательство.",
+      "en": "Take one small, low-risk step toward something that interests you: for example, ask for more details before making a big commitment."
+    },
+    "reflection": {
+      "ru": "Где мне стоит попробовать новое, а где сначала лучше присмотреться?",
+      "en": "Where could I try something new, and where would I be better off looking a little closer first?"
     },
     "extended": {
       "ru": "Шут напоминает: чтобы начать, не обязательно заранее знать весь путь. Сегодня может появиться шанс попробовать непривычное, задать вопрос или вернуться к идее, которую вы давно откладывали. Неопытность здесь не недостаток, а возможность взглянуть на ситуацию свежим взглядом. Вместе с тем открытость новому — не то же самое, что безоглядность: интересный порыв стоит проверить на практике и соотнести со своими возможностями. Можно быть смелее, не отказываясь от здравого смысла.",
@@ -23,8 +27,12 @@
       "en": "Put what you already have to work instead of waiting for another opportunity."
     },
     "advice": {
-      "ru": "Возьмите одну отложенную идею и за пятнадцать минут сделайте её черновой набросок. Вопрос для размышления: Каким своим умением я пользуюсь реже, чем мог бы?",
-      "en": "Pick one idea you’ve put off and spend fifteen minutes sketching a rough version. Reflection question: Which of my skills do I use less than I could?"
+      "ru": "Возьмите одну отложенную идею и за пятнадцать минут сделайте её черновой набросок.",
+      "en": "Pick one idea you’ve put off and spend fifteen minutes sketching a rough version."
+    },
+    "reflection": {
+      "ru": "Каким своим умением я пользуюсь реже, чем мог бы?",
+      "en": "Which of my skills do I use less than I could?"
     },
     "extended": {
       "ru": "На столе Мага уже лежат инструменты. Для вашего дня это простой образ: прежде чем искать приложение, курс или идеальный момент, посмотрите, что вы умеете и к кому можете обратиться. Возможно, для начала хватит обычной заметки или письма человеку, который знает ответ. Инициатива здесь не про эффектную подачу: красиво рассказать о замысле и сделать его чуть реальнее — разные вещи. Первый черновик даст вам больше информации, чем очередное обещание себе начать.",
@@ -39,8 +47,12 @@
       "en": "You don’t have to decide right away: quiet observation can separate your own impressions from other people’s expectations."
     },
     "advice": {
-      "ru": "Перед ответом на один неоднозначный вопрос запишите две строки: что вы знаете и что пока только чувствуете. Вопрос для размышления: Какое ощущение я заглушаю, когда тороплюсь с выводом?",
-      "en": "Before answering one ambiguous question, write two lines: what you know and what you only sense so far. Reflection question: What feeling do I drown out when I rush to a conclusion?"
+      "ru": "Перед ответом на один неоднозначный вопрос запишите две строки: что вы знаете и что пока только чувствуете.",
+      "en": "Before answering one ambiguous question, write two lines: what you know and what you only sense so far."
+    },
+    "reflection": {
+      "ru": "Какое ощущение я заглушаю, когда тороплюсь с выводом?",
+      "en": "What feeling do I drown out when I rush to a conclusion?"
     },
     "extended": {
       "ru": "Верховная Жрица предлагает дать место тому, что пока трудно сформулировать. В разговоре вы можете уловить, что какая-то тема задевает сильнее, чем ожидалось, или заметить, что соглашаетесь по привычке. Это повод прислушаться к себе, но не доказательство того, что вы знаете чужие намерения. Иногда за тревогой стоит усталость, иногда — важная деталь, на которую вы ещё не посмотрели прямо. Пауза оставляет место для обеих версий и не обязывает вас немедленно раскрывать всё, что вы почувствовали.",
@@ -55,8 +67,12 @@
       "en": "Today is about care that helps things grow without becoming one more chore."
     },
     "advice": {
-      "ru": "Выберите один обычный приём пищи и устройте его так, чтобы поесть спокойно, без работы и переписки. Вопрос для размышления: Какую заботу мне легко предложить другим, но трудно позволить себе?",
-      "en": "Choose one meal today and eat it at an unhurried pace, without working or checking messages. Reflection question: What kind of care do I easily offer others but rarely allow myself?"
+      "ru": "Выберите один обычный приём пищи и устройте его так, чтобы поесть спокойно, без работы и переписки.",
+      "en": "Choose one meal today and eat it at an unhurried pace, without working or checking messages."
+    },
+    "reflection": {
+      "ru": "Какую заботу мне легко предложить другим, но трудно позволить себе?",
+      "en": "What kind of care do I easily offer others but rarely allow myself?"
     },
     "extended": {
       "ru": "Императрица обращает внимание на условия, в которых вам хорошо жить и что-то создавать. Иногда это не вдохновение, а тёплая еда, удобное место или полчаса, когда никто не торопит. Если сегодня вы с удовольствием заботитесь о ком-то, важно заметить, остаётся ли в этой заботе место и для вас. Поддерживать рост — не значит контролировать каждую мелочь. Как и с растением, лишняя вода не заменяет подходящий свет: важнее понять, чего действительно не хватает.",
@@ -71,8 +87,12 @@
       "en": "Clear boundaries lower the pressure when they serve the work rather than the urge to control it."
     },
     "advice": {
-      "ru": "Для одной размытой договорённости письменно уточните, кто что делает и к какому сроку. Вопрос для размышления: Где мне нужна понятная граница, а где я пытаюсь предусмотреть лишнее?",
-      "en": "Put one vague agreement in writing: who is doing what, and by when? Reflection question: Where do I need a clear boundary, and where am I trying to cover too much?"
+      "ru": "Для одной размытой договорённости письменно уточните, кто что делает и к какому сроку.",
+      "en": "Put one vague agreement in writing: who is doing what, and by when?"
+    },
+    "reflection": {
+      "ru": "Где мне нужна понятная граница, а где я пытаюсь предусмотреть лишнее?",
+      "en": "Where do I need a clear boundary, and where am I trying to cover too much?"
     },
     "extended": {
       "ru": "Император напоминает, как много сил уходит на догадки, когда ответственность ни за кем не закреплена. В общей задаче это выглядит знакомо: все согласились помочь, но никто не знает, кто отправляет итоговый файл. Ясные правила помогают и дома, особенно если решения обычно держатся на памяти одного человека. Обратная сторона порядка — соблазн считать любой другой способ неправильным. Хорошая структура выдерживает вопросы и помогает действовать самостоятельно, а не вынуждает всех ждать вашего разрешения.",
@@ -87,8 +107,12 @@
       "en": "A tried-and-tested way can save effort if you know why it exists and whether it fits."
     },
     "advice": {
-      "ru": "Спросите человека с опытом, какую одну ошибку он чаще всего видит у новичков в вашем деле. Вопрос для размышления: Какое правило до сих пор помогает мне, а какое я повторяю по привычке?",
-      "en": "Ask someone experienced which mistake they see beginners make most often in your area. Reflection question: Which rule still helps me, and which one do I follow out of habit?"
+      "ru": "Спросите человека с опытом, какую одну ошибку он чаще всего видит у новичков в вашем деле.",
+      "en": "Ask someone experienced which mistake they see beginners make most often in your area."
+    },
+    "reflection": {
+      "ru": "Какое правило до сих пор помогает мне, а какое я повторяю по привычке?",
+      "en": "Which rule still helps me, and which one do I follow out of habit?"
     },
     "extended": {
       "ru": "Иерофант связан с опытом, который люди передают друг другу: через наставника, рабочие правила или семейные традиции. Если задача для вас новая, не всегда нужно изобретать свой способ с нуля. Чужая подсказка может объяснить то, что долго оставалось непонятным. Но опыт полезнее, когда понятна причина рекомендации, а не только её авторитет. Если устоявшийся порядок вам не подходит, это повод разобраться в его назначении, а не автоматически подчиняться или отвергать его целиком.",
@@ -103,8 +127,12 @@
       "en": "A choice gets clearer when you notice what matters to you, not just what suits everyone else."
     },
     "advice": {
-      "ru": "Для одного решения назовите главную для вас ценность и сравните с ней два доступных варианта. Вопрос для размышления: Какой выбор я смогу объяснить себе честно, даже если он кому-то не понравится?",
-      "en": "Name the value that matters most in one decision and compare two available options against it. Reflection question: Which choice could I explain honestly to myself even if someone else disliked it?"
+      "ru": "Для одного решения назовите главную для вас ценность и сравните с ней два доступных варианта.",
+      "en": "Name the value that matters most in one decision and compare two available options against it."
+    },
+    "reflection": {
+      "ru": "Какой выбор я смогу объяснить себе честно, даже если он кому-то не понравится?",
+      "en": "Which choice could I explain honestly to myself even if someone else disliked it?"
     },
     "extended": {
       "ru": "Влюблённые говорят не только о романтике. Это карта согласия, взаимности и решений, которые показывают, чему вы отдаёте приоритет. Вы можете обнаружить, что хотите помочь близкому, но не готовы снова отменять собственные планы. Или заметить, что привычное «как скажешь» скрывает предпочтение, о котором другой человек даже не догадывается. Честность не обещает, что все будут довольны. Зато она позволяет договариваться о реальных желаниях, а не поддерживать видимость согласия ценой тихой обиды.",
@@ -119,8 +147,12 @@
       "en": "If you’re being pulled in different directions, choose where to go rather than just going faster."
     },
     "advice": {
-      "ru": "Назначьте одну задачу, которую хотите довести до результата сегодня, и выделите ей первые двадцать минут свободного времени. Вопрос для размышления: Куда я хочу двигаться, если перестану считать занятость признаком продвижения?",
-      "en": "Pick one task you want to finish today and give it the first twenty minutes you have free. Reflection question: Where do I want to go if I stop mistaking busyness for progress?"
+      "ru": "Назначьте одну задачу, которую хотите довести до результата сегодня, и выделите ей первые двадцать минут свободного времени.",
+      "en": "Pick one task you want to finish today and give it the first twenty minutes you have free."
+    },
+    "reflection": {
+      "ru": "Куда я хочу двигаться, если перестану считать занятость признаком продвижения?",
+      "en": "Where do I want to go if I stop mistaking busyness for progress?"
     },
     "extended": {
       "ru": "Колесница показывает усилие, которое держит курс несмотря на встречные желания. Возможно, вы хотите продвинуть проект, но одновременно отвечаете на каждое сообщение, чтобы никого не подвести. Обе потребности понятны; проблема начинается, когда они по очереди перехватывают управление. Сегодня полезно посмотреть, какой результат действительно изменит ситуацию к вечеру. Сосредоточенность не требует оставаться жёсткими весь день: если появились новые данные, можно поправить маршрут, не превращая каждую помеху в повод бросить всё начатое.",
@@ -135,8 +167,12 @@
       "en": "Real composure today may mean gentleness rather than overpowering a feeling or another person."
     },
     "advice": {
-      "ru": "Перед ответом на резкую реплику сделайте короткую паузу и назовите про себя то, что вас задело. Вопрос для размышления: Что меняется, когда я признаю своё раздражение, но не отдаю ему право решать за меня?",
-      "en": "Before answering a sharp remark, pause briefly and name to yourself what got to you. Reflection question: What changes when I acknowledge my irritation without letting it decide for me?"
+      "ru": "Перед ответом на резкую реплику сделайте короткую паузу и назовите про себя то, что вас задело.",
+      "en": "Before answering a sharp remark, pause briefly and name to yourself what got to you."
+    },
+    "reflection": {
+      "ru": "Что меняется, когда я признаю своё раздражение, но не отдаю ему право решать за меня?",
+      "en": "What changes when I acknowledge my irritation without letting it decide for me?"
     },
     "extended": {
       "ru": "На карте Сила человек рядом со львом не сражается с ним. В обычной жизни это похоже на момент, когда хочется ответить резко, но есть возможность остаться твёрдыми без грубости. Признать раздражение — не то же самое, что выплеснуть его; проявить мягкость — не то же самое, что согласиться. Иногда самый уверенный тон получается, когда не нужно ничего доказывать. Такая выдержка помогает сказать о важном яснее, чем долгое терпение, заканчивающееся внезапным взрывом.",
@@ -151,8 +187,12 @@
       "en": "A little solitude can help you hear yourself, as long as it isn’t a way to disappear from the conversation."
     },
     "advice": {
-      "ru": "Устройте себе пятнадцать минут без экрана и запишите одну мысль, которая в тишине стала яснее. Вопрос для размышления: Что я замечаю, когда на время перестаю сверяться с чужим мнением?",
-      "en": "Spend fifteen minutes away from screens and write down one thought that became clearer in the quiet. Reflection question: What do I notice when I stop checking other people’s opinions for a while?"
+      "ru": "Устройте себе пятнадцать минут без экрана и запишите одну мысль, которая в тишине стала яснее.",
+      "en": "Spend fifteen minutes away from screens and write down one thought that became clearer in the quiet."
+    },
+    "reflection": {
+      "ru": "Что я замечаю, когда на время перестаю сверяться с чужим мнением?",
+      "en": "What do I notice when I stop checking other people’s opinions for a while?"
     },
     "extended": {
       "ru": "Отшельник поднимает фонарь, который освещает не весь путь, а несколько шагов. Так бывает, когда вы устали собирать советы, хотя каждый новый ответ только добавляет вариантов. Короткая прогулка в одиночестве или чашка чая без новостей может вернуть ощущение, что вы сами думаете о вопросе. Уединение здесь не означает, что нужно справляться без людей. Оно помогает понять, с каким вопросом хочется вернуться к другим и какая помощь на самом деле пригодится.",
@@ -167,8 +207,12 @@
       "en": "When circumstances change, flexibility can do more for you than trying to force the old plan back into place."
     },
     "advice": {
-      "ru": "Для одного плана, зависящего от чужого ответа или расписания, заранее придумайте запасной вариант. Вопрос для размышления: Что остаётся в моих руках, даже если день пойдёт не так, как я рассчитываю?",
-      "en": "Make a backup for one plan that depends on someone else’s reply or schedule. Reflection question: What is still in my hands if the day doesn’t go the way I expected?"
+      "ru": "Для одного плана, зависящего от чужого ответа или расписания, заранее придумайте запасной вариант.",
+      "en": "Make a backup for one plan that depends on someone else’s reply or schedule."
+    },
+    "reflection": {
+      "ru": "Что остаётся в моих руках, даже если день пойдёт не так, как я рассчитываю?",
+      "en": "What is still in my hands if the day doesn’t go the way I expected?"
     },
     "extended": {
       "ru": "Колесо Фортуны напоминает, что не у каждого поворота дня есть скрытый смысл или виноватый. Перенос встречи может расстроить, а освободившийся час — пригодиться, но одно не обязано компенсировать другое. Когда план сдвигается, сперва полезно различить, на что вы влияете, а что уже случилось без вашего участия. Гибкость не требует радоваться любым переменам. Можно сердиться на перемены и всё же выбрать, как распорядиться временем, которое оказалось у вас в руках.",
@@ -183,8 +227,12 @@
       "en": "Today is about a fair assessment: distinguish facts from impressions and consider the effect on everyone involved."
     },
     "advice": {
-      "ru": "Перед спорным решением запишите один проверяемый факт и один критерий, который готовы применить к обеим сторонам. Вопрос для размышления: Оценил бы я эту ситуацию так же, если бы стороны поменялись местами?",
-      "en": "Before a disputed decision, write down one verifiable fact and one standard you would apply to both sides. Reflection question: Would I judge this the same way if the people involved swapped places?"
+      "ru": "Перед спорным решением запишите один проверяемый факт и один критерий, который готовы применить к обеим сторонам.",
+      "en": "Before a disputed decision, write down one verifiable fact and one standard you would apply to both sides."
+    },
+    "reflection": {
+      "ru": "Оценил бы я эту ситуацию так же, если бы стороны поменялись местами?",
+      "en": "Would I judge this the same way if the people involved swapped places?"
     },
     "extended": {
       "ru": "Справедливость полезна, когда хочется принять решение по первому впечатлению или просто встать на сторону знакомого человека. Иногда стоит перечитать переписку: то, что вы считали нарушенным обещанием, могло вообще не быть оговорено. Честный разбор не сводится к поиску виноватого. Он может показать, где нужно признать свою часть ответственности или яснее обозначить условия на будущее. При этом уважение к чувствам не мешает проверять факты: неприятный разговор не становится автоматически несправедливым.",
@@ -199,8 +247,12 @@
       "en": "A pause can offer a new angle, especially when your usual approach is keeping you stuck."
     },
     "advice": {
-      "ru": "Перепишите один застрявший вопрос с точки зрения человека, на которого повлияет ваше решение. Вопрос для размышления: Что я увижу, если временно перестану искать ответ привычным способом?",
-      "en": "Rewrite one stubborn question from the perspective of someone your decision will affect. Reflection question: What might I see if I stop looking for an answer in the usual way?"
+      "ru": "Перепишите один застрявший вопрос с точки зрения человека, на которого повлияет ваше решение.",
+      "en": "Rewrite one stubborn question from the perspective of someone your decision will affect."
+    },
+    "reflection": {
+      "ru": "Что я увижу, если временно перестану искать ответ привычным способом?",
+      "en": "What might I see if I stop looking for an answer in the usual way?"
     },
     "extended": {
       "ru": "Повешенный смотрит на мир из непривычного положения. В повседневности такой поворот возможен, когда вы перестаёте спорить с задачей и пробуете спросить, почему она вообще поставлена именно так. Может выясниться, что срок обсуждаем, а условие, которое казалось обязательным, вы придумали сами. Вынужденное ожидание не обязательно приятно или полезно. Но если прямо сейчас ничего не сдвинуть, короткая осмысленная пауза отличается от бессрочного откладывания: после неё у вас будет другой вопрос или более ясное решение.",
@@ -215,8 +267,12 @@
       "en": "An ending makes room, but you don’t need to know right away what will fill it."
     },
     "advice": {
-      "ru": "Выберите одно дело, потерявшее смысл, и отметьте в списке, что сознательно закрываете его, а не откладываете. Вопрос для размышления: Какое обязательство я продолжаю нести только потому, что когда-то его взял?",
-      "en": "Choose one task that no longer serves a purpose and mark it as deliberately closed rather than postponed. Reflection question: Which commitment am I keeping only because I once took it on?"
+      "ru": "Выберите одно дело, потерявшее смысл, и отметьте в списке, что сознательно закрываете его, а не откладываете.",
+      "en": "Choose one task that no longer serves a purpose and mark it as deliberately closed rather than postponed."
+    },
+    "reflection": {
+      "ru": "Какое обязательство я продолжаю нести только потому, что когда-то его взял?",
+      "en": "Which commitment am I keeping only because I once took it on?"
     },
     "extended": {
       "ru": "Название карты Смерть может пугать, но в формате карты дня она не предсказывает чью-либо смерть. Речь о смене этапа: старый порядок, роль или замысел больше не подходят, хотя с ними связано много труда. Закрыть ненужный проект или перестать поддерживать выдохшуюся привычку бывает странно даже при ясном решении. Не обязательно немедленно радоваться переменам и заполнять освободившееся время. Иногда достаточно признать, что прежняя глава закончилась, а накопленный в ней опыт всё равно остаётся вашим.",
@@ -231,8 +287,12 @@
       "en": "Look for a workable mix of needs, not perfect balance under every set of circumstances."
     },
     "advice": {
-      "ru": "Возьмите один перегруженный отрезок дня и поставьте в календарь десятиминутный промежуток между двумя делами. Вопрос для размышления: Какую крайность я выбираю, когда можно сделать небольшую поправку?",
-      "en": "Find one crowded stretch of your day and put a ten-minute gap between two items on your calendar. Reflection question: What extreme do I go to when a small adjustment would do?"
+      "ru": "Возьмите один перегруженный отрезок дня и поставьте в календарь десятиминутный промежуток между двумя делами.",
+      "en": "Find one crowded stretch of your day and put a ten-minute gap between two items on your calendar."
+    },
+    "reflection": {
+      "ru": "Какую крайность я выбираю, когда можно сделать небольшую поправку?",
+      "en": "What extreme do I go to when a small adjustment would do?"
     },
     "extended": {
       "ru": "Умеренность изображает смешивание, а не строгий подсчёт равных порций. Сегодня работа, отдых и общение могут требовать разного количества внимания; это не значит, что вы плохо распределяете день. Возможно, нужен промежуток после трудного разговора, чтобы не приносить его напряжение в следующий. Или задача окажется легче, если не пытаться решить её одним длинным рывком. Подходящий ритм узнаётся по тому, что его можно выдерживать без постоянного восстановления после собственных усилий. Иногда небольшая поправка полезнее полной переделки расписания.",
@@ -247,8 +307,12 @@
       "en": "Notice where quick pleasure or relief quietly narrows your freedom to choose."
     },
     "advice": {
-      "ru": "Прежде чем снова открыть приложение, в котором пропадает время, поставьте таймер на десять минут. Вопрос для размышления: Что я получаю от этой привычки и чем за это расплачиваюсь?",
-      "en": "Before reopening an app you tend to lose time in, set a timer for ten minutes. Reflection question: What does this habit give me, and what does it cost?"
+      "ru": "Прежде чем снова открыть приложение, в котором пропадает время, поставьте таймер на десять минут.",
+      "en": "Before reopening an app you tend to lose time in, set a timer for ten minutes."
+    },
+    "reflection": {
+      "ru": "Что я получаю от этой привычки и чем за это расплачиваюсь?",
+      "en": "What does this habit give me, and what does it cost?"
     },
     "extended": {
       "ru": "Дьявол здесь не про запрет получать удовольствие. Он обращает внимание на привычки и договорённости, из которых всё труднее выйти: например, проверить ленту на минуту и обнаружить, что прошёл час. Часто в таком поведении есть понятная выгода: оно даёт отдых, отвлекает от неприятной задачи или помогает почувствовать себя нужными. Стыд редко объясняет, чего вам не хватает. А вот замеченная цена привычки помогает различить момент, когда вы выбираете удовольствие, и момент, когда действуете автоматически.",
@@ -263,8 +327,12 @@
       "en": "When a familiar plan cracks, see what’s failing before trying to put everything back the way it was."
     },
     "advice": {
-      "ru": "Если сегодня сорвётся план, запишите первое действие, которое поможет ограничить последствия, и начните с него. Вопрос для размышления: Что я пытаюсь сохранить по привычке, хотя оно уже не выдерживает нагрузки?",
-      "en": "If a plan falls through today, write down the first action that would limit the fallout and start there. Reflection question: What am I preserving out of habit even though it no longer holds up?"
+      "ru": "Если сегодня сорвётся план, запишите первое действие, которое поможет ограничить последствия, и начните с него.",
+      "en": "If a plan falls through today, write down the first action that would limit the fallout and start there."
+    },
+    "reflection": {
+      "ru": "Что я пытаюсь сохранить по привычке, хотя оно уже не выдерживает нагрузки?",
+      "en": "What am I preserving out of habit even though it no longer holds up?"
     },
     "extended": {
       "ru": "Башня не обещает катастрофы. Это образ момента, когда выясняется, что опора была слабее, чем казалось: кто-то отменил встречу, расчёт не сошёлся или в общей задаче обнаружилась ошибка. Первая реакция может быть резкой, особенно если многое зависело от прежнего плана. Но не всякую проблему нужно решать целиком в тот же час. Сначала полезно отделить реальный ущерб от страха, что теперь всё плохо. Позже станет легче понять, какую часть можно восстановить, а какую лучше устроить иначе.",
@@ -279,8 +347,12 @@
       "en": "Hope can be modest today: it’s enough to see that you can still move in a direction that matters."
     },
     "advice": {
-      "ru": "Запишите один небольшой признак улучшения там, где вы давно ждёте больших перемен. Вопрос для размышления: Что даёт мне основания надеяться, не требуя от меня закрывать глаза на трудности?",
-      "en": "Write down one small sign of improvement in an area where you’ve been waiting for a bigger change. Reflection question: What gives me reason for hope without asking me to overlook what’s hard?"
+      "ru": "Запишите один небольшой признак улучшения там, где вы давно ждёте больших перемен.",
+      "en": "Write down one small sign of improvement in an area where you’ve been waiting for a bigger change."
+    },
+    "reflection": {
+      "ru": "Что даёт мне основания надеяться, не требуя от меня закрывать глаза на трудности?",
+      "en": "What gives me reason for hope without asking me to overlook what’s hard?"
     },
     "extended": {
       "ru": "Звезда связана с восстановлением доверия после периода, когда трудно было строить планы. В обычном дне это не обязательно выглядит как яркое вдохновение. Иногда вы впервые за долгое время хотите выйти на прогулку, снова открываете старый блокнот или замечаете, что разговор стал чуть спокойнее. Такие вещи не отменяют того, что ещё болит или не решено. Они показывают, что у ситуации есть и другая сторона, а у вас не обязательно должен быть готов весь план восстановления.",
@@ -295,8 +367,12 @@
       "en": "Uncertainty can make a worrying guess feel like a fact; leave room for what you don’t know yet."
     },
     "advice": {
-      "ru": "Если сообщение показалось двусмысленным, задайте один нейтральный уточняющий вопрос вместо ответа на предполагаемый подтекст. Вопрос для размышления: Какую часть своей истории об этой ситуации я пока не могу подтвердить?",
-      "en": "If a message seems ambiguous, ask one neutral question instead of replying to the meaning you’ve inferred. Reflection question: Which part of the story I’m telling myself can’t I confirm yet?"
+      "ru": "Если сообщение показалось двусмысленным, задайте один нейтральный уточняющий вопрос вместо ответа на предполагаемый подтекст.",
+      "en": "If a message seems ambiguous, ask one neutral question instead of replying to the meaning you’ve inferred."
+    },
+    "reflection": {
+      "ru": "Какую часть своей истории об этой ситуации я пока не могу подтвердить?",
+      "en": "Which part of the story I’m telling myself can’t I confirm yet?"
     },
     "extended": {
       "ru": "Луна напоминает, как меняются знакомые очертания при слабом свете. В повседневности это похоже на короткое «хорошо» в переписке, которое в усталости легко прочитать как обиду. Ваше чувство при этом реально, но его объяснение может быть ошибочным. Иногда неясность разрешается простым вопросом, иногда приходится дождаться более подходящего момента или дополнительной информации. Неопределённость неприятна, но не обязывает выбирать самый тревожный сценарий. Пока видна лишь часть картины, можно не назначать её полным ответом.",
@@ -311,8 +387,12 @@
       "en": "Let yourself notice a simple pleasure or a clear result without dismissing it as “only” a small thing."
     },
     "advice": {
-      "ru": "Расскажите одному человеку о конкретной мелочи, которая сегодня вышла хорошо и которой вам хочется поделиться. Вопрос для размышления: Какую радость я обычно пропускаю, потому что считаю её недостаточно важной?",
-      "en": "Tell one person about a specific little thing that went well today and that you’d enjoy sharing. Reflection question: What pleasure do I usually miss because I decide it isn’t important enough?"
+      "ru": "Расскажите одному человеку о конкретной мелочи, которая сегодня вышла хорошо и которой вам хочется поделиться.",
+      "en": "Tell one person about a specific little thing that went well today and that you’d enjoy sharing."
+    },
+    "reflection": {
+      "ru": "Какую радость я обычно пропускаю, потому что считаю её недостаточно важной?",
+      "en": "What pleasure do I usually miss because I decide it isn’t important enough?"
     },
     "extended": {
       "ru": "Солнце связано с ясностью и естественным удовольствием от того, что получилось. Это может быть обычный разговор без недомолвок, удачное блюдо или задача, которую вы наконец сделали без напряжения. Чтобы признать хороший момент, не нужно считать удачным весь день или демонстрировать бодрость другим. Приятное не становится менее настоящим рядом с трудным. А если хочется поделиться радостью, её необязательно приукрашивать: простое «мне понравилось, как это вышло» порой лучше показывает, что именно для вас ценно.",
@@ -327,8 +407,12 @@
       "en": "Looking back is useful when it helps you own a choice instead of passing sentence on yourself."
     },
     "advice": {
-      "ru": "Возьмите одно решение, к которому мысленно возвращаетесь, и запишите, что в похожей ситуации сделали бы иначе. Вопрос для размышления: Какой вывод я могу взять из прошлого, не превращая его в ярлык для себя?",
-      "en": "Pick one decision you keep revisiting and write down what you would do differently in a similar situation. Reflection question: What can I learn from the past without turning it into a label for myself?"
+      "ru": "Возьмите одно решение, к которому мысленно возвращаетесь, и запишите, что в похожей ситуации сделали бы иначе.",
+      "en": "Pick one decision you keep revisiting and write down what you would do differently in a similar situation."
+    },
+    "reflection": {
+      "ru": "Какой вывод я могу взять из прошлого, не превращая его в ярлык для себя?",
+      "en": "What can I learn from the past without turning it into a label for myself?"
     },
     "extended": {
       "ru": "Суд здесь скорее пробуждение, чем наказание. Иногда знакомая история звучит иначе, потому что теперь вы видите собственную роль и понимаете, чего раньше не замечали. Можно, например, признать, что откладывали трудный разговор и этим увеличили недопонимание. Такое признание не требует всю жизнь считать себя плохим собеседником. Оно полезно, когда из него вырастает новое действие или более точное решение. Не всё прошлое можно исправить, но можно перестать отвечать на него тем же привычным способом.",
@@ -343,8 +427,12 @@
       "en": "Take notice of an ending instead of instantly turning the finished result into a stepping stone to something bigger."
     },
     "advice": {
-      "ru": "Закройте одно действительно законченное дело и запишите одной фразой, чему оно вас научило. Вопрос для размышления: Что я уже могу назвать завершённым, даже если мог бы совершенствовать это дальше?",
-      "en": "Close one genuinely finished task and write a sentence about what it taught you. Reflection question: What can I call finished even if I could keep improving it?"
+      "ru": "Закройте одно действительно законченное дело и запишите одной фразой, чему оно вас научило.",
+      "en": "Close one genuinely finished task and write a sentence about what it taught you."
+    },
+    "reflection": {
+      "ru": "Что я уже могу назвать завершённым, даже если мог бы совершенствовать это дальше?",
+      "en": "What can I call finished even if I could keep improving it?"
     },
     "extended": {
       "ru": "Мир связан с ощущением целого, когда разные усилия складываются в понятный результат. Вы могли собрать документы, закончить курс или наконец согласовать план, который долго не складывался. В такой момент легко сразу найти следующий недостаток или обесценить результат, потому что со стороны он выглядит обыкновенно. Завершённое не обязано быть безупречным. Возможность назвать итог помогает сохранить опыт и отдохнуть, прежде чем браться за новое. А последний необходимый шаг отличается от бесконечной полировки, которая мешает признать работу готовой.",
@@ -359,8 +447,12 @@
       "en": "Test a spark of interest before turning it into a big project."
     },
     "advice": {
-      "ru": "Дайте новой идее десять минут: попробуйте самый простой её фрагмент без покупок и обещаний. Вопрос для размышления: Что мне хочется сделать из любопытства, даже если это ни во что большое не вырастет?",
-      "en": "Give a new idea ten minutes: try its simplest part without buying anything or making a commitment. Reflection question: What would I do out of curiosity even if it never grew into anything bigger?"
+      "ru": "Дайте новой идее десять минут: попробуйте самый простой её фрагмент без покупок и обещаний.",
+      "en": "Give a new idea ten minutes: try its simplest part without buying anything or making a commitment."
+    },
+    "reflection": {
+      "ru": "Что мне хочется сделать из любопытства, даже если это ни во что большое не вырастет?",
+      "en": "What would I do out of curiosity even if it never grew into anything bigger?"
     },
     "extended": {
       "ru": "Туз Жезлов — про момент, когда от одной мысли хочется встать и что-то начать. Например, после разговора вы вдруг хотите нарисовать афишу, попробовать новый рецепт или собрать людей на прогулку. Свежий интерес даёт энергию, но ничего не говорит о том, сколько времени и сил понадобится дальше. Короткая проба полезна и в том случае, если восторг пройдёт: она покажет, что именно вас зацепило. Иногда приятен не весь замысел, а одна его часть, которую можно оставить себе.",
@@ -375,8 +467,12 @@
       "en": "The familiar is comfortable, but you can look at another direction today without dropping everything at once."
     },
     "advice": {
-      "ru": "Сравните два маршрута к одной цели по одному важному для вас условию: времени, цене или свободе действий. Вопрос для размышления: Что я выбрал бы, если бы привычный вариант перестал считаться единственным?",
-      "en": "Compare two routes to one goal on a point that matters to you: time, cost, or freedom to act. Reflection question: What would I choose if the familiar option stopped being the only one?"
+      "ru": "Сравните два маршрута к одной цели по одному важному для вас условию: времени, цене или свободе действий.",
+      "en": "Compare two routes to one goal on a point that matters to you: time, cost, or freedom to act."
+    },
+    "reflection": {
+      "ru": "Что я выбрал бы, если бы привычный вариант перестал считаться единственным?",
+      "en": "What would I choose if the familiar option stopped being the only one?"
     },
     "extended": {
       "ru": "Двойка Жезлов — момент между тем, что уже устроено, и тем, что ещё можно попробовать. Например, у вас есть понятный способ работать, но интересует другая роль. Или хочется поехать в новое место, хотя проверенный вариант проще. В этой карте важно не столько отправиться в путь, сколько посмотреть, на каких условиях вы готовы это сделать. Маленькое сравнение делает перспективу конкретной: выбор между двумя маршрутами отличается от выбора между безопасностью и мечтой, будто одно обязательно исключает другое.",
@@ -391,8 +487,12 @@
       "en": "The first step is behind you; give it time and decide how you’ll recognize progress."
     },
     "advice": {
-      "ru": "Поставьте дату проверки для одного начатого дела и запишите, какой отклик будете считать полезным. Вопрос для размышления: Что я могу подготовить, пока результат ещё от меня не зависит?",
-      "en": "Set a check-in date for one thing you’ve started and write down what kind of response would be useful. Reflection question: What can I get ready while the outcome is out of my hands?"
+      "ru": "Поставьте дату проверки для одного начатого дела и запишите, какой отклик будете считать полезным.",
+      "en": "Set a check-in date for one thing you’ve started and write down what kind of response would be useful."
+    },
+    "reflection": {
+      "ru": "Что я могу подготовить, пока результат ещё от меня не зависит?",
+      "en": "What can I get ready while the outcome is out of my hands?"
     },
     "extended": {
       "ru": "Тройка Жезлов похожа на ожидание ответа после отправленного предложения. Начальный труд уже сделан, но часть происходящего теперь за пределами вашего стола. Это промежуток, когда легко либо дёргать других каждый час, либо забыть о деле совсем. Между этими крайностями есть место для подготовки: что пригодится, если ответ будет положительным, что вы уточните, если он окажется неясным. Признак прогресса не обязательно громкий. Иногда достаточно подтверждения, что письмо прочитали, или вопроса, который показывает настоящий интерес.",
@@ -407,8 +507,12 @@
       "en": "Linger where it feels good to be with others and mark the part of the journey you’ve already made."
     },
     "advice": {
-      "ru": "Предложите одному человеку коротко отметить общий результат: например, выпить чаю после завершённого дела. Вопрос для размышления: Где мне уже есть на что опереться, хотя я привык замечать только то, чего нет?",
-      "en": "Invite someone to mark a shared result briefly, perhaps with a cup of tea after finishing the work. Reflection question: Where do I already have support, even though I’m used to noticing what’s missing?"
+      "ru": "Предложите одному человеку коротко отметить общий результат: например, выпить чаю после завершённого дела.",
+      "en": "Invite someone to mark a shared result briefly, perhaps with a cup of tea after finishing the work."
+    },
+    "reflection": {
+      "ru": "Где мне уже есть на что опереться, хотя я привык замечать только то, чего нет?",
+      "en": "Where do I already have support, even though I’m used to noticing what’s missing?"
     },
     "extended": {
       "ru": "Четвёрка Жезлов связана с передышкой, которую можно разделить. Не обязательно ждать большого праздника: переезд может ещё не закончиться, но первый вечер в обустроенной комнате уже стоит заметить. Так же бывает в команде, когда важный этап позади, хотя впереди много работы. Эта остановка нужна не для красивого отчёта. Она помогает вспомнить, с кем получился результат и где вам хватает чувства принадлежности. Иногда простая знакомая обстановка работает лучше, чем затейливое мероприятие, которое требует снова выкладываться.",
@@ -423,8 +527,12 @@
       "en": "Clashing opinions can clarify the job if the discussion doesn’t turn into a fight for the last word."
     },
     "advice": {
-      "ru": "Когда разговор начнёт ходить по кругу, спросите: «О чём мы согласны, даже если предлагаем разные решения?» Вопрос для размышления: Я спорю ради лучшего результата или ради того, чтобы моё мнение победило?",
-      "en": "When a discussion starts going in circles, ask, “What do we agree on, even if our solutions are different?” Reflection question: Am I arguing for a better result or to make sure my opinion wins?"
+      "ru": "Когда разговор начнёт ходить по кругу, спросите: «О чём мы согласны, даже если предлагаем разные решения?»",
+      "en": "When a discussion starts going in circles, ask, “What do we agree on, even if our solutions are different?”"
+    },
+    "reflection": {
+      "ru": "Я спорю ради лучшего результата или ради того, чтобы моё мнение победило?",
+      "en": "Am I arguing for a better result or to make sure my opinion wins?"
     },
     "extended": {
       "ru": "Пятёрка Жезлов напоминает групповое обсуждение, где у всех есть энергия, но пока нет общего ритма. Это может выглядеть как пять идей, высказанных одновременно, или как борьба за время в расписании. Разные подходы не обязательно означают личный конфликт. Иногда они выводят наружу то, чего никто не учёл в своём плане. Но если люди перестают слышать друг друга, соревнование расходует силы впустую. Один общий пункт способен вернуть разговор к делу, не требуя, чтобы все сразу согласились.",
@@ -439,8 +547,12 @@
       "en": "You can accept recognition calmly: it acknowledges the work without defining your entire worth."
     },
     "advice": {
-      "ru": "Если получите похвалу, ответьте простым «спасибо» и назовите один свой вклад без оправданий. Вопрос для размышления: Могу ли я признать свой успех, не превращая его в обязанность всегда быть на высоте?",
-      "en": "If someone praises you, say a simple “thank you” and name one thing you contributed without playing it down. Reflection question: Can I acknowledge a success without making it my job to excel all the time?"
+      "ru": "Если получите похвалу, ответьте простым «спасибо» и назовите один свой вклад без оправданий.",
+      "en": "If someone praises you, say a simple “thank you” and name one thing you contributed without playing it down."
+    },
+    "reflection": {
+      "ru": "Могу ли я признать свой успех, не превращая его в обязанность всегда быть на высоте?",
+      "en": "Can I acknowledge a success without making it my job to excel all the time?"
     },
     "extended": {
       "ru": "Шестёрка Жезлов изображает момент, когда усилие становится заметным другим. Возможно, коллега поблагодарит вас за результат или близкий увидит, сколько работы стояло за обычным делом. Бывает, что проще отшутиться или сказать, будто всё произошло само. Эта карта предлагает признать действительный вклад, в том числе вклад тех, кто помогал. При этом внимание не должно становиться единственным мерилом качества. Если сегодня никто не заметил хорошую работу, это не отменяет ни её, ни ваших усилий.",
@@ -455,8 +567,12 @@
       "en": "Not every objection calls for a battle; choose which boundaries and decisions are worth defending."
     },
     "advice": {
-      "ru": "Для одного повторяющегося давления приготовьте короткую фразу отказа, которую сможете произнести без длинных объяснений. Вопрос для размышления: Что мне важно отстоять, а что я защищаю только из нежелания уступать?",
-      "en": "Prepare a short refusal for one recurring pressure, something you can say without a long explanation. Reflection question: What matters enough to defend, and what am I defending only because I hate giving ground?"
+      "ru": "Для одного повторяющегося давления приготовьте короткую фразу отказа, которую сможете произнести без длинных объяснений.",
+      "en": "Prepare a short refusal for one recurring pressure, something you can say without a long explanation."
+    },
+    "reflection": {
+      "ru": "Что мне важно отстоять, а что я защищаю только из нежелания уступать?",
+      "en": "What matters enough to defend, and what am I defending only because I hate giving ground?"
     },
     "extended": {
       "ru": "Семёрка Жезлов показывает ситуацию, в которой вашу позицию приходится удерживать. Например, кто-то снова просит вас поработать после оговорённого времени, или команда предлагает убрать условие, важное для результата. Объяснить свою границу один раз бывает полезно; защищать её в каждом новом круге разговора не всегда нужно. При этом несогласие других не доказывает, что вы правы. Можно выслушать полезное замечание и всё равно не уступить в том, что для вас принципиально. Твёрдость не обязана звучать враждебно.",
@@ -471,8 +587,12 @@
       "en": "When things speed up, short, clear communication keeps momentum from turning into a scramble."
     },
     "advice": {
-      "ru": "Если одновременно пришло много сообщений, начните с того ответа, от которого зависит чужой следующий шаг. Вопрос для размышления: Какое действие сейчас действительно ускорит дело, а какое только создаст ощущение срочности?",
-      "en": "If several messages arrive at once, start with the reply that lets someone else take their next step. Reflection question: What would actually move things along, and what would merely make them feel urgent?"
+      "ru": "Если одновременно пришло много сообщений, начните с того ответа, от которого зависит чужой следующий шаг.",
+      "en": "If several messages arrive at once, start with the reply that lets someone else take their next step."
+    },
+    "reflection": {
+      "ru": "Какое действие сейчас действительно ускорит дело, а какое только создаст ощущение срочности?",
+      "en": "What would actually move things along, and what would merely make them feel urgent?"
     },
     "extended": {
       "ru": "Восьмёрка Жезлов похожа на тот час, когда несколько давно ожидаемых ответов приходят почти сразу. В таком темпе приятно почувствовать движение, но легко перепутать сроки, принять предварительную договорённость за окончательную или ответить не на тот вопрос. День подходит для задач, которые уже готовы сдвинуться: письмо написано, осталось отправить; детали согласованы, осталось подтвердить. Скорость полезна, если у неё есть направление. Иногда самое быстрое решение — одно точное сообщение вместо пяти ответов, которые потом придётся уточнять.",
@@ -487,8 +607,12 @@
       "en": "Perseverance helps until it becomes a habit of expecting trouble even when conditions have improved."
     },
     "advice": {
-      "ru": "Назовите одно условие, при котором вы готовы продолжать утомительное дело, и запишите его заранее. Вопрос для размышления: Я защищаю себя от нынешнего риска или всё ещё отвечаю на прошлый опыт?",
-      "en": "Name one condition under which you’re willing to continue a tiring task, and write it down in advance. Reflection question: Am I protecting myself from a present risk or still responding to an old experience?"
+      "ru": "Назовите одно условие, при котором вы готовы продолжать утомительное дело, и запишите его заранее.",
+      "en": "Name one condition under which you’re willing to continue a tiring task, and write it down in advance."
+    },
+    "reflection": {
+      "ru": "Я защищаю себя от нынешнего риска или всё ещё отвечаю на прошлый опыт?",
+      "en": "Am I protecting myself from a present risk or still responding to an old experience?"
     },
     "extended": {
       "ru": "Девятка Жезлов — про настороженность после долгой нагрузки. Когда раньше вас подводили, понятно, почему даже обычная просьба вызывает напряжение. Такой опыт может подсказать, где нужен запас времени или ясное соглашение. Но он не всегда верно описывает людей и обстоятельства, которые перед вами сегодня. Полезно отличить реальный сигнал от усталости, из-за которой всё кажется угрозой. Продолжать можно не на одном упрямстве: иногда помогает заранее понятная точка остановки, а иногда задача становится посильной, когда вы больше не несёте её одни.",
@@ -503,8 +627,12 @@
       "en": "Being overloaded doesn’t always mean trying harder; sometimes it means carrying less."
     },
     "advice": {
-      "ru": "Выберите одно дело из сегодняшнего списка и договоритесь о переносе или передаче, вместо того чтобы молча тянуть его дальше. Вопрос для размышления: За какую задачу я держусь, хотя её не обязательно выполнять именно мне?",
-      "en": "Choose one item on today’s list and arrange to move or hand it off instead of carrying it in silence. Reflection question: Which job am I holding on to even though it doesn’t have to be mine?"
+      "ru": "Выберите одно дело из сегодняшнего списка и договоритесь о переносе или передаче, вместо того чтобы молча тянуть его дальше.",
+      "en": "Choose one item on today’s list and arrange to move or hand it off instead of carrying it in silence."
+    },
+    "reflection": {
+      "ru": "За какую задачу я держусь, хотя её не обязательно выполнять именно мне?",
+      "en": "Which job am I holding on to even though it doesn’t have to be mine?"
     },
     "extended": {
       "ru": "Десятка Жезлов узнаваема в момент, когда с утра список дел уже тяжелее, чем весь доступный день. Возможно, вы согласились помочь нескольким людям, причём каждый видит только свою просьбу. Или продолжаете тащить старую обязанность, хотя для неё давно можно придумать другой порядок. Довести всё до конца своими силами иногда возможно, но цена бывает выше результата. Карта предлагает посмотреть на нагрузку целиком: тот факт, что каждую задачу по отдельности вы можете выполнить, ещё не делает их вместе посильными.",
@@ -519,8 +647,12 @@
       "en": "Act like a curious beginner: one good question can be worth more than trying to look skilled right away."
     },
     "advice": {
-      "ru": "Задайте человеку, занятому интересным вам делом, один конкретный вопрос о том, с чего лучше начать. Вопрос для размышления: Что я попробовал бы, если бы не нужно было сразу показывать хороший результат?",
-      "en": "Ask someone who does something you’re interested in one specific question about where to begin. Reflection question: What would I try if I didn’t have to get a good result right away?"
+      "ru": "Задайте человеку, занятому интересным вам делом, один конкретный вопрос о том, с чего лучше начать.",
+      "en": "Ask someone who does something you’re interested in one specific question about where to begin."
+    },
+    "reflection": {
+      "ru": "Что я попробовал бы, если бы не нужно было сразу показывать хороший результат?",
+      "en": "What would I try if I didn’t have to get a good result right away?"
     },
     "extended": {
       "ru": "Паж Жезлов показывает живой интерес к тому, с чем вы ещё только знакомитесь. Возможно, вас увлечёт чужое хобби или захочется проверить идею, которая кажется немного странной. В таком настроении легко набрать материалов на месяц и потратить весь вечер на подготовку вместо первого знакомства. Карта предлагает удовольствие от самой разведки: можно задать наивный вопрос, попробовать один приём и не делать из этого обещание стать экспертом. Не знать пока, ваше ли это, совершенно нормально.",
@@ -535,8 +667,12 @@
       "en": "A burst of energy can get you moving, but check that it doesn’t force others to match your pace."
     },
     "advice": {
-      "ru": "Прежде чем согласиться на внезапный план, проверьте в календаре, какое обещание он может вытеснить. Вопрос для размышления: Где моя скорость помогает, а где из-за неё кто-то остаётся с последствиями?",
-      "en": "Before saying yes to a sudden plan, check your calendar for any promise it would displace. Reflection question: Where does my speed help, and where does it leave someone else with the consequences?"
+      "ru": "Прежде чем согласиться на внезапный план, проверьте в календаре, какое обещание он может вытеснить.",
+      "en": "Before saying yes to a sudden plan, check your calendar for any promise it would displace."
+    },
+    "reflection": {
+      "ru": "Где моя скорость помогает, а где из-за неё кто-то остаётся с последствиями?",
+      "en": "Where does my speed help, and where does it leave someone else with the consequences?"
     },
     "extended": {
       "ru": "Рыцарь Жезлов любит момент старта: получилось увлечься, и хочется немедленно действовать. Это полезно там, где вы слишком долго собирались с духом. Но та же энергия может привести к поспешному «я всё устрою», после которого обнаружится забытый срок или чужая зависимость от ваших слов. Сегодня не обязательно гасить энтузиазм ради полной определённости. Достаточно проверить ближайшие последствия, прежде чем увлекать за собой других. Если план выдержал эту проверку, действовать быстро может быть как раз уместно.",
@@ -551,8 +687,12 @@
       "en": "Take up space warmly and with confidence without becoming responsible for the mood of the whole room."
     },
     "advice": {
-      "ru": "Выскажите одно предпочтение прямо в разговоре, где обычно говорите: «Мне всё равно». Вопрос для размышления: Как я проявляюсь, когда мне не нужно ни прятаться, ни никого впечатлять?",
-      "en": "State one real preference in a conversation where you usually say, “I don’t mind.” Reflection question: How do I show up when I don’t have to hide or impress anyone?"
+      "ru": "Выскажите одно предпочтение прямо в разговоре, где обычно говорите: «Мне всё равно».",
+      "en": "State one real preference in a conversation where you usually say, “I don’t mind.”"
+    },
+    "reflection": {
+      "ru": "Как я проявляюсь, когда мне не нужно ни прятаться, ни никого впечатлять?",
+      "en": "How do I show up when I don’t have to hide or impress anyone?"
     },
     "extended": {
       "ru": "Королева Жезлов связана с уверенностью, рядом с которой не обязательно становиться тише другим людям. Это может быть приглашение, сделанное от души, или мысль, высказанная без извинений за то, что она у вас есть. Иногда желание оставаться приятными заставляет угадывать чужие ожидания и скрывать собственные вкусы. Сегодня полезно заметить, где такая осторожность уже лишает вас участия. Теплота не требует постоянной доступности, а явное предпочтение не делает вас требовательными. Оно даёт другим возможность узнать вас, а не только вашу готовность подстроиться.",
@@ -567,8 +707,12 @@
       "en": "Leadership today means naming a direction clearly enough for others to act without constant instructions."
     },
     "advice": {
-      "ru": "Сформулируйте для одного совместного дела ожидаемый результат в одном предложении, оставив способ выполнения открытым. Вопрос для размышления: Где я могу дать направление, не забирая у других право выбирать способ?",
-      "en": "For one shared task, describe the desired result in a sentence and leave the way of achieving it open. Reflection question: Where can I give direction without taking away other people’s choice of method?"
+      "ru": "Сформулируйте для одного совместного дела ожидаемый результат в одном предложении, оставив способ выполнения открытым.",
+      "en": "For one shared task, describe the desired result in a sentence and leave the way of achieving it open."
+    },
+    "reflection": {
+      "ru": "Где я могу дать направление, не забирая у других право выбирать способ?",
+      "en": "Where can I give direction without taking away other people’s choice of method?"
     },
     "extended": {
       "ru": "Король Жезлов смотрит дальше отдельной задачи и помогает увидеть, ради чего она вообще нужна. В совместном деле это может быть разница между списком распоряжений и ясной картиной того, что вы хотите получить. Увлечённый человек легко заражает других своим замыслом, но может принять их молчание за согласие. Если люди понимают цель, они способны предложить пути, которых вы не заметили. Сегодня полезна не самая громкая власть, а способность держать направление и давать другим достаточно свободы для самостоятельной работы.",
@@ -583,8 +727,12 @@
       "en": "Make room for a new feeling without asking it to turn into something bigger right away."
     },
     "advice": {
-      "ru": "Запишите одну вещь, которая вас сегодня тронула, и назовите чувство одним словом. Вопрос для размышления: Какое чувство я готов заметить, не пытаясь сразу объяснить его или кому-то показать?",
-      "en": "Write down one thing that moved you today and name the feeling in one word. Reflection question: What feeling am I willing to notice without explaining it or showing it to anyone yet?"
+      "ru": "Запишите одну вещь, которая вас сегодня тронула, и назовите чувство одним словом.",
+      "en": "Write down one thing that moved you today and name the feeling in one word."
+    },
+    "reflection": {
+      "ru": "Какое чувство я готов заметить, не пытаясь сразу объяснить его или кому-то показать?",
+      "en": "What feeling am I willing to notice without explaining it or showing it to anyone yet?"
     },
     "extended": {
       "ru": "Туз Кубков похож на первую волну тепла, когда вас неожиданно услышали или вы встретили что-то красивое в обычном месте. Это может быть не радость в чистом виде, а нежность, благодарность или облегчение. Иногда хочется немедленно решить, что означает такое чувство и к чему оно обязывает. Но можно просто позволить ему побыть рядом. Открытость не требует рассказывать всё окружающим. Иногда лучший знак внимания к себе — не прогнать чувство только потому, что оно застало врасплох.",
@@ -599,8 +747,12 @@
       "en": "Reciprocity starts when both people can say what they want and listen to the answer."
     },
     "advice": {
-      "ru": "В одном важном разговоре озвучьте своё пожелание и спросите собеседника, как это выглядит с его стороны. Вопрос для размышления: Где я принимаю своё желание близости за доказательство, что другой человек хочет того же?",
-      "en": "In one important conversation, state a wish and ask the other person how it looks from their side. Reflection question: Where am I taking my wish for closeness as proof that someone else wants the same thing?"
+      "ru": "В одном важном разговоре озвучьте своё пожелание и спросите собеседника, как это выглядит с его стороны.",
+      "en": "In one important conversation, state a wish and ask the other person how it looks from their side."
+    },
+    "reflection": {
+      "ru": "Где я принимаю своё желание близости за доказательство, что другой человек хочет того же?",
+      "en": "Where am I taking my wish for closeness as proof that someone else wants the same thing?"
     },
     "extended": {
       "ru": "Двойка Кубков — не только про влюблённость. Она напоминает о простом ощущении встречи, когда никто не обязан угадывать за другого. Это может происходить между друзьями, коллегами или в разговоре после ссоры. Два человека необязательно чувствуют одинаково; важно, что каждый может откликнуться честно, а не из вежливости. Иногда взаимность видна в мелочи: вы предлагаете помощь, а в ответ слышите, какая поддержка действительно нужна. Такой обмен лучше сближает, чем безупречный жест, придуманный за другого человека.",
@@ -615,8 +767,12 @@
       "en": "Simple company can restore you when you don’t have to play the liveliest person in the room."
     },
     "advice": {
-      "ru": "Отправьте одному другу короткое приглашение на прогулку или чай с конкретным временем. Вопрос для размышления: С кем мне легко разделить обычный день, а не только важные новости?",
-      "en": "Send one friend a short invitation for a walk or tea, suggesting a specific time. Reflection question: Who do I enjoy sharing an ordinary day with, not just important news?"
+      "ru": "Отправьте одному другу короткое приглашение на прогулку или чай с конкретным временем.",
+      "en": "Send one friend a short invitation for a walk or tea, suggesting a specific time."
+    },
+    "reflection": {
+      "ru": "С кем мне легко разделить обычный день, а не только важные новости?",
+      "en": "Who do I enjoy sharing an ordinary day with, not just important news?"
     },
     "extended": {
       "ru": "Тройка Кубков про радость, которой не нужно оправдание. Можно встретиться не ради юбилея или полезного знакомства, а потому что с кем-то приятно смеяться над мелочами. Иногда общение не складывается само: все заняты и ждут, что кто-нибудь другой напишет первым. Маленькое приглашение меняет это без обязательства устраивать большой вечер. И если сегодня вам хочется тишины, это тоже нормально: дружба не измеряется числом встреч. Карта напоминает скорее о живом контакте, чем о необходимости быть среди людей.",
@@ -631,8 +787,12 @@
       "en": "If nothing appeals, check whether you need a different option or a break from being offered things."
     },
     "advice": {
-      "ru": "Прежде чем автоматически отказаться от одного предложения, спросите себя, изменился бы ответ после часа отдыха. Вопрос для размышления: Я не хочу именно этого или сейчас у меня просто нет сил хотеть чего-либо?",
-      "en": "Before automatically declining an offer, ask yourself whether you’d answer differently after an hour’s rest. Reflection question: Do I not want this, or do I simply lack the energy to want anything right now?"
+      "ru": "Прежде чем автоматически отказаться от одного предложения, спросите себя, изменился бы ответ после часа отдыха.",
+      "en": "Before automatically declining an offer, ask yourself whether you’d answer differently after an hour’s rest."
+    },
+    "reflection": {
+      "ru": "Я не хочу именно этого или сейчас у меня просто нет сил хотеть чего-либо?",
+      "en": "Do I not want this, or do I simply lack the energy to want anything right now?"
     },
     "extended": {
       "ru": "Четвёрка Кубков похожа на момент, когда даже приятные варианты кажутся одинаково тусклыми. Можно смотреть на меню, ленту или список планов и ничего не выбирать, потому что внутри слишком много шума. Такой спад бывает сигналом усталости, а не указанием срочно менять жизнь. В то же время привычное «мне ничего не хочется» способно скрыть интересный вариант, которого вы ещё толком не рассмотрели. Не нужно хвататься за первое предложение. Полезнее заметить, после чего вообще возвращается способность откликаться.",
@@ -647,8 +807,12 @@
       "en": "Make room for disappointment without letting it describe the whole day."
     },
     "advice": {
-      "ru": "Запишите две короткие строки об одной неудаче: что потеряно и что всё ещё доступно. Вопрос для размышления: Чего я лишился на самом деле, а что страх заставляет считать потерянным заранее?",
-      "en": "Write two short lines about one setback: what’s been lost and what’s still available. Reflection question: What have I actually lost, and what am I counting as lost already because I’m afraid?"
+      "ru": "Запишите две короткие строки об одной неудаче: что потеряно и что всё ещё доступно.",
+      "en": "Write two short lines about one setback: what’s been lost and what’s still available."
+    },
+    "reflection": {
+      "ru": "Чего я лишился на самом деле, а что страх заставляет считать потерянным заранее?",
+      "en": "What have I actually lost, and what am I counting as lost already because I’m afraid?"
     },
     "extended": {
       "ru": "На Пятёрке Кубков часть чаш опрокинута, а часть ещё стоит. Смысл не в том, чтобы перестать жалеть о пролитом. Если встреча сорвалась или работа не получила ожидаемого отклика, обычный совет «смотри на хорошее» может только раздражать. Но потеря не всегда забирает все возможности разом. Может оставаться человек, с которым можно поговорить, или результат, пригодный в другой задаче. Замечать то, что осталось, не значит обесценивать переживание. Просто вы разрешаете себе видеть больше, чем один болезненный участок картины.",
@@ -663,8 +827,12 @@
       "en": "The past can show what’s missing now without making you go back to the way you lived before."
     },
     "advice": {
-      "ru": "Возьмите одну вещь, которая радовала вас раньше, и верните в сегодняшний день её самый простой элемент. Вопрос для размышления: По чему я скучаю на самом деле: по времени, человеку или ощущению, которое можно найти иначе?",
-      "en": "Pick something you used to enjoy and bring its simplest element into today. Reflection question: What do I really miss: a time, a person, or a feeling I might find another way?"
+      "ru": "Возьмите одну вещь, которая радовала вас раньше, и верните в сегодняшний день её самый простой элемент.",
+      "en": "Pick something you used to enjoy and bring its simplest element into today."
+    },
+    "reflection": {
+      "ru": "По чему я скучаю на самом деле: по времени, человеку или ощущению, которое можно найти иначе?",
+      "en": "What do I really miss: a time, a person, or a feeling I might find another way?"
     },
     "extended": {
       "ru": "Шестёрка Кубков обращается к знакомым мелочам: запаху выпечки, старой песне, простой игре, в которую давно не играли. Воспоминание может согреть и показать потребность, которую вы редко замечаете — например, делать что-то без оценки. Но привычка вспоминать только лучшие эпизоды иногда делает настоящее бледнее, чем оно есть. Не обязательно пытаться восстановить прошлое целиком или искать людей, которых вы переросли. Можно взять одну деталь, которая всё ещё подходит, и оставить остальное в своём времени.",
@@ -679,8 +847,12 @@
       "en": "With many appealing options, compare real demands rather than imagined results."
     },
     "advice": {
-      "ru": "Для одного заманчивого варианта запишите, чего он потребует уже на первой неделе. Вопрос для размышления: Какой вариант мне нравится даже после того, как я представляю его обычную, не самую красивую часть?",
-      "en": "For one tempting option, write down what it would ask of you in the first week. Reflection question: Which option still appeals when I picture its ordinary, less glamorous side?"
+      "ru": "Для одного заманчивого варианта запишите, чего он потребует уже на первой неделе.",
+      "en": "For one tempting option, write down what it would ask of you in the first week."
+    },
+    "reflection": {
+      "ru": "Какой вариант мне нравится даже после того, как я представляю его обычную, не самую красивую часть?",
+      "en": "Which option still appeals when I picture its ordinary, less glamorous side?"
     },
     "extended": {
       "ru": "Семёрка Кубков показывает силу воображения и его ловушку. В голове можно одновременно жить в другом городе, осваивать три увлечения и работать по совершенно новому графику. Мечты полезны: они вытаскивают наружу желания, для которых ещё нет плана. Но при выборе важно помнить, что красивую картинку вы сравниваете с реальными ограничениями. Некоторые идеи теряют блеск уже при мысли о ежедневной рутине; другие становятся от этого ещё интереснее. Первая конкретная деталь отделяет желание попробовать от удовольствия просто пофантазировать.",
@@ -695,8 +867,12 @@
       "en": "Leaving what no longer fits may be more honest than staying because of the effort you’ve invested."
     },
     "advice": {
-      "ru": "Для одного исчерпавшегося занятия сформулируйте, что конкретно должно измениться, чтобы вам имело смысл продолжать. Вопрос для размышления: Если бы я начинал с нуля, выбрал бы я это снова на нынешних условиях?",
-      "en": "For one activity that feels spent, write down what would have to change for continuing to make sense. Reflection question: If I were starting over, would I choose this again on its current terms?"
+      "ru": "Для одного исчерпавшегося занятия сформулируйте, что конкретно должно измениться, чтобы вам имело смысл продолжать.",
+      "en": "For one activity that feels spent, write down what would have to change for continuing to make sense."
+    },
+    "reflection": {
+      "ru": "Если бы я начинал с нуля, выбрал бы я это снова на нынешних условиях?",
+      "en": "If I were starting over, would I choose this again on its current terms?"
     },
     "extended": {
       "ru": "Восьмёрка Кубков похожа на уход не после громкой ссоры, а после тихого признания, что прежнего смысла больше нет. Так бывает с кружком, встречами по привычке или проектом, на который когда-то очень надеялись. Вложенный труд не исчезает от решения остановиться: чему-то вы уже научились. При этом усталость после одного тяжёлого дня ещё не подтверждает, что пора уходить. Полезно различить временную потребность отдохнуть и повторяющееся ощущение, что никакие разумные улучшения не возвращают интереса. Это разные ответы, даже если звучат похоже.",
@@ -711,8 +887,12 @@
       "en": "You can feel content before everything in your life is arranged perfectly."
     },
     "advice": {
-      "ru": "Выберите одно доступное удовольствие и уделите ему десять минут без параллельных задач. Вопрос для размышления: Чего мне сегодня уже достаточно, хотя ещё недавно я бы считал это мелочью?",
-      "en": "Choose one pleasure already available to you and give it ten minutes without multitasking. Reflection question: What feels sufficient today that I would recently have dismissed as minor?"
+      "ru": "Выберите одно доступное удовольствие и уделите ему десять минут без параллельных задач.",
+      "en": "Choose one pleasure already available to you and give it ten minutes without multitasking."
+    },
+    "reflection": {
+      "ru": "Чего мне сегодня уже достаточно, хотя ещё недавно я бы считал это мелочью?",
+      "en": "What feels sufficient today that I would recently have dismissed as minor?"
     },
     "extended": {
       "ru": "Девятка Кубков не обещает исполнения всех желаний. Она предлагает заметить момент, когда то, чего хотелось, уже есть: вкусный завтрак, удачно законченная работа, свободный вечер. Незаметно можно проскочить это состояние, потому что привычнее сразу искать следующую цель. В другой крайности можно хвататься за любое удовольствие лишь бы не столкнуться с неприятным. Разница часто заметна по тому, что остаётся после: удовлетворение не требует срочно повторять его, чтобы опять стало терпимо. Короткое удовольствие вполне ценно, даже если им не с кем или незачем хвастаться.",
@@ -727,8 +907,12 @@
       "en": "Closeness is being able to be yourself with others, not the absence of disagreement."
     },
     "advice": {
-      "ru": "Скажите одному близкому человеку, какой его конкретный поступок помог вам почувствовать себя дома. Вопрос для размышления: Где я чувствую принадлежность без обязанности выглядеть счастливым или удобным для других?",
-      "en": "Tell someone close about one thing they did that helped you feel at home. Reflection question: Where do I belong without having to look happy or be easy for others to deal with?"
+      "ru": "Скажите одному близкому человеку, какой его конкретный поступок помог вам почувствовать себя дома.",
+      "en": "Tell someone close about one thing they did that helped you feel at home."
+    },
+    "reflection": {
+      "ru": "Где я чувствую принадлежность без обязанности выглядеть счастливым или удобным для других?",
+      "en": "Where do I belong without having to look happy or be easy for others to deal with?"
     },
     "extended": {
       "ru": "Десятка Кубков рисует ощущение общего дома, но речь не обязательно о семье по крови или идеальной картинке. Это может быть место, где друзья знают ваши привычки, или разговор, после которого становится спокойно. Общее благополучие состоит не только из приятных моментов: в нём важна возможность говорить о неудобном и не терять связь. Если ваш день не похож на открытку, это не повод считать близость недоступной. Иногда её легче заметить в маленьких повторяющихся вещах: кто-то оставляет вам время договорить или помнит, что для вас важно.",
@@ -743,8 +927,12 @@
       "en": "A sincere response doesn’t have to be smooth; plain, slightly awkward words can say enough today."
     },
     "advice": {
-      "ru": "Напишите одному человеку короткое сообщение: назовите одну вещь, которой искренне рады или за которую благодарны. Вопрос для размышления: Что я хотел бы выразить, если бы не редактировал каждую фразу до полной безличности?",
-      "en": "Send someone a short message naming one thing you’re genuinely glad about or thankful for. Reflection question: What would I express if I didn’t edit every sentence until it sounded impersonal?"
+      "ru": "Напишите одному человеку короткое сообщение: назовите одну вещь, которой искренне рады или за которую благодарны.",
+      "en": "Send someone a short message naming one thing you’re genuinely glad about or thankful for."
+    },
+    "reflection": {
+      "ru": "Что я хотел бы выразить, если бы не редактировал каждую фразу до полной безличности?",
+      "en": "What would I express if I didn’t edit every sentence until it sounded impersonal?"
     },
     "extended": {
       "ru": "Паж Кубков про свежесть чувств, которые ещё не обросли объяснениями. Возможно, вам захочется неожиданно поблагодарить человека, набросать смешной рисунок или помириться после неловкости. Порыв может показаться детским именно потому, что в нём нет привычной защиты. Не обязательно сообщать другому всё, что чувствуете, или ждать, что он ответит в том же тоне. Достаточно небольшого честного жеста. И если слова пока не находятся, это не делает чувство менее настоящим: иногда оно проще выражается через внимание, чем через длинный текст.",
@@ -759,8 +947,12 @@
       "en": "A lovely gesture feels more personal when it respects the other person’s wishes, not just your idea."
     },
     "advice": {
-      "ru": "Прежде чем готовить кому-то сюрприз, уточните один важный для него момент: например, есть ли у него время. Вопрос для размышления: Что я хочу дать этому человеку: внимание или роль в моей красивой истории?",
-      "en": "Before planning a surprise, check one thing that matters to the recipient, such as whether they have time. Reflection question: Am I offering this person attention or casting them in a story I like?"
+      "ru": "Прежде чем готовить кому-то сюрприз, уточните один важный для него момент: например, есть ли у него время.",
+      "en": "Before planning a surprise, check one thing that matters to the recipient, such as whether they have time."
+    },
+    "reflection": {
+      "ru": "Что я хочу дать этому человеку: внимание или роль в моей красивой истории?",
+      "en": "Am I offering this person attention or casting them in a story I like?"
     },
     "extended": {
       "ru": "Рыцарь Кубков умеет придать чувству форму: пригласить, сделать подарок или красиво признаться в том, что важно. Иногда такой порыв украшает обычный день. Но воображение может забежать вперёд и решить за другого, какой реакции вы вправе ждать. Если человек занят или не любит сюрпризы, это не обязательно отказ от вашей заботы. Разница между вниманием и постановкой в том, сколько свободы остаётся у адресата. Можно сохранить теплоту замысла и сделать его проще, чтобы им действительно можно было воспользоваться или без давления отказаться.",
@@ -775,8 +967,12 @@
       "en": "Sensitivity helps you hear someone without making you responsible for every feeling they have."
     },
     "advice": {
-      "ru": "Перед тем как давать совет близкому, спросите, хочет ли он решения или чтобы его просто выслушали. Вопрос для размышления: Где я путаю сочувствие с обязанностью немедленно избавить другого человека от боли?",
-      "en": "Before offering advice, ask whether they want help finding a solution or someone to listen. Reflection question: Where do I confuse compassion with an obligation to take away someone else’s pain at once?"
+      "ru": "Перед тем как давать совет близкому, спросите, хочет ли он решения или чтобы его просто выслушали.",
+      "en": "Before offering advice, ask whether they want help finding a solution or someone to listen."
+    },
+    "reflection": {
+      "ru": "Где я путаю сочувствие с обязанностью немедленно избавить другого человека от боли?",
+      "en": "Where do I confuse compassion with an obligation to take away someone else’s pain at once?"
     },
     "extended": {
       "ru": "Королева Кубков связана со способностью замечать тонкие перемены настроения и оставаться рядом. Это ценно, когда друг рассказывает о трудностях и не хочет немедленного разбора ошибок. Но чуткость не означает, что вы должны угадывать просьбы или быть доступными постоянно. Иногда желание всё взять на себя связано с тем, что вам трудно выдерживать чужую грусть. Тёплый разговор возможен и с границами: ваше внимание полезнее, когда вы предлагаете его добровольно, а не ждёте момента, когда силы закончатся и на смену участию придёт обида.",
@@ -791,8 +987,12 @@
       "en": "A calm response doesn’t mean shutting off feelings; it lets you choose how to express them without extra harm."
     },
     "advice": {
-      "ru": "В напряжённом разговоре назовите своё чувство и одну конкретную просьбу, не приписывая собеседнику намерений. Вопрос для размышления: Что я могу сказать о своём состоянии, не делая из него обвинение другому человеку?",
-      "en": "In a tense conversation, name your feeling and make one specific request without assuming the other person’s motives. Reflection question: What can I say about how I feel without making it an accusation?"
+      "ru": "В напряжённом разговоре назовите своё чувство и одну конкретную просьбу, не приписывая собеседнику намерений.",
+      "en": "In a tense conversation, name your feeling and make one specific request without assuming the other person’s motives."
+    },
+    "reflection": {
+      "ru": "Что я могу сказать о своём состоянии, не делая из него обвинение другому человеку?",
+      "en": "What can I say about how I feel without making it an accusation?"
     },
     "extended": {
       "ru": "Король Кубков показывает взрослое обращение с чувствами не как неподвижное лицо, а как способность держаться в непростом разговоре. Например, вы можете быть расстроены и при этом уточнить, о каком сроке вы действительно договаривались. Сдержанность помогает, если она оставляет место правде о вашем состоянии. Если же каждый ответ звучит как «всё нормально», другой человек не узнает, что нужно обсудить. Важно не выглядеть безупречно уравновешенными, а говорить так, чтобы и чувство, и суть разговора оставались различимыми.",
@@ -807,8 +1007,12 @@
       "en": "One precise phrase can cut through confusion better than another hour of thinking about everything at once."
     },
     "advice": {
-      "ru": "Перепишите одну расплывчатую проблему в виде вопроса, на который можно получить конкретный ответ. Вопрос для размышления: Какой вопрос я на самом деле пытаюсь решить, когда говорю, что не понимаю ситуацию?",
-      "en": "Rewrite one vague problem as a question that can get a concrete answer. Reflection question: What question am I really trying to solve when I say I don’t understand the situation?"
+      "ru": "Перепишите одну расплывчатую проблему в виде вопроса, на который можно получить конкретный ответ.",
+      "en": "Rewrite one vague problem as a question that can get a concrete answer."
+    },
+    "reflection": {
+      "ru": "Какой вопрос я на самом деле пытаюсь решить, когда говорю, что не понимаю ситуацию?",
+      "en": "What question am I really trying to solve when I say I don’t understand the situation?"
     },
     "extended": {
       "ru": "Туз Мечей связан с моментом, когда вы наконец называете проблему прямо. Иногда «всё идёт не так» означает всего лишь, что не согласована дата или непонятно, кто принимает решение. Назвать недостающее — полезнее, чем вести общий спор о том, кто плохо общается. Ясность бывает острой, и её легко спутать с правом говорить без оглядки на собеседника. Самая удачная формулировка не обязательно самая жёсткая: она помогает увидеть суть и понять, что можно сделать дальше, вместо того чтобы прибавлять новый повод защищаться.",
@@ -823,8 +1027,12 @@
       "en": "A pause before choosing makes sense if you know what you’re waiting to learn and when you’ll reconsider."
     },
     "advice": {
-      "ru": "Назначьте срок одному отложенному выбору и до него выясните один факт, который способен изменить решение. Вопрос для размышления: Я жду нужных сведений или надеюсь, что мне вообще не придётся выбирать?",
-      "en": "Set a deadline for one postponed decision and find out one fact that could change your choice before then. Reflection question: Am I waiting for information, or hoping I won’t have to choose at all?"
+      "ru": "Назначьте срок одному отложенному выбору и до него выясните один факт, который способен изменить решение.",
+      "en": "Set a deadline for one postponed decision and find out one fact that could change your choice before then."
+    },
+    "reflection": {
+      "ru": "Я жду нужных сведений или надеюсь, что мне вообще не придётся выбирать?",
+      "en": "Am I waiting for information, or hoping I won’t have to choose at all?"
     },
     "extended": {
       "ru": "Двойка Мечей знакома по ситуациям, когда два варианта устраивают и не устраивают примерно одинаково. Например, разговор можно начать сейчас или после встречи, но у каждого времени есть неудобства. Закрыть вопрос на время бывает разумно, особенно если вы устали или не знаете условия. Сложнее, когда пауза становится способом не признавать, что идеального варианта не будет. Даже небольшое уточнение помогает увидеть, есть ли основания ждать дальше. Иногда выбор становится возможным не из-за полной уверенности, а потому, что вы понимаете, с каким неудобством готовы жить.",
@@ -839,8 +1047,12 @@
       "en": "Pain doesn’t have to become a conclusion right away; first, you can admit that something hurt."
     },
     "advice": {
-      "ru": "Запишите для себя одну фразу о том, что именно было больно, не добавляя обвинения или объяснения. Вопрос для размышления: Мне сейчас нужнее понять, почему это произошло, или дать себе время пережить это?",
-      "en": "Write one private sentence about exactly what hurt, without adding blame or an explanation. Reflection question: Do I need to understand why it happened now, or give myself time to feel it?"
+      "ru": "Запишите для себя одну фразу о том, что именно было больно, не добавляя обвинения или объяснения.",
+      "en": "Write one private sentence about exactly what hurt, without adding blame or an explanation."
+    },
+    "reflection": {
+      "ru": "Мне сейчас нужнее понять, почему это произошло, или дать себе время пережить это?",
+      "en": "Do I need to understand why it happened now, or give myself time to feel it?"
     },
     "extended": {
       "ru": "Тройка Мечей показывает чувство, которое трудно обойти: обиду, разочарование или печальную ясность. Иногда одна честная фраза ранит сильнее долгой неопределённости, хотя по крайней мере становится понятно, о чём горевать. Не нужно выжимать из каждого болезненного разговора немедленный урок или делать вывод обо всех отношениях. Можно признать боль и отложить разбор до момента, когда станет легче думать. Если хочется обратиться за поддержкой, вам не обязательно знать, как рассказать историю правильно. Бывает достаточно назвать то, что в ней оказалось для вас самым трудным.",
@@ -855,8 +1067,12 @@
       "en": "Rest is part of handling pressure, not a reward you earn by finishing your entire list."
     },
     "advice": {
-      "ru": "Поставьте в календарь двадцать минут без задач и уведомлений после самой напряжённой части дня. Вопрос для размышления: Как меняется моя способность решать, когда мне не нужно всё время реагировать?",
-      "en": "Put twenty minutes without tasks or notifications on your calendar after the most intense part of the day. Reflection question: How does my ability to decide change when I don’t have to keep reacting?"
+      "ru": "Поставьте в календарь двадцать минут без задач и уведомлений после самой напряжённой части дня.",
+      "en": "Put twenty minutes without tasks or notifications on your calendar after the most intense part of the day."
+    },
+    "reflection": {
+      "ru": "Как меняется моя способность решать, когда мне не нужно всё время реагировать?",
+      "en": "How does my ability to decide change when I don’t have to keep reacting?"
     },
     "extended": {
       "ru": "Четвёрка Мечей связана с восстановлением после напряжения. Если одна и та же мысль возвращается в каждом перерыве, возможно, вы ещё ни разу не вышли из режима ответа. Смена вкладки или короткий просмотр новостей не всегда дают ту паузу, которая нужна. Иногда полезнее просто лечь, пройтись без наушников или посидеть там, где ничего не требуется решать. Такая остановка не отменяет обязательств и не обещает внезапной ясности. Она даёт передышку, после которой легче заметить, какие вопросы действительно требуют вашего внимания.",
@@ -871,8 +1087,12 @@
       "en": "Not every win is worth what you lose along the way, especially in an argument with someone close."
     },
     "advice": {
-      "ru": "Перед очередным ответом в споре закончите фразу: «Мне важно не выиграть, а добиться…». Вопрос для размышления: Если я докажу свою правоту, что от этого станет лучше на практике?",
-      "en": "Before replying again in an argument, finish the sentence, “I’m not trying to win; I want to achieve…” Reflection question: If I prove I’m right, what will actually get better?"
+      "ru": "Перед очередным ответом в споре закончите фразу: «Мне важно не выиграть, а добиться…».",
+      "en": "Before replying again in an argument, finish the sentence, “I’m not trying to win; I want to achieve…”"
+    },
+    "reflection": {
+      "ru": "Если я докажу свою правоту, что от этого станет лучше на практике?",
+      "en": "If I prove I’m right, what will actually get better?"
     },
     "extended": {
       "ru": "Пятёрка Мечей похожа на разговор, после которого можно считать себя победителем, но не хочется встречаться завтра. Иногда дело не в первоначальном разногласии, а в уколах, которые добавились по ходу. Важно не изображать согласие и не сдавать значимую границу ради тишины. Зато можно отказаться от желания объяснить другому, насколько он неправ во всём остальном. Цель разговора помогает выбрать ответ: отстоять условие, признать свою резкость или выйти из перепалки. Даже полезный аргумент мало помогает, если после него никто больше не хочет решать общую задачу.",
@@ -887,8 +1107,12 @@
       "en": "Moving toward calmer conditions can be slow and still count as real progress."
     },
     "advice": {
-      "ru": "Выберите одно изменение среды, которое уменьшит повторяющееся напряжение: например, перенесите трудную работу в более тихое место. Вопрос для размышления: Что я могу изменить вокруг себя, вместо того чтобы снова терпеть те же помехи?",
-      "en": "Change one thing in your surroundings to reduce recurring strain, such as moving difficult work somewhere quieter. Reflection question: What could I change around me instead of putting up with the same interruptions again?"
+      "ru": "Выберите одно изменение среды, которое уменьшит повторяющееся напряжение: например, перенесите трудную работу в более тихое место.",
+      "en": "Change one thing in your surroundings to reduce recurring strain, such as moving difficult work somewhere quieter."
+    },
+    "reflection": {
+      "ru": "Что я могу изменить вокруг себя, вместо того чтобы снова терпеть те же помехи?",
+      "en": "What could I change around me instead of putting up with the same interruptions again?"
     },
     "extended": {
       "ru": "Шестёрка Мечей показывает переход, когда самый шумный участок уже позади, но чувство покоя ещё не вернулось. Так бывает после смены графика, выхода из спора или завершения трудного этапа. Вы можете мысленно возвращаться к прежним подробностям, даже если обстановка стала лучше. Это не значит, что переход не удался. Иногда впереди нужен не вдохновляющий план, а понятный берег: место, время или порядок, в котором проще восстановиться. Не обязательно оставлять всё прошлое на другом берегу; достаточно не давать ему определять каждый следующий шаг.",
@@ -903,8 +1127,12 @@
       "en": "Discretion and secrecy aren’t the same; check whether someone else is paying for what you leave unsaid."
     },
     "advice": {
-      "ru": "Если хотите обойти неудобный разговор, сначала назовите одну часть информации, которую другой человек вправе знать. Вопрос для размышления: Я сохраняю личное пространство или молчу о том, без чего другой не сможет свободно решить?",
-      "en": "If you want to avoid an awkward conversation, identify one piece of information the other person has a right to know. Reflection question: Am I protecting privacy or leaving out what someone needs to make a free choice?"
+      "ru": "Если хотите обойти неудобный разговор, сначала назовите одну часть информации, которую другой человек вправе знать.",
+      "en": "If you want to avoid an awkward conversation, identify one piece of information the other person has a right to know."
+    },
+    "reflection": {
+      "ru": "Я сохраняю личное пространство или молчу о том, без чего другой не сможет свободно решить?",
+      "en": "Am I protecting privacy or leaving out what someone needs to make a free choice?"
     },
     "extended": {
       "ru": "Семёрка Мечей поднимает вопрос о том, как вы действуете, когда прямой путь кажется неудобным. Иногда разумно не делиться черновиком идеи или самостоятельно решить мелкую проблему. Но скрывать существенное условие, чтобы собеседник скорее согласился, — совсем другое дело. Полезно понять, кого защищает тишина и не оставляет ли она кого-то с последствиями, о которых он не знал. Вежливая прямота может быть менее рискованной, чем обходной путь с длинным хвостом объяснений. И наоборот, честный разговор не требует делать чужим достоянием каждую личную подробность.",
@@ -919,8 +1147,12 @@
       "en": "If no options are visible, check which limits are real and which you haven’t felt able to question."
     },
     "advice": {
-      "ru": "Возьмите одно «я не могу» и выясните, существует ли хотя бы одно условие, при котором это возможно. Вопрос для размышления: Какое препятствие я вижу перед собой и на чём основана уверенность, что его нельзя обойти?",
-      "en": "Take one “I can’t” and find out whether there’s any condition under which it would be possible. Reflection question: What obstacle do I see, and why am I certain there’s no way around it?"
+      "ru": "Возьмите одно «я не могу» и выясните, существует ли хотя бы одно условие, при котором это возможно.",
+      "en": "Take one “I can’t” and find out whether there’s any condition under which it would be possible."
+    },
+    "reflection": {
+      "ru": "Какое препятствие я вижу перед собой и на чём основана уверенность, что его нельзя обойти?",
+      "en": "What obstacle do I see, and why am I certain there’s no way around it?"
     },
     "extended": {
       "ru": "Восьмёрка Мечей про ощущение тесноты: кажется, любое движение приведёт к неприятностям. Такое чувство бывает оправданным, особенно когда многое зависит от других. Карта не предлагает считать ограничения выдумкой. Она обращает внимание на разницу между «мне отказали», «я ещё не спрашивал» и «я боюсь ответа». Эти фразы оставляют разное пространство для действия. Возможно, большей свободы сразу не появится, но понятнее станет, где искать опору и чего не обещать себе зря. Иногда первый шаг — просто назвать препятствие точнее, чем «выхода нет».",
@@ -935,8 +1167,12 @@
       "en": "A worry can sound convincing, especially in the quiet; that doesn’t make it an accurate forecast."
     },
     "advice": {
-      "ru": "Запишите одну повторяющуюся тревогу и рядом укажите, можно ли проверить её сейчас или лучше вернуться к ней утром. Вопрос для размышления: Что бы я посоветовал близкому человеку, который сейчас думает о себе так же, как я?",
-      "en": "Write down one recurring worry and note whether you can check it now or should return to it in the morning. Reflection question: What would I tell someone close who was thinking about themselves the way I am now?"
+      "ru": "Запишите одну повторяющуюся тревогу и рядом укажите, можно ли проверить её сейчас или лучше вернуться к ней утром.",
+      "en": "Write down one recurring worry and note whether you can check it now or should return to it in the morning."
+    },
+    "reflection": {
+      "ru": "Что бы я посоветовал близкому человеку, который сейчас думает о себе так же, как я?",
+      "en": "What would I tell someone close who was thinking about themselves the way I am now?"
     },
     "extended": {
       "ru": "Девятка Мечей похожа на ночь, когда в голове снова звучит давно законченный разговор. Мозг достраивает чужую реакцию, переписывает ответы или переносит одну ошибку на всю жизнь. Если вы устали, спор с каждой мыслью может только продлить бодрствование. Иногда полезно вынести заботу на бумагу и признать, что не все вопросы имеют ночное решение. Это не обесценивает реальные причины тревоги. Просто проверять их легче тогда, когда есть кому задать вопрос или что-то сделать. Если тревога мешает жить, уместно попросить поддержки.",
@@ -951,8 +1187,12 @@
       "en": "Admitting that an approach is exhausted may help more than trying to get a different result from it again."
     },
     "advice": {
-      "ru": "Выберите одно дело, которое уже не удаётся спасти прежними средствами, и отмените для него один лишний повтор. Вопрос для размышления: Что я могу перестать чинить сегодня, не решая сразу, чем это заменить?",
-      "en": "Choose one thing you can’t salvage the old way and cancel one unnecessary repeat attempt. Reflection question: What can I stop trying to fix today without deciding what will replace it yet?"
+      "ru": "Выберите одно дело, которое уже не удаётся спасти прежними средствами, и отмените для него один лишний повтор.",
+      "en": "Choose one thing you can’t salvage the old way and cancel one unnecessary repeat attempt."
+    },
+    "reflection": {
+      "ru": "Что я могу перестать чинить сегодня, не решая сразу, чем это заменить?",
+      "en": "What can I stop trying to fix today without deciding what will replace it yet?"
     },
     "extended": {
       "ru": "Десятка Мечей выглядит резко, но для карты дня это не обещание беды. Это момент, когда вы признаёте, что сил продолжать в прежнем виде больше нет. Может закончиться спор, который ничему не помогает, или попытка протолкнуть план после ясного отказа. Усталость способна сделать вывод шире, чем нужно: «этот подход не сработал» внезапно превращается в «у меня ничего не получается». Стоит отличать эти фразы. Необязательно немедленно начинать заново; передышка после завершения позволяет позже увидеть другие варианты без обязанности найти их в тот же день.",
@@ -967,8 +1207,12 @@
       "en": "Curiosity beats premature certainty, especially when new information is surprising or hits a nerve."
     },
     "advice": {
-      "ru": "Перед тем как переслать удивившую вас новость, найдите её первоисточник и проверьте, что там действительно сказано. Вопрос для размышления: Что в этой истории я знаю, а что дополнил сам, потому что так было интереснее?",
-      "en": "Before forwarding surprising news, find the original source and check what it actually says. Reflection question: What do I know about this story, and what did I fill in because it sounded more interesting?"
+      "ru": "Перед тем как переслать удивившую вас новость, найдите её первоисточник и проверьте, что там действительно сказано.",
+      "en": "Before forwarding surprising news, find the original source and check what it actually says."
+    },
+    "reflection": {
+      "ru": "Что в этой истории я знаю, а что дополнил сам, потому что так было интереснее?",
+      "en": "What do I know about this story, and what did I fill in because it sounded more interesting?"
     },
     "extended": {
       "ru": "Паж Мечей любит узнавать и задавать вопросы, иногда быстрее, чем успевает проверить ответы. В обычный день это может быть новая идея, слух в общем чате или странная деталь в инструкции. Собрать информацию — не то же самое, что решить, что она значит. Даже хороший вопрос звучит по-разному: можно спросить, как человек пришёл к выводу, а можно сразу заставить его оправдываться. Любознательность работает лучше в первом случае. Она позволяет поменять мнение, когда открывается что-то новое, вместо того чтобы искать подтверждения первой понравившейся версии.",
@@ -983,8 +1227,12 @@
       "en": "Decisiveness helps when it serves the issue; haste can create a problem that wasn’t there before you replied."
     },
     "advice": {
-      "ru": "Перед отправкой резкого сообщения перечитайте его и уберите одну фразу, которая бьёт по человеку, а не по проблеме. Вопрос для размышления: Что в моём ответе требует быстроты, а что выиграет от нескольких минут тишины?",
-      "en": "Before sending a sharp message, reread it and remove one line aimed at the person rather than the problem. Reflection question: What needs speed in my reply, and what would benefit from a few quiet minutes?"
+      "ru": "Перед отправкой резкого сообщения перечитайте его и уберите одну фразу, которая бьёт по человеку, а не по проблеме.",
+      "en": "Before sending a sharp message, reread it and remove one line aimed at the person rather than the problem."
+    },
+    "reflection": {
+      "ru": "Что в моём ответе требует быстроты, а что выиграет от нескольких минут тишины?",
+      "en": "What needs speed in my reply, and what would benefit from a few quiet minutes?"
     },
     "extended": {
       "ru": "Рыцарь Мечей показывает скорость мысли, которая сразу становится действием. Это полезно, когда нужна точная поправка или кто-то ждёт решения. Но ощущение, что вы видите всё яснее других, не гарантирует, что вам известны все условия. Особенно легко переехать собеседника, если хочется закончить спор одним блистательным ответом. Можно сохранить прямоту и всё же оставить место для уточнения. Тогда ваша скорость экономит людям время, а не создаёт разбор того, почему важную мысль было невозможно услышать за тоном.",
@@ -999,8 +1247,12 @@
       "en": "Honesty and warmth can coexist: a clear boundary may be kinder than an agreement that breeds resentment."
     },
     "advice": {
-      "ru": "В одном разговоре скажите, чего не можете предложить, и назовите только ту альтернативу, которую правда готовы выполнить. Вопрос для размышления: О чём мне пора сказать прямо, вместо того чтобы ожидать, что другой догадается?",
-      "en": "In one conversation, say what you can’t offer and mention only an alternative you can really deliver. Reflection question: What should I say directly instead of hoping someone will figure it out?"
+      "ru": "В одном разговоре скажите, чего не можете предложить, и назовите только ту альтернативу, которую правда готовы выполнить.",
+      "en": "In one conversation, say what you can’t offer and mention only an alternative you can really deliver."
+    },
+    "reflection": {
+      "ru": "О чём мне пора сказать прямо, вместо того чтобы ожидать, что другой догадается?",
+      "en": "What should I say directly instead of hoping someone will figure it out?"
     },
     "extended": {
       "ru": "Королева Мечей связана со способностью отличать сочувствие от согласия. Можно понимать, почему человек просит больше, и всё равно не брать на себя лишнюю работу. Можно быть огорчёнными и при этом точно назвать, что случилось, вместо того чтобы перечислять все обиды. Ясность не требует холодности, хотя иногда незнакома людям, привыкшим к вашим намёкам. Если граница звучит коротко, её не обязательно долго оправдывать. Достаточно, чтобы в ваших словах были понятны и реальное условие, и уважение к человеку по другую сторону разговора.",
@@ -1015,8 +1267,12 @@
       "en": "When others depend on your decision, name the rule up front rather than explaining the outcome after the fact."
     },
     "advice": {
-      "ru": "Для одного решения сформулируйте критерий, который применили бы даже к варианту, понравившемуся вам с первого взгляда. Вопрос для размышления: Как я покажу, что моё решение основано на критерии, а не на симпатии?",
-      "en": "For one decision, state a standard you’d apply even to the option you immediately liked. Reflection question: How can I show that my decision rests on a standard rather than a preference?"
+      "ru": "Для одного решения сформулируйте критерий, который применили бы даже к варианту, понравившемуся вам с первого взгляда.",
+      "en": "For one decision, state a standard you’d apply even to the option you immediately liked."
+    },
+    "reflection": {
+      "ru": "Как я покажу, что моё решение основано на критерии, а не на симпатии?",
+      "en": "How can I show that my decision rests on a standard rather than a preference?"
     },
     "extended": {
       "ru": "Король Мечей показывает ответственность за вывод, который можно объяснить. Например, в общей задаче нужно выбрать предложение, и личный вкус очень хочется выдать за объективную необходимость. В такой ситуации полезно назвать основание: доступное время, потребность людей или требование, которое нельзя обойти. При этом строгая логика не делает опыт других неважным. Хороший критерий можно уточнить, если обнаружилось, что он не учёл реального ограничения. Сила ясного решения не в том, чтобы никого не слушать, а в том, чтобы не менять принцип под каждый удобный ответ.",
@@ -1031,8 +1287,12 @@
       "en": "Notice a modest but concrete chance to improve something you use every day."
     },
     "advice": {
-      "ru": "Для одной практической идеи запишите первый доступный ресурс: время, материал, контакт или небольшую сумму. Вопрос для размышления: Что у меня уже в руках, из чего при регулярном внимании может вырасти что-то полезное?",
-      "en": "For one practical idea, write down the first resource you can access: time, materials, a contact, or a small amount of money. Reflection question: What do I already have that could grow into something useful with steady attention?"
+      "ru": "Для одной практической идеи запишите первый доступный ресурс: время, материал, контакт или небольшую сумму.",
+      "en": "For one practical idea, write down the first resource you can access: time, materials, a contact, or a small amount of money."
+    },
+    "reflection": {
+      "ru": "Что у меня уже в руках, из чего при регулярном внимании может вырасти что-то полезное?",
+      "en": "What do I already have that could grow into something useful with steady attention?"
     },
     "extended": {
       "ru": "Туз Пентаклей похож на семя, которое можно посадить, но необязательно считать будущим садом. В обычном дне это может быть свободный час для обучения, найденный инструмент или предложение с понятными условиями. Ценность возможности не всегда видна по тому, насколько красиво она выглядит. Полезнее понять, можно ли проверить её без большого риска и дадите ли вы ей потом нужное внимание. Один маленький практический шаг ничего не гарантирует, но позволяет выяснить, есть ли у идеи место в вашей повседневной жизни и чего для неё не хватает.",
@@ -1047,8 +1307,12 @@
       "en": "Juggling tasks gets easier when you can change the order rather than treating them as equally urgent."
     },
     "advice": {
-      "ru": "Когда две задачи столкнутся, выберите, какая имеет реальный крайний срок, и назначьте второй новое время. Вопрос для размышления: Какую часть сегодняшней нагрузки я могу передвинуть, не нарушая важного обещания?",
-      "en": "When two tasks collide, identify which has a real deadline and give the other a new time. Reflection question: What part of today’s load can I move without breaking an important promise?"
+      "ru": "Когда две задачи столкнутся, выберите, какая имеет реальный крайний срок, и назначьте второй новое время.",
+      "en": "When two tasks collide, identify which has a real deadline and give the other a new time."
+    },
+    "reflection": {
+      "ru": "Какую часть сегодняшней нагрузки я могу передвинуть, не нарушая важного обещания?",
+      "en": "What part of today’s load can I move without breaking an important promise?"
     },
     "extended": {
       "ru": "Двойка Пентаклей показывает повседневное жонглирование: ответы, счета, покупки, встречи. Иногда даже небольшая неожиданность ломает расписание потому, что между делами нет воздуха. Проблема не всегда в дисциплине; возможно, планы просто составлены для дня без задержек и людей, которым ничего не нужно. Карта не требует идеально удерживать все предметы. Она предлагает заметить, какой из них можно положить на стол, пока вы заняты другим. Такая гибкость не равна несобранности, особенно если перенос заранее оговорён, а не объявлен тогда, когда все уже ждут результата.",
@@ -1063,8 +1327,12 @@
       "en": "Good collaboration starts when everyone’s contribution is visible and quality can be discussed before the finish."
     },
     "advice": {
-      "ru": "Покажите один незавершённый фрагмент человеку с полезным опытом и попросите отклик на конкретную деталь. Вопрос для размышления: Чьё умение дополнит моё там, где я по привычке пытаюсь обойтись без помощи?",
-      "en": "Show someone with useful experience one unfinished piece and ask for feedback on a specific detail. Reflection question: Whose skill could complement mine where I usually try to manage alone?"
+      "ru": "Покажите один незавершённый фрагмент человеку с полезным опытом и попросите отклик на конкретную деталь.",
+      "en": "Show someone with useful experience one unfinished piece and ask for feedback on a specific detail."
+    },
+    "reflection": {
+      "ru": "Чьё умение дополнит моё там, где я по привычке пытаюсь обойтись без помощи?",
+      "en": "Whose skill could complement mine where I usually try to manage alone?"
     },
     "extended": {
       "ru": "Тройка Пентаклей про ремесло, которое становится крепче от сотрудничества. Например, вы умеете придумать содержание, а кто-то лучше видит, где читатель потеряет нить. Если показать работу до финала, учесть это наблюдение будет легче, чем переделывать всё в последний момент. Для полезной обратной связи нужен понятный вопрос: не «ну как?», а что именно человеку стоит проверить. Разные навыки не делают чей-то вклад второстепенным. В хорошем совместном результате они встречаются там, где каждый знает свою часть и при этом видит, зачем она нужна остальным.",
@@ -1079,8 +1347,12 @@
       "en": "A reserve brings peace of mind, but gripping it too tightly can stop you from using what you saved."
     },
     "advice": {
-      "ru": "Назовите одну вещь, сумму или отрезок времени, который храните про запас, и определите, для чего он предназначен. Вопрос для размышления: Где бережливость меня защищает, а где я удерживаю ресурс только из страха его потерять?",
-      "en": "Name one thing, sum of money, or stretch of time you’re keeping in reserve and decide what it’s for. Reflection question: Where does saving protect me, and where am I holding on only because I’m afraid of loss?"
+      "ru": "Назовите одну вещь, сумму или отрезок времени, который храните про запас, и определите, для чего он предназначен.",
+      "en": "Name one thing, sum of money, or stretch of time you’re keeping in reserve and decide what it’s for."
+    },
+    "reflection": {
+      "ru": "Где бережливость меня защищает, а где я удерживаю ресурс только из страха его потерять?",
+      "en": "Where does saving protect me, and where am I holding on only because I’m afraid of loss?"
     },
     "extended": {
       "ru": "Четвёрка Пентаклей показывает желание удержать то, что досталось трудом. После нестабильного периода это понятно: запас денег, времени или сил может вернуть уверенность. Но если у запаса нет назначения, даже подходящий момент для использования начинает казаться неправильным. Так бывает, когда вы храните хорошие материалы до особого проекта, а они годами лежат без дела. Карта не советует тратить ради свободы. Она помогает отличить разумную границу от привычки держать всё закрытым и спросить, какой возможности ваш запас должен однажды послужить.",
@@ -1095,8 +1367,12 @@
       "en": "Lacking a resource isn’t a personal failing; a specific request can make support easier to find."
     },
     "advice": {
-      "ru": "Обратитесь к одному человеку или в одну службу с чёткой просьбой о том, чего вам сейчас не хватает. Вопрос для размышления: Какую поддержку я ещё не проверил, потому что заранее решил, что её не будет?",
-      "en": "Ask one person or service for exactly what you need right now. Reflection question: What support haven’t I checked because I’ve already decided it won’t be there?"
+      "ru": "Обратитесь к одному человеку или в одну службу с чёткой просьбой о том, чего вам сейчас не хватает.",
+      "en": "Ask one person or service for exactly what you need right now."
+    },
+    "reflection": {
+      "ru": "Какую поддержку я ещё не проверил, потому что заранее решил, что её не будет?",
+      "en": "What support haven’t I checked because I’ve already decided it won’t be there?"
     },
     "extended": {
       "ru": "Пятёрка Пентаклей напоминает о моментах, когда не хватает денег, сил или ощущения, что вы кому-то нужны. В таком состоянии легко считать, что все двери закрыты, особенно если уже был отказ. Здесь нет обещания, что рядом точно найдётся решение, и нет требования делать вид, будто всё в порядке. Имеет смысл назвать одну конкретную потребность: информация, сопровождение, перенос срока или помощь с обычным делом. Когда просьба становится понятной, проще увидеть, кто действительно может откликнуться, и не принимать отсутствие одного ответа за окончательный ответ всех.",
@@ -1111,8 +1387,12 @@
       "en": "Support works better when its limits are clear and nobody owes an unspoken debt."
     },
     "advice": {
-      "ru": "Предлагая помощь, назовите один конкретный объём, который готовы дать без ожидания ответной услуги. Вопрос для размышления: Могу ли я дать или принять помощь так, чтобы у обеих сторон сохранялась свобода выбора?",
-      "en": "When offering help, name exactly how much you can give without expecting a favor in return. Reflection question: Can I give or receive help in a way that leaves both people free to choose?"
+      "ru": "Предлагая помощь, назовите один конкретный объём, который готовы дать без ожидания ответной услуги.",
+      "en": "When offering help, name exactly how much you can give without expecting a favor in return."
+    },
+    "reflection": {
+      "ru": "Могу ли я дать или принять помощь так, чтобы у обеих сторон сохранялась свобода выбора?",
+      "en": "Can I give or receive help in a way that leaves both people free to choose?"
     },
     "extended": {
       "ru": "Шестёрка Пентаклей обращает внимание на обмен ресурсами, когда у людей сейчас разные возможности. Один может поделиться временем, другой — опытом или деньгами; не всякая помощь должна быть равной по форме. Но щедрость теряет простоту, если за ней скрывается требование благодарности или послушания. Точно так же принять поддержку не значит согласиться на любые дальнейшие просьбы. День подходит, чтобы различить подарок, обмен и долг. Когда условия ясны и посильны, ни одному человеку не приходится угадывать, когда и чем ему предстоит расплатиться за обычное участие.",
@@ -1127,8 +1407,12 @@
       "en": "Pause to see what your past effort has produced and what’s actually worth continuing."
     },
     "advice": {
-      "ru": "Выберите одно долгосрочное дело и сравните сегодняшний результат с одной конкретной отметкой месячной давности. Вопрос для размышления: Я продолжаю потому, что вижу рост, или потому, что трудно признать уже потраченное время?",
-      "en": "Choose one long-term effort and compare today’s result with one specific marker from a month ago. Reflection question: Am I continuing because I see growth or because it’s hard to admit how much time I spent?"
+      "ru": "Выберите одно долгосрочное дело и сравните сегодняшний результат с одной конкретной отметкой месячной давности.",
+      "en": "Choose one long-term effort and compare today’s result with one specific marker from a month ago."
+    },
+    "reflection": {
+      "ru": "Я продолжаю потому, что вижу рост, или потому, что трудно признать уже потраченное время?",
+      "en": "Am I continuing because I see growth or because it’s hard to admit how much time I spent?"
     },
     "extended": {
       "ru": "Семёрка Пентаклей показывает человека, который отложил инструмент и смотрит на то, что выросло. В повседневности это может быть пауза в обучении, накоплениях или работе над привычкой. Иногда изменения идут так медленно, что становятся заметны только при сравнении с конкретной датой. Иногда честная проверка показывает, что способ не подходит и прежнее терпение не исправит его. Это не развилка между немедленным успехом и отказом. Можно продолжить с небольшой поправкой, изменить ожидания или перестать вкладывать силы туда, где нет признаков полезного результата.",
@@ -1143,8 +1427,12 @@
       "en": "Skill grows by paying attention to one technique; you don’t have to work equally hard on everything today."
     },
     "advice": {
-      "ru": "На пятнадцать минут выберите одну повторяющуюся операцию и сравните две попытки по одному признаку качества. Вопрос для размышления: Какая деталь стала бы легче, если бы я тренировался отдельно, а не пытался улучшить всё сразу?",
-      "en": "Spend fifteen minutes on one repeated operation and compare two attempts using a single measure of quality. Reflection question: Which detail would get easier if I practiced it by itself instead of trying to improve everything?"
+      "ru": "На пятнадцать минут выберите одну повторяющуюся операцию и сравните две попытки по одному признаку качества.",
+      "en": "Spend fifteen minutes on one repeated operation and compare two attempts using a single measure of quality."
+    },
+    "reflection": {
+      "ru": "Какая деталь стала бы легче, если бы я тренировался отдельно, а не пытался улучшить всё сразу?",
+      "en": "Which detail would get easier if I practiced it by itself instead of trying to improve everything?"
     },
     "extended": {
       "ru": "Восьмёрка Пентаклей связана с обычной, не всегда заметной практикой. Навык может прибавиться, пока вы учитесь ровнее резать, точнее редактировать или понятнее объяснять одно и то же. Просто повторять действие недостаточно, если вы каждый раз не смотрите, что именно получилось. С другой стороны, проверка каждой мелочи способна превратить любое дело в экзамен. Полезно ограничить внимание одним признаком, который можно заметить или сравнить. Тогда практика превращается не в бесконечную шлифовку, а в конкретный способ увидеть, что изменилось между первой и следующей попыткой.",
@@ -1159,8 +1447,12 @@
       "en": "Independence means choosing and enjoying what you’ve worked for, not just proving you can manage alone."
     },
     "advice": {
-      "ru": "Выделите время на одно удовольствие, которое стало доступно благодаря вашему прежнему труду или решению. Вопрос для размышления: Каким результатом собственной работы я пока не разрешаю себе пользоваться?",
-      "en": "Make time for one pleasure made possible by something you did or decided earlier. Reflection question: What result of my own work haven’t I let myself enjoy yet?"
+      "ru": "Выделите время на одно удовольствие, которое стало доступно благодаря вашему прежнему труду или решению.",
+      "en": "Make time for one pleasure made possible by something you did or decided earlier."
+    },
+    "reflection": {
+      "ru": "Каким результатом собственной работы я пока не разрешаю себе пользоваться?",
+      "en": "What result of my own work haven’t I let myself enjoy yet?"
     },
     "extended": {
       "ru": "Девятка Пентаклей показывает комфорт, за которым стоят усилия и выбор. Возможно, вы давно устроили удобный угол, накопили на хорошую вещь или научились проводить время в одиночестве без скуки. Бывает, что пользоваться результатом труднее, чем его создавать: отдых кажется преждевременным, а вещь остаётся на особый случай. День позволяет различить независимость и запрет на помощь. То, что вы способны о себе позаботиться, не обязывает всё делать в одиночку. А пользоваться уже заработанным удобством — не значит останавливаться навсегда или терять привычку бережно обращаться с тем, что у вас есть.",
@@ -1175,8 +1467,12 @@
       "en": "Lasting support comes from decisions others can use, not just possessions you’ve accumulated."
     },
     "advice": {
-      "ru": "Соберите в одном доступном месте одну важную для близких инструкцию или договорённость, которую пока знаете только вы. Вопрос для размышления: Что из созданного мной сможет помочь другим, даже когда меня не будет рядом, чтобы всё объяснить?",
-      "en": "Put one important instruction or agreement that only you know somewhere your household or team can find it. Reflection question: What have I made that could help others even when I’m not there to explain it?"
+      "ru": "Соберите в одном доступном месте одну важную для близких инструкцию или договорённость, которую пока знаете только вы.",
+      "en": "Put one important instruction or agreement that only you know somewhere your household or team can find it."
+    },
+    "reflection": {
+      "ru": "Что из созданного мной сможет помочь другим, даже когда меня не будет рядом, чтобы всё объяснить?",
+      "en": "What have I made that could help others even when I’m not there to explain it?"
     },
     "extended": {
       "ru": "Десятка Пентаклей связана с устойчивостью, которая переживает один удачный день. Это может быть семейная привычка выручать друг друга, понятное хранение документов или опыт, который коллеги передают новичкам. Речь не обязательно о богатстве. Хорошо устроенная опора видна по тому, что ею можно пользоваться, даже когда человек, придумавший порядок, занят или уехал. При этом давняя традиция не обязательно удобна всем, кто её наследует. Сегодня можно заметить, какую часть стоит бережно передать, а какую — объяснить заново и, если нужно, изменить.",
@@ -1191,8 +1487,12 @@
       "en": "Curiosity becomes skill through a manageable exercise, not by trying to learn a whole subject at once."
     },
     "advice": {
-      "ru": "Откройте один урок по интересующему навыку и выполните первое упражнение до поиска новых материалов. Вопрос для размышления: Какое небольшое задание покажет мне, нравится ли учиться этому на практике?",
-      "en": "Open one lesson on a skill that interests you and do the first exercise before looking for more resources. Reflection question: What little task would show whether I enjoy learning this in practice?"
+      "ru": "Откройте один урок по интересующему навыку и выполните первое упражнение до поиска новых материалов.",
+      "en": "Open one lesson on a skill that interests you and do the first exercise before looking for more resources."
+    },
+    "reflection": {
+      "ru": "Какое небольшое задание покажет мне, нравится ли учиться этому на практике?",
+      "en": "What little task would show whether I enjoy learning this in practice?"
     },
     "extended": {
       "ru": "Паж Пентаклей — внимательный новичок, которому интересно, как всё делается на самом деле. Возможно, вы давно смотрите на красивую работу других, но не знаете, с какого уровня они начинали. Не нужно сразу покупать набор инструментов или сравнивать свою первую попытку с чьим-то итогом после многих лет. Достаточно проверить, нравится ли вам сам процесс: повторить приём, понять ошибку, попробовать ещё раз. Понимание, полученное руками, может отличаться от впечатления по видео. Оно подскажет, стоит ли продолжать и какой следующий урок будет действительно нужен.",
@@ -1207,8 +1507,12 @@
       "en": "Reliable progress comes from repeatable actions, but a useful routine has to allow for change."
     },
     "advice": {
-      "ru": "Привяжите одну регулярную обязанность к уже устойчивому моменту дня — например, проверяйте расходы после вечернего чая. Вопрос для размышления: Какая простая последовательность помогла бы мне меньше полагаться на настроение или силу воли?",
-      "en": "Attach one recurring responsibility to an established part of your day, such as checking expenses after evening tea. Reflection question: What simple sequence would help me rely less on mood or willpower?"
+      "ru": "Привяжите одну регулярную обязанность к уже устойчивому моменту дня — например, проверяйте расходы после вечернего чая.",
+      "en": "Attach one recurring responsibility to an established part of your day, such as checking expenses after evening tea."
+    },
+    "reflection": {
+      "ru": "Какая простая последовательность помогла бы мне меньше полагаться на настроение или силу воли?",
+      "en": "What simple sequence would help me rely less on mood or willpower?"
     },
     "extended": {
       "ru": "Рыцарь Пентаклей ценит работу, которую можно сделать хорошо и повторить завтра. Движение не самое эффектное, зато подходит для дел, которым мало одного порыва: вести учёт, ухаживать за вещами, готовить материалы понемногу. У этой надёжности есть обратная сторона: проверенный порядок легко сохранять и после того, как он перестал помогать. Рутинный шаг полезен, если его можно вписать в реальную жизнь, а иногда и перенести. Смысл не в том, чтобы никогда не пропускать, а в том, чтобы знать, как вернуться без полного перезапуска.",
@@ -1223,8 +1527,12 @@
       "en": "Practical care starts with noticing a concrete need and taking your own energy into account."
     },
     "advice": {
-      "ru": "Подготовьте для себя одну вещь, которая облегчит завтрашнее утро: например, соберите сумку или приготовьте завтрак. Вопрос для размышления: Что делает повседневность удобнее для меня, а не только приятнее для тех, о ком я забочусь?",
-      "en": "Set out one thing that will make tomorrow morning easier, such as packing your bag or preparing breakfast. Reflection question: What makes daily life easier for me, not just more pleasant for the people I look after?"
+      "ru": "Подготовьте для себя одну вещь, которая облегчит завтрашнее утро: например, соберите сумку или приготовьте завтрак.",
+      "en": "Set out one thing that will make tomorrow morning easier, such as packing your bag or preparing breakfast."
+    },
+    "reflection": {
+      "ru": "Что делает повседневность удобнее для меня, а не только приятнее для тех, о ком я забочусь?",
+      "en": "What makes daily life easier for me, not just more pleasant for the people I look after?"
     },
     "extended": {
       "ru": "Королева Пентаклей показывает заботу, которую можно почувствовать в обычной жизни: есть еда, всё нужное под рукой, не приходится десять раз искать одну вещь. На такое удобство тратятся время и внимание, даже если со стороны кажется, что оно возникло само. Сегодня полезно включить себя в число тех, кому вы устраиваете быт. Это не означает поддерживать совершенный порядок или заботиться без пауз. Иногда самый добрый практический жест — приготовить минимум на утомительный день и оставить остальное как есть, чтобы были силы и на другие вещи.",
@@ -1239,8 +1547,12 @@
       "en": "Stability depends on how you manage resources, not on growing them at any cost."
     },
     "advice": {
-      "ru": "Перед одной покупкой или новым обязательством подсчитайте не только цену входа, но и затраты на поддержание за месяц. Вопрос для размышления: Какое решение я бы принял, если бы главной целью была устойчивость, а не впечатление или быстрый выигрыш?",
-      "en": "Before one purchase or commitment, calculate the cost of keeping it up for a month as well as the upfront price. Reflection question: What would I choose if the goal were stability rather than making an impression or getting a quick win?"
+      "ru": "Перед одной покупкой или новым обязательством подсчитайте не только цену входа, но и затраты на поддержание за месяц.",
+      "en": "Before one purchase or commitment, calculate the cost of keeping it up for a month as well as the upfront price."
+    },
+    "reflection": {
+      "ru": "Какое решение я бы принял, если бы главной целью была устойчивость, а не впечатление или быстрый выигрыш?",
+      "en": "What would I choose if the goal were stability rather than making an impression or getting a quick win?"
     },
     "extended": {
       "ru": "Король Пентаклей связан с умением поддерживать то, что уже работает: бюджет, инструменты, надёжные договорённости. Иногда выгодное на первый взгляд предложение требует столько времени на обслуживание, что становится дорогим, даже если счёт небольшой. Смотрите на полную цену: что вы получите сегодня и что сможете поддерживать завтра. При этом устойчивость не требует отказываться от всего нового. Она даёт основание выбирать риск осознанно, не ставя под угрозу то, на что вы и другие рассчитываете в обычной жизни.",

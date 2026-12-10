@@ -3,3 +3,12 @@
 .daily-screen{padding-top:6px}
 .daily-screen>.hero{margin-top:11px}
 .daily-screen>.hero>.card-art{margin-top:6px}
+.spread-instructions{text-align:center}
+.spread-instructions>p{margin:0}
+.spread-position{display:flex;align-items:center;gap:8px}
+.spread-position svg{flex:none;width:23px;height:23px;color:var(--gold)}
+.catalog-description{display:flex;align-items:flex-start;gap:8px}
+.catalog-description svg{flex:none;width:23px;height:23px;color:var(--gold)}
+.history-previews{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;margin-inline-start:auto;max-width:50%}
+.history-previews img{display:block;width:26px;height:44px;object-fit:contain}
+.history-date{font-family:inherit;font-size:smaller;color:var(--muted);margin:0}

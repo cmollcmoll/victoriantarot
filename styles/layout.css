@@ -2,3 +2,4 @@
 .deck-name,nav button{font-size:11px}
 .deck-name{font-family:inherit;line-height:1.25}
 .deck-name{margin-inline-start:auto;text-align:end;text-transform:uppercase}
+.header-back{display:grid;place-items:center;padding:0;border:0;background:transparent;font-size:22px;line-height:1}

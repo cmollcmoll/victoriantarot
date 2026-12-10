@@ -4,6 +4,7 @@
   "history": "History",
   "open": "Reveal card",
   "advice": "Daily advice",
+  "reflection": "Reflection question",
   "recent": "Recent cards",
   "missing": "Author's text has not been supplied yet.",
   "placeholder": "Temporary image placeholder",
@@ -46,5 +47,5 @@
   "workDesc": "Three cards explore your resources, current focus, and a practical next step.",
   "combination": "How the cards work together",
   "combinationIntro": "Read the three positions as one story: the first sets context, the second shows the dynamic, and the third suggests a direction to consider. This is not a prediction; the choice remains yours.",
-  "spreadQuestionIntro": "Focus on your question, and only then reveal the cards"
+  "spreadQuestionIntro": "Relax, silently ask yourself the question you want to explore, and give it your full attention. When you’re ready, press the button below:"
 }
