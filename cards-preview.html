@@ -2,28 +2,23 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Позднее викторианское Таро — карты</title>
+  <meta name="theme-color" content="#11171c">
+  <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/cards-preview.css">
 </head>
 <body>
-  <main class="preview-page">
-    <header class="preview-header">
-      <div>
-        <h1>Позднее викторианское Таро</h1>
-        <p class="intro">Нажмите на карту, чтобы увеличить изображение.</p>
-      </div>
-      <label class="language-control">
-        <span>Язык названий</span>
-        <select id="language" aria-label="Язык названий карт">
-          <option value="ru">Русский</option>
-          <option value="en">English</option>
-        </select>
-      </label>
+  <div class="preview-page">
+    <header class="screen-header">
+      <a class="app-icon header-back" href="index.html#settings" aria-label="Назад"><span aria-hidden="true">←</span></a>
+      <h1>Колода</h1>
+      <span class="deck-name">Позднее викторианское Таро</span>
     </header>
-
-    <section id="cards-grid" class="cards-grid" aria-live="polite"></section>
-  </main>
+    <main>
+      <section id="cards-grid" class="cards-grid" aria-live="polite"></section>
+    </main>
+  </div>
 
   <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Увеличенное изображение карты">
     <button id="close-lightbox" class="lightbox-close" type="button" aria-label="Закрыть">×</button>
