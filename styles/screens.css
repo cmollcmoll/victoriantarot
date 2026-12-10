@@ -24,3 +24,4 @@ select:is(#language,#zone){
 @media (forced-colors:active){
   select:is(#language,#zone){appearance:auto;background-image:none}
 }
+.about-logo{display:block;width:256px;max-width:100%;height:auto;margin:0 auto 16px}
