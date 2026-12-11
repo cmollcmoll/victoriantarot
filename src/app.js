@@ -6,9 +6,8 @@ function dailyContent(id,extended=false){const c=card(id),m=meanings[id];if(!c)r
 function dailyScreen(){
   const day=today();
   const id=state.daily[day];
-  const recent=state.history.filter(h=>h.type==='daily'&&h.date!==day).slice(0,3);
-  const hero=id?dailyContent(id,views.daily===true):image(null)+btn(t('open'),'daily-open','','primary');
-  return `<div class="hero">${hero}</div>${recent.length?panel(t('recent'),recent.map(historyRow).join('')):''}`;
+  const hero=id?dailyContent(id,views.daily===true)+btn(t('share'),'share','daily:'+day,'primary'):image(null)+btn(t('open'),'daily-open','','primary');
+  return `<div class="hero">${hero}</div>`;
 }
 function historyRow(h){
   const isDaily=h.type==='daily';
@@ -58,7 +57,12 @@ function screenHeader(){
 }
 function render(){document.documentElement.lang=state.lang;lastDay=today();app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
 function record(h){if(!state.history.some(x=>x.id===h.id))state.history.unshift(h)}
-async function share(id){const h=state.history.find(x=>x.id===id);if(!h)return;const text=[l(deck.name),date(h.date),...h.cards.map(id=>l(card(id)?.name))].join('\n');try{if(navigator.share){await navigator.share({text});return}await navigator.clipboard.writeText(text);alert(t('copied'))}catch{if(!navigator.share)prompt(t('shareFail'),text)}}
+async function share(id){
+  const day=id.startsWith('daily:')?id.slice('daily:'.length):null;
+  const dailyCard=day&&state.daily[day];
+  const h=state.history.find(x=>x.id===id)??(dailyCard?{date:day,cards:[dailyCard]}:null);
+  if(!h)return;
+  const text=[l(deck.name),date(h.date),...h.cards.map(id=>l(card(id)?.name))].join('\n');try{if(navigator.share){await navigator.share({text});return}await navigator.clipboard.writeText(text);alert(t('copied'))}catch{if(!navigator.share)prompt(t('shareFail'),text)}}
 function animateCard(element){
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   return element?.animate?.([{transform:'rotateY(90deg)'},{transform:'rotateY(0)'}],{duration:450});
