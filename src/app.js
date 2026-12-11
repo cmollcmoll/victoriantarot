@@ -55,7 +55,7 @@ function screenHeader(){
     :'';
   return `<header class="screen-header">${leading}${title(screenTitle())}</header>`;
 }
-function render(){document.documentElement.lang=state.lang;lastDay=today();app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
+function render(){document.documentElement.lang=state.lang;lastDay=today();app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
 function record(h){if(!state.history.some(x=>x.id===h.id))state.history.unshift(h)}
 async function share(id){
   const day=id.startsWith('daily:')?id.slice('daily:'.length):null;

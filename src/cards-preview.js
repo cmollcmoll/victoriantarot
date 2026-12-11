@@ -17,7 +17,7 @@ const labels={
 }[language];
 document.title=`${labels.deck} · ${labels.name}`;
 document.querySelector('.screen-header h1').textContent=labels.deck;
-document.querySelector('.deck-name').textContent=labels.name;
+document.querySelector('.deck-name').textContent='© '+labels.name;
 for(const [selector,label] of Object.entries({
   '.header-back':labels.back,'#lightbox':labels.dialog,'#close-lightbox':labels.close,
   '#previous-card':labels.previous,'#next-card':labels.next
