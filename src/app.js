@@ -3,11 +3,15 @@ const app=document.querySelector('#app'),nav=document.querySelector('#nav');cons
 const t=k=>locales[state.lang][k]??k, l=x=>x?.[state.lang]??'', card=id=>cards.find(c=>c.id===id), today=()=>dateKey(new Date(),state.zone), date=k=>formatDate(k,state.lang), persist=()=>{storageOK=save(store,key,state)}, txt=x=>esc(x||t('missing')), title=x=>`<h1>${esc(x)}</h1>`, btn=(label,action,value='',cls='')=>`<button class="${cls}" data-action="${action}" data-value="${esc(value)}">${esc(label)}</button>`, panel=(heading,body)=>`<section class="panel"><h2>${esc(heading)}</h2>${body}</section>`;
 function image(c){const path=c?c.image:deck.back;return `<figure class="card-art"><img src="${esc(path||deck.placeholder)}" alt="${esc(path?(c?l(c.name):t('open')):t('placeholder'))}">${path?'':`<figcaption>${esc(t('placeholder'))}</figcaption>`}</figure>`}
 function dailyContent(id,extended=false){const c=card(id),m=meanings[id];if(!c)return '';return `${image(c)}<h2 class="card-name">${esc(l(c.name))}</h2>${panel(t('advice'),`<p>${txt(l(m?.advice))}</p>`)}${l(m?.reflection)?panel(t('reflection'),`<p>${esc(l(m.reflection))}</p>`):''}${extended?panel(t('extended'),`<p>${txt(l(m?.extended))}</p>`):btn(t('extended'),'extended','','quiet')}`}
+const replayDailyReveal=new URLSearchParams(location.search).get('reveal-preview')==='1';
+let previewCardOpened=false;
 function dailyScreen(){
   const day=today();
-  const id=state.daily[day];
+  const id=replayDailyReveal&&!previewCardOpened?null:state.daily[day];
   const hero=id?dailyContent(id,views.daily===true)+btn(t('share'),'share','daily:'+day,'primary'):image(null)+btn(t('open'),'daily-open','','primary');
-  return `<div class="hero">${hero}</div>`;
+  const replay=id&&replayDailyReveal
+    ?btn(state.lang==='ru'?'Показать рубашку':'Show card back','daily-replay','','quiet'):'';
+  return `<div class="hero">${hero}${replay}</div>`;
 }
 function historyRow(h){
   const isDaily=h.type==='daily';
@@ -19,8 +23,30 @@ function historyRow(h){
   }).join(''):'';
   return `<button class="row" data-action="record" data-value="${esc(h.id)}"><span><strong>${esc(name)}</strong>${inHistory?'':`<small>${esc(date(h.date))}</small>`}</span>${previews?`<span class="history-previews">${previews}</span>`:''}<span aria-hidden="true">›</span></button>`;
 }
-function spreadResult(h){const s=spreads.find(x=>x.id===h.spread);if(!s)return '';const isNew=['relationships','work'].includes(s.id);return `<p class="eyebrow">${esc(date(h.date))}</p>${s.order.map((pid,i)=>{const c=card(h.cards[i]),p=s.positions.find(x=>x.id===pid),fallback=isNew?l(meanings[c?.id]?.meaning):null;return panel(l(p.name),`<div class="result-card">${image(c)}<div><h3>${esc(l(c?.name))}</h3><p>${txt(l(positionTexts[c?.id]?.positions?.[s.id]?.[pid])||fallback)}</p></div></div>`)}).join('')}${isNew?panel(t('combination'),`<p>${t('combinationIntro')}</p>`):''}${btn(t('share'),'share',h.id,'primary')}`}
-function spreadScreen(){const v=views.spreads;if(v?.record){const h=state.history.find(h=>h.id===v.record);return (h?spreadResult(h):'')};const s=spreads.find(s=>s.id===v?.id);if(!s)return spreads.filter(spread=>spread.id!=='three-cards').map(s=>`<button class="catalog panel" data-action="spread-detail" data-value="${esc(s.id)}"><h2>${esc(l(s.name))}</h2><p class="catalog-description"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${spreadIcons[s.id]??icons.spreads}</svg><span>${esc(l(s.description))}</span></p><span class="arrow">→</span></button>`).join('');if(v.session&&state.session?.spread===s.id){const a=state.session;return `<div class="eyebrow">${a.revealed} / ${s.count}</div><div class="spread-grid">${s.order.map((pid,i)=>`<div><small>${esc(l(s.positions.find(p=>p.id===pid).name))}</small>${image(i<a.revealed?card(a.cards[i]):null)}${i<a.revealed?`<strong>${esc(l(card(a.cards[i]).name))}</strong>`:''}</div>`).join('')}</div>${btn(t('next'),'reveal','','primary')}`};return `<p>${esc(l(s.description))}</p>`+panel(t('position'),s.order.map((pid,index)=>`<p class="spread-position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">${cardOutline}<text x="12" y="12" text-anchor="middle" dominant-baseline="central" fill="currentColor" stroke="none" font-size="9">${index+1}</text></svg>${esc(l(s.positions.find(p=>p.id===pid).name))}</p>`).join(''))+`<section class="panel spread-instructions"><p>${esc(t('spreadQuestionIntro'))}</p></section>`+btn(state.session?.spread===s.id?t('resume'):t('start'),'start',s.id,'primary')}
+function spreadGrid(spread,ids,revealed){
+  return `<div class="eyebrow">${revealed} / ${spread.count}</div><div class="spread-grid">${spread.order.map((pid,index)=>{
+    const position=spread.positions.find(item=>item.id===pid);
+    const revealedCard=index<revealed?card(ids[index]):null;
+    return `<div><small>${esc(l(position.name))}</small>${image(revealedCard)}${revealedCard?`<strong>${esc(l(revealedCard.name))}</strong>`:''}</div>`;
+  }).join('')}</div>`;
+}
+function spreadResult(h,showGrid=false){
+  const spread=spreads.find(item=>item.id===h.spread);
+  if(!spread)return '';
+  const hasCombination=['relationships','work'].includes(spread.id);
+  const grid=showGrid?spreadGrid(spread,h.cards,spread.count):'';
+  const readings=spread.order.map((pid,index)=>{
+    const drawnCard=card(h.cards[index]);
+    const position=spread.positions.find(item=>item.id===pid);
+    const interpretation=l(positionTexts[drawnCard?.id]?.positions?.[spread.id]?.[pid]);
+    const fallback=hasCombination?l(meanings[drawnCard?.id]?.meaning):'';
+    const text=`<h3>${esc(l(drawnCard?.name))}</h3><p>${txt(interpretation||fallback)}</p>`;
+    return panel(l(position.name),showGrid?text:`<div class="result-card">${image(drawnCard)}<div>${text}</div></div>`);
+  }).join('');
+  const combination=hasCombination?panel(t('combination'),`<p>${t('combinationIntro')}</p>`):'';
+  return `${grid}<p class="eyebrow">${esc(date(h.date))}</p>${readings}${combination}${btn(t('share'),'share',h.id,'primary')}`;
+}
+function spreadScreen(){const v=views.spreads;if(v?.record){const h=state.history.find(h=>h.id===v.record);return h?spreadResult(h,true):''};const s=spreads.find(s=>s.id===v?.id);if(!s)return spreads.filter(spread=>spread.id!=='three-cards').map(s=>`<button class="catalog panel" data-action="spread-detail" data-value="${esc(s.id)}"><h2>${esc(l(s.name))}</h2><p class="catalog-description"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${spreadIcons[s.id]??icons.spreads}</svg><span>${esc(l(s.description))}</span></p><span class="arrow">→</span></button>`).join('');if(v.session&&state.session?.spread===s.id){const a=state.session;return spreadGrid(s,a.cards,a.revealed)+btn(t('next'),'reveal','','primary')};return `<p>${esc(l(s.description))}</p>`+panel(t('position'),s.order.map((pid,index)=>`<p class="spread-position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">${cardOutline}<text x="12" y="12" text-anchor="middle" dominant-baseline="central" fill="currentColor" stroke="none" font-size="9">${index+1}</text></svg>${esc(l(s.positions.find(p=>p.id===pid).name))}</p>`).join(''))+`<section class="panel spread-instructions"><p>${esc(t('spreadQuestionIntro'))}</p></section>`+btn(state.session?.spread===s.id?t('resume'):t('start'),'start',s.id,'primary')}
 function historyScreen(){
   const h=state.history.find(record=>record.id===views.history);
   if(h)return h.type==='spread'?spreadResult(h):`<p>${esc(date(h.date))}</p>`+dailyContent(h.cards[0],views.daily===true)+btn(t('share'),'share',h.id,'primary');
@@ -68,41 +94,104 @@ function animateCard(element){
   return element?.animate?.([{transform:'rotateY(90deg)'},{transform:'rotateY(0)'}],{duration:450});
 }
 
-async function revealSpreadCard(){
+async function animateRevealWithHand(art, drawnCard, speed=1){
+  const face=art?.querySelector('img');
+  if(!face?.animate||!drawnCard?.image||matchMedia('(prefers-reduced-motion: reduce)').matches)return false;
+
+  const hand=new Image();
+  hand.src='assets/reveal-hand.webp';
+  hand.alt='';
+  const nextFace=new Image();
+  nextFace.src=drawnCard.image;
+  try{
+    await Promise.all([hand.decode(),nextFace.decode()]);
+  }catch{
+    return false;
+  }
+  if(!art.isConnected)return false;
+
+  const cardBody=document.createElement('div');
+  cardBody.className='daily-reveal-card';
+  nextFace.className='daily-reveal-front';
+  nextFace.alt=l(drawnCard.name);
+  face.replaceWith(cardBody);
+  cardBody.append(face,nextFace);
+  const gesture=document.createElement('span');
+  gesture.className='reveal-hand';
+  gesture.setAttribute('aria-hidden','true');
+  gesture.append(hand);
+  art.append(gesture);
+
+  const cardBounds=art.getBoundingClientRect();
+  const x=innerWidth-cardBounds.left-cardBounds.width*.6+16;
+  const y=cardBounds.height*.22;
+  const offscreen=`${x}px ${y}px`;
+  const duration=2600/speed;
+  const revealStart=1420/speed;
+  const reach=gesture.animate([
+    {translate:offscreen,offset:0,easing:'ease-in-out'},
+    {translate:'0px 0px',offset:revealStart/duration,easing:'ease-in-out'},
+    {translate:offscreen,offset:1}
+  ],{duration,fill:'both'});
+  const flip=cardBody.animate([
+    {transform:'rotateY(0)',easing:'ease-in'},
+    {transform:'rotateY(-90deg)',easing:'ease-out'},
+    {transform:'rotateY(-180deg)'}
+  ],{delay:revealStart,duration:1000/speed,fill:'both'});
+  try{
+    await Promise.all([reach.finished,flip.finished]);
+    return true;
+  }catch{
+    return false;
+  }finally{
+    gesture.remove();
+  }
+}
+
+async function revealDailyCard(button){
+  button.disabled=true;
+  const day=today();
+  const id=daily(state,cards,day);
+  if(!state.history.some(entry=>entry.id==='daily:'+day)){
+    track('daily_card_revealed');
+    record({id:'daily:'+day,type:'daily',date:day,cards:[id]});
+    persist();
+  }
+  const art=app.querySelector('.daily-screen .card-art');
+  const animated=await animateRevealWithHand(art,card(id));
+  previewCardOpened=true;
+  if(tab==='daily'&&art?.isConnected){
+    render();
+    if(!animated)animateCard(app.querySelector('.hero .card-art'));
+  }
+}
+
+async function revealSpreadCard(button){
   const session=state.session;
   if(tab!=='spreads'||!views.spreads?.session||session?.spread!==views.spreads.id)return;
   const spread=spreads.find(item=>item.id===session.spread);
   if(!spread)return;
 
+  button.disabled=true;
   const index=session.revealed++;
-  render();
-  const animation=animateCard(app.querySelectorAll('.spread-grid .card-art')[index]);
-  const next=app.querySelector('[data-action="reveal"]');
-  if(animation&&next)next.disabled=true;
-
-  if(session.revealed<spread.count){
-    persist();
-    if(animation)await animation.finished.catch(()=>{});
-    if(next)next.disabled=false;
-    return;
+  const art=app.querySelectorAll('.spread-grid .card-art')[index];
+  if(session.revealed===spread.count){
+    const result={id:'spread:'+(globalThis.crypto?.randomUUID?.()??Date.now()),type:'spread',spread:spread.id,date:today(),cards:session.cards};
+    record(result);
+    track('spread_completed',{spread_type:spread.id,card_count:spread.count});
+    state.session=null;
+    views.spreads={record:result.id};
   }
-
-  const result={id:'spread:'+(globalThis.crypto?.randomUUID?.()??Date.now()),type:'spread',spread:spread.id,date:today(),cards:session.cards};
-  record(result);
-  track('spread_completed',{spread_type:spread.id,card_count:spread.count});
-  state.session=null;
-  const resultView={record:result.id};
-  views.spreads=resultView;
   persist();
 
-  if(animation)await animation.finished.catch(()=>{});
-  if(tab==='spreads'&&views.spreads===resultView){
-    window.scrollTo(0,0);
+  const animated=await animateRevealWithHand(art,card(session.cards[index]),1.75);
+  if(tab==='spreads'&&art?.isConnected){
     render();
+    if(!animated)animateCard(app.querySelectorAll('.spread-grid .card-art')[index]);
   }
 }
 
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back')views[tab]=null;if(a==='daily-open'){track('daily_card_revealed');const d=today(),id=daily(state,cards,d);record({id:'daily:'+d,type:'daily',date:d,cards:[id]});persist();render();animateCard(app.querySelector('.hero .card-art'));return}if(a==='extended')views.daily=true;if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard();return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view')views.settings=v;persist();render()});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back')views[tab]=null;if(a==='daily-open'){await revealDailyCard(b);return}if(a==='daily-replay'){previewCardOpened=false;render();return}if(a==='extended')views.daily=true;if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard(b);return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view')views.settings=v;persist();render()});
 document.addEventListener('change',e=>{if(e.target.id==='language')state.lang=e.target.value;else if(e.target.id==='zone')state.zone=e.target.value;else return;persist();render()});document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&deck&&!e.target.src.endsWith(deck.placeholder)){e.target.src=deck.placeholder;e.target.alt=t('placeholder')}},true);
 async function boot(){[locales,deck,cards,meanings,positionTexts,spreads]=await Promise.all([Promise.all(['ru','en'].map(x=>get(`locales/${x}.json`))).then(([ru,en])=>({ru,en})),get('content/deck/deck.config.json'),get('content/deck/cards.json'),get('content/interpretations/daily.json'),get('content/interpretations/spreads.json'),get('content/spreads/spreads.config.json').then(a=>Promise.all(a.map(get)))]);const ids=new Set(cards.map(c=>c.id));if(ids.size!==deck.count||cards.length!==deck.count)throw Error('Invalid deck');for(const [d,id] of Object.entries(state.daily))if(!ids.has(id))delete state.daily[d];state.history=state.history.filter(h=>h.cards.every(id=>ids.has(id))&&(h.type==='daily'?h.cards.length===1:spreads.some(s=>s.id===h.spread&&s.count===h.cards.length)));if(state.session&&!spreads.some(s=>s.id===state.session.spread&&s.count===state.session.cards.length&&state.session.cards.every(id=>ids.has(id))&&state.session.revealed>=0&&state.session.revealed<s.count))state.session=null;persist();init();if(tab==='daily')track('daily_screen_viewed');render();setInterval(()=>{if(today()!==lastDay)render()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&today()!==lastDay)render()})}boot().catch(err=>{console.error(err);app.textContent='Не удалось загрузить приложение / Unable to load app. Use HTTP hosting.'});
 
