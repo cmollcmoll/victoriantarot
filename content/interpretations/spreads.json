@@ -1,314 +1,1484 @@
 {
   "major-00": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Свобода, лёгкость, новые впечатления и возможность быть собой. Возможно, тебе хочется отношений, в которых есть место приключениям, спонтанности и искреннему интересу друг к другу. Близость для тебя необязательно должна начинаться с серьёзных обещаний и далеко идущих планов.",
+          "en": "Freedom, ease, new experiences and the chance to be yourself. You may want a relationship with room for adventure, spontaneity and genuine curiosity about each other. Closeness does not necessarily have to begin with serious promises or far-reaching plans."
+        },
+        "p2": {
+          "ru": "Шут привносит в отношения непосредственность, любопытство и элемент непредсказуемости. Такое общение может быть увлекательным, но за лёгкостью иногда скрывается неготовность к ответственности. Важно понимать, одинаково ли вы воспринимаете характер вашей связи и чего от неё ожидаете.",
+          "en": "The Fool brings spontaneity, curiosity and an element of unpredictability to relationships. This kind of connection can be exciting, but its lightness sometimes conceals an unwillingness to take responsibility. It matters whether you both see your connection in the same way and share similar expectations."
+        },
+        "p3": {
+          "ru": "Позволь себе проявить интерес к человеку без необходимости заранее знать, к чему приведёт ваше общение. Если тебе хочется определённости, не скрывай этого ради сохранения лёгкости. Разберись, где заканчивается приятная свобода и начинается безответственное отношение к чужим чувствам.",
+          "en": "Allow yourself to show interest in someone without needing to know where the connection will lead. If you want more certainty, do not hide that desire just to keep things light. Consider where enjoyable freedom ends and disregard for another person's feelings begins."
+        }
+      }
+    }
   },
   "major-01": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможность проявлять инициативу, открыто выражать свои желания и влиять на развитие отношений. Тебе может быть особенно приятно чувствовать, что твои слова имеют значение, а интерес к другому человеку можно выражать свободно, не дожидаясь его первого шага.",
+          "en": "The opportunity to take initiative, express your desires openly and have a say in how the relationship develops. It may be particularly important to feel that your words matter and that you can freely express your interest without waiting for the other person to make the first move."
+        },
+        "p2": {
+          "ru": "Маг связан с обаянием, красноречием, инициативой и умением увлекать другого человека. В таких отношениях многое зависит от того, как выражаются намерения. Обратная сторона этих качеств — манипуляции, красивые обещания и стремление получить желаемое, не учитывая интересы другого.",
+          "en": "The Magician is associated with charm, eloquence, initiative and the ability to captivate another person. Much depends on how intentions are expressed. The other side of these qualities is manipulation, impressive promises and the pursuit of one's own desires without regard for the other person's interests."
+        },
+        "p3": {
+          "ru": "Если тебе хочется сближения, разговора или перемен в отношениях, вырази это прямо. Обрати внимание на то, насколько слова каждого из вас подкрепляются поступками. Не пытайся добиться взаимности с помощью хитрости или психологических игр.",
+          "en": "If you want greater closeness, a conversation or a change in the relationship, say so directly. Notice how well each person's words are supported by their actions. Do not try to win someone's affection through cunning or mind games."
+        }
+      }
+    }
   },
   "major-02": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Глубокая душевная связь, доверие и уважение к твоему внутреннему миру. Возможно, тебе хочется близости, в которой не обязательно постоянно объяснять свои чувства. Важно иметь возможность делиться сокровенным тогда, когда возникает искреннее желание, а не под давлением.",
+          "en": "A deep emotional connection, trust and respect for your inner world. You may want intimacy without constantly having to explain your feelings. It matters that you can share your private thoughts when you genuinely wish to, rather than under pressure."
+        },
+        "p2": {
+          "ru": "Верховная Жрица связана с тайной, молчанием и невысказанными чувствами. В вашем общении могут иметь особое значение взгляды, интонации и тонкие эмоциональные реакции. Однако ощущение глубокой связи не всегда означает, что вы действительно понимаете друг друга без слов.",
+          "en": "The High Priestess is associated with mystery, silence and unspoken feelings. Glances, tones of voice and subtle emotional reactions may be particularly significant in your communication. Yet a sense of deep connection does not always mean that you truly understand each other without words."
+        },
+        "p3": {
+          "ru": "Прислушайся к своим ощущениям рядом с этим человеком. Какие чувства вызывает его присутствие, а какие — отсутствие? Не торопись раскрывать всё, что происходит внутри тебя, но и не пытайся строить представление о его чувствах исключительно на интуиции.",
+          "en": "Pay attention to how you feel around this person. What feelings arise in their presence, and what do you feel in their absence? Do not rush to reveal everything going on inside you, but do not rely solely on intuition to determine how they feel."
+        }
+      }
+    }
   },
   "major-03": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Любовь, нежность, чувственность и ощущение, что о тебе заботятся. Возможно, тебе особенно важны прикосновения, ласковые слова, внимание к твоим желаниям и возможность разделять с близким человеком удовольствия повседневной жизни. Хочется не только любить, но и чувствовать себя любимым.",
+          "en": "Love, tenderness, sensuality and the feeling of being cared for. Touch, affectionate words, attention to your desires and sharing everyday pleasures with someone close may be especially important to you. You want not only to love, but also to feel loved."
+        },
+        "p2": {
+          "ru": "Императрица раскрывает созидательную сторону любви: заботу, физическую близость, щедрость чувств и создание общего пространства. Важно, чтобы тепло и внимание были желанными для обоих. Избыточная опека или привычка постоянно отдавать могут нарушать естественный обмен заботой.",
+          "en": "The Empress reveals the nurturing side of love: care, physical intimacy, generosity of feeling and creating a shared space. Warmth and attention should be welcome to both people. Excessive protectiveness or a habit of constantly giving can disrupt the natural exchange of care."
+        },
+        "p3": {
+          "ru": "Вспомни, когда ты особенно остро ощущаешь любовь и близость. Расскажи об этом другому человеку. Не стесняйся желать нежности, внимания и удовольствия от отношений. Проявляя заботу, оставляй место и для собственных потребностей.",
+          "en": "Recall when you feel love and closeness most strongly. Tell the other person about it. Do not be shy about wanting tenderness, attention and pleasure in your relationship. As you care for someone else, leave room for your own needs as well."
+        }
+      }
+    }
   },
   "major-04": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Надёжность, защищённость и понимание того, на что можно рассчитывать. Возможно, для тебя особенно важны определённость отношений, верность договорённостям и готовность близкого человека брать на себя ответственность. Одних красивых слов может быть недостаточно для ощущения настоящей близости.",
+          "en": "Reliability, security and knowing what you can count on. Clarity about the relationship, keeping agreements and a loved one's willingness to take responsibility may be particularly important to you. Beautiful words alone may not be enough to create a sense of genuine intimacy."
+        },
+        "p2": {
+          "ru": "Император связан с устойчивостью, ответственностью, властью и установленными правилами. В отношениях эти качества могут проявляться через надёжность и заботу о совместном будущем. Однако стремление одного человека определять всё за двоих способно превращать стабильность в жёсткий контроль.",
+          "en": "The Emperor is associated with stability, responsibility, authority and established rules. In relationships these qualities can appear as dependability and concern for a shared future. However, one person's desire to decide everything for both can turn stability into rigid control."
+        },
+        "p3": {
+          "ru": "Определи, какие обязательства и договорённости действительно важны для тебя. Обсуди их открыто, не полагаясь на то, что другой человек сам понимает твои ожидания. Различай желание чувствовать себя защищённо и стремление полностью контролировать отношения.",
+          "en": "Identify the commitments and agreements that truly matter to you. Discuss them openly rather than assuming the other person understands your expectations. Distinguish the desire to feel secure from the urge to control the relationship completely."
+        }
+      }
+    }
   },
   "major-05": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Общие ценности, серьёзность намерений и понимание того, какое место отношения занимают в жизни каждого. Возможно, для тебя имеют особое значение верность, семья, официальный союз, духовная близость или принадлежность к общему культурному пространству.",
+          "en": "Shared values, serious intentions and an understanding of the place the relationship holds in each person's life. Fidelity, family, a formal commitment, spiritual closeness or a shared cultural background may be especially meaningful to you."
+        },
+        "p2": {
+          "ru": "Иерофант связан с традициями, браком, обязательствами и общепринятыми представлениями об отношениях. Общие убеждения могут объединять людей, но следование чужим правилам иногда мешает услышать собственные желания. Важно понимать, какие обязательства принимаются добровольно, а какие — под влиянием окружения.",
+          "en": "The Hierophant is associated with traditions, marriage, commitments and conventional ideas about relationships. Shared beliefs can bring people together, but following other people's rules sometimes makes it harder to hear one's own desires. It matters which commitments are freely chosen and which are shaped by outside pressure."
+        },
+        "p3": {
+          "ru": "Поговорите о том, что для каждого из вас означает серьёзная связь. Обсудите верность, семью, обязательства и другие значимые для вас вопросы. Постарайся понять, разделяете ли вы одни и те же ценности или просто следуете похожим традициям.",
+          "en": "Talk about what a serious relationship means to each of you. Discuss fidelity, family, commitments and other matters important to you. Try to understand whether you share the same values or simply follow similar traditions."
+        }
+      }
+    }
   },
   "major-06": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Любовь, взаимное притяжение, душевная и физическая близость. Важно чувствовать, что тебя выбирают не из привычки, долга или страха одиночества, а из искреннего желания быть рядом. Возможно, тебе необходимы отношения, в которых можно открыто проявлять чувства и оставаться собой.",
+          "en": "Love, mutual attraction, emotional and physical intimacy. It matters to feel that you are chosen not out of habit, duty or fear of loneliness, but from a genuine desire to be with you. You may need a relationship in which you can express your feelings openly and remain yourself."
+        },
+        "p2": {
+          "ru": "Влюблённые раскрывают тему притяжения, единения и осознанного выбора друг друга. Сильные чувства могут сочетаться с вопросами о совместимости, верности и личных ценностях. Любовь здесь предполагает не только эмоциональную близость, но и свободу каждого человека выбирать эти отношения.",
+          "en": "The Lovers explore attraction, union and the conscious choice of one another. Strong feelings can coexist with questions of compatibility, fidelity and personal values. Love here involves not only emotional intimacy but also each person's freedom to choose the relationship."
+        },
+        "p3": {
+          "ru": "Спроси себя, что именно привлекает тебя в этом человеке и почему тебе хочется быть рядом. Совпадает ли твоё представление о любви с тем, как складывается ваше общение? Не подменяй собственный выбор чужими ожиданиями или одним лишь физическим влечением.",
+          "en": "Ask yourself what attracts you to this person and why you want to be with them. Does your idea of love match the way your relationship is developing? Do not let other people’s expectations or physical attraction alone take the place of your own choice."
+        }
+      }
+    }
   },
   "major-07": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Движение вперёд, определённость и возможность самостоятельно выбирать направление своей жизни. Возможно, тебе хочется отношений, которые не стоят на месте, где есть общие цели, решительность и готовность действовать. При этом важно не терять собственную самостоятельность.",
+          "en": "Moving forward, a sense of direction and the freedom to choose your own path in life. You may want a relationship that does not stand still, with shared goals, determination and a willingness to act. At the same time, it matters that you retain your independence."
+        },
+        "p2": {
+          "ru": "Колесница символизирует сильную волю, стремление к развитию и необходимость управлять противоречивыми желаниями. Если ваши цели или темп сближения различаются, общение может приобретать характер борьбы за инициативу. Стремление добиться расположения человека не должно превращаться в попытку подчинить его своей воле.",
+          "en": "The Chariot symbolises strength of will, a drive to move forward and the need to manage conflicting desires. If your goals or preferred pace of intimacy differ, the relationship may become a struggle over who takes the lead. Seeking someone's affection should not turn into an attempt to impose your will on them."
+        },
+        "p3": {
+          "ru": "Разберись, в каком направлении тебе действительно хочется развивать отношения. Узнай, совпадает ли это с желаниями другого человека. Не пытайся ускорять сближение или добиваться определённости только за счёт собственной настойчивости.",
+          "en": "Consider the direction in which you genuinely want the relationship to develop. Find out whether it matches the other person's wishes. Do not try to speed up intimacy or secure certainty through your own persistence alone."
+        }
+      }
+    }
   },
   "major-08": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Страсть, нежность и возможность чувствовать себя в безопасности даже в моменты эмоциональной уязвимости. Тебе может быть особенно важно, чтобы сильные чувства не становились поводом для давления, а физическое притяжение сочеталось с терпением и уважением.",
+          "en": "Passion, tenderness and the ability to feel safe even when emotionally vulnerable. It may be especially important to you that strong feelings do not become a reason for pressure, and that physical attraction goes hand in hand with patience and respect."
+        },
+        "p2": {
+          "ru": "Сила соединяет природные инстинкты, чувственность и способность обращаться с ними бережно. В отношениях это может проявляться через страсть, терпение и умение справляться с эмоциональными противоречиями. Настоящая близость не требует подавления чувств или демонстрации превосходства над другим человеком.",
+          "en": "Strength brings together natural instincts, sensuality and the ability to handle them gently. In relationships this may appear as passion, patience and the capacity to navigate conflicting emotions. Genuine intimacy does not require suppressing feelings or asserting superiority over another person."
+        },
+        "p3": {
+          "ru": "Если испытываешь сильное влечение, ревность, раздражение или обиду, не спеши действовать под влиянием первого порыва. Попробуй выразить свои чувства без давления и обвинений. Мягкость не требует от тебя отказываться от собственных желаний и границ.",
+          "en": "If you feel strong attraction, jealousy, irritation or hurt, do not rush to act on your first impulse. Try to express your feelings without pressure or blame. Being gentle does not require giving up your own desires or boundaries."
+        }
+      }
+    }
   },
   "major-09": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Личное пространство, самостоятельность и время для понимания собственных чувств. Возможно, тебе необходимо сохранять внутреннюю свободу даже в самых близких отношениях. Не всякое желание побыть наедине с собой означает недостаток любви или интереса к другому человеку.",
+          "en": "Personal space, independence and time to understand your own feelings. You may need to preserve your inner freedom even in the closest relationship. A desire to spend time alone does not necessarily mean a lack of love or interest in another person."
+        },
+        "p2": {
+          "ru": "Отшельник связан с уединением, внутренним поиском и эмоциональной дистанцией. Иногда каждому из вас необходимо собственное пространство. Однако стоит различать добровольное уединение и ситуацию, когда один человек постоянно остаётся недоступным для другого, избегая близости или важных разговоров.",
+          "en": "The Hermit is associated with solitude, inner searching and emotional distance. Each of you may sometimes need your own space. Yet it is worth distinguishing chosen solitude from a situation in which one person remains consistently unavailable to the other, avoiding intimacy or important conversations."
+        },
+        "p3": {
+          "ru": "Проведи некоторое время наедине со своими мыслями. Попробуй понять, чего тебе хочется именно от этих отношений, а не от отношений вообще. Если тебе необходима дистанция, объясни это прямо, не оставляя другого человека в неопределённости без необходимости.",
+          "en": "Spend some time alone with your thoughts. Try to understand what you want from this particular relationship, rather than relationships in general. If you need some distance, explain it directly rather than leaving the other person in unnecessary uncertainty."
+        }
+      }
+    }
   },
   "major-10": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможность сохранять близость в меняющихся обстоятельствах. Возможно, тебе хочется отношений, в которых есть место естественным переменам, новым этапам жизни и неожиданным событиям. При этом важно ощущать, что не каждое изменение ставит под сомнение саму связь.",
+          "en": "The ability to stay close as circumstances change. You may want a relationship with room for natural changes, new stages of life and unexpected events. It matters to feel that not every change calls the connection itself into question."
+        },
+        "p2": {
+          "ru": "Колесо Фортуны отражает переменчивость отношений, чередование периодов сближения и отдаления, влияние внешних обстоятельств. Некоторые ситуации могут повторяться, даже если меняются их причины. Стоит различать естественные жизненные перемены и привычные сценарии, которые создают сами участники отношений.",
+          "en": "The Wheel of Fortune reflects the changing nature of relationships, alternating periods of closeness and distance, and the influence of outside circumstances. Some situations may recur even as their causes change. Distinguish natural changes in life from familiar patterns created by the people in the relationship themselves."
+        },
+        "p3": {
+          "ru": "Вспомни, как менялось ваше общение со временем. Какие ситуации повторяются и что обычно становится их причиной? Подумай, на что ты действительно можешь повлиять, а что зависит от обстоятельств или самостоятельного выбора другого человека.",
+          "en": "Recall how your communication has changed over time. Which situations keep recurring, and what usually triggers them? Consider what you can genuinely influence and what depends on circumstances or the other person's own choices."
+        }
+      }
+    }
   },
   "major-11": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Честность, равноправие и уважение к твоим интересам. Возможно, тебе особенно важно, чтобы договорённости соблюдались, ответственность не перекладывалась на одного человека, а твои чувства и потребности воспринимались так же серьёзно, как потребности другого.",
+          "en": "Honesty, equality and respect for your interests. It may matter particularly to you that agreements are kept, responsibility does not fall on one person alone, and your feelings and needs are taken as seriously as the other person's."
+        },
+        "p2": {
+          "ru": "Справедливость раскрывает тему взаимной ответственности, честных договорённостей и последствий поступков. Здесь важно не только то, что каждый чувствует, но и то, как каждый действует. Слова о любви не отменяют необходимости отвечать за собственные решения.",
+          "en": "Justice explores mutual responsibility, fair agreements and the consequences of actions. What matters here is not only how each person feels, but also how they behave. Words of love do not remove the need to take responsibility for one's decisions."
+        },
+        "p3": {
+          "ru": "Попробуй оценить волнующую тебя ситуацию без двойных стандартов. Учитывай поступки обоих, не оправдывая неприятное поведение одними лишь чувствами. Если какая-то договорённость кажется несправедливой, обсуди её и предложи условия, учитывающие интересы каждого.",
+          "en": "Try to assess the situation that concerns you without double standards. Consider both people's actions, rather than excusing hurtful behaviour simply because feelings are involved. If an agreement seems unfair, discuss it and suggest terms that take both people's interests into account."
+        }
+      }
+    }
   },
   "major-12": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Время для понимания своих чувств и свобода от необходимости постоянно жертвовать собой ради отношений. Возможно, тебе нужна возможность остановиться, ничего не решать немедленно и разобраться, действительно ли твои уступки соответствуют собственным желаниям.",
+          "en": "Time to understand your feelings and freedom from the need to constantly sacrifice yourself for the relationship. You may need a chance to pause without making an immediate decision and consider whether your compromises genuinely reflect what you want."
+        },
+        "p2": {
+          "ru": "Повешенный связан с ожиданием, неопределённостью, жертвенностью и изменением привычного взгляда на происходящее. В отношениях это может выражаться через длительную паузу, односторонние уступки или ощущение, что дальнейшее развитие зависит от решения другого человека.",
+          "en": "The Hanged Man is associated with waiting, uncertainty, sacrifice and a change of perspective. In relationships this may take the form of a prolonged pause, one-sided concessions or a feeling that any further development depends on the other person's decision."
+        },
+        "p3": {
+          "ru": "Подумай, чего ты ожидаешь и чем готов ради этого поступиться. Имеют ли твои уступки смысл или ты просто надеешься заслужить ими любовь? Попробуй посмотреть на отношения иначе, не считая бесконечное ожидание обязательным доказательством преданности.",
+          "en": "Consider what you are waiting for and what you are willing to give up for it. Are your sacrifices meaningful, or are you simply hoping to earn love through them? Try to look at the relationship differently, without treating endless waiting as a necessary proof of devotion."
+        }
+      }
+    }
   },
   "major-13": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможность меняться и освобождаться от того, что перестало соответствовать твоим чувствам и жизненным обстоятельствам. Возможно, тебе необходимо оставить в прошлом прежние ожидания, привычные роли или болезненный опыт, чтобы честно относиться к тому, чего ты хочешь сейчас.",
+          "en": "The opportunity to change and let go of what no longer fits your feelings or circumstances. You may need to leave old expectations, familiar roles or painful experiences behind so you can be honest about what you want now."
+        },
+        "p2": {
+          "ru": "Смерть символизирует завершение и необратимость глубоких перемен. Иногда отношения меняются настолько, что прежняя форма близости больше не подходит. Это может касаться привычек, представлений друг о друге или самой связи. Карта не означает обязательного расставания, но раскрывает тему окончания прежнего этапа.",
+          "en": "Death symbolises endings and the irreversible nature of profound change. Sometimes a relationship changes so much that its previous form of intimacy no longer fits. This may concern habits, perceptions of each other or the connection itself. The card does not necessarily mean a separation, but it does explore the ending of a former stage."
+        },
+        "p3": {
+          "ru": "Подумай, что в ваших отношениях действительно утратило смысл. Не пытайся любой ценой вернуть то, что существовало раньше. Разберись, какие перемены ты готов принять, а с чем тебе необходимо попрощаться, даже если это когда-то было важной частью твоей жизни.",
+          "en": "Consider what has genuinely lost its meaning in your relationship. Do not try at any cost to restore what once existed. Work out which changes you are willing to accept and what you need to say goodbye to, even if it was once an important part of your life."
+        }
+      }
+    }
   },
   "major-14": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Душевное спокойствие, постепенное сближение и возможность сочетать близость с собственной жизнью. Возможно, тебе необходимы отношения, в которых не приходится постоянно переживать эмоциональные крайности, торопить события или отказываться от себя ради другого человека.",
+          "en": "Peace of mind, gradual closeness and the ability to balance intimacy with your own life. You may need a relationship in which you do not have to constantly endure emotional extremes, rush events or give up who you are for another person."
+        },
+        "p2": {
+          "ru": "Умеренность связана с гармоничным соединением различий. У каждого из вас могут быть собственные привычки, темперамент и представления о близости. Взаимопонимание предполагает способность находить подходящий обоим ритм, не требуя полного сходства характеров и постоянного согласия.",
+          "en": "Temperance is associated with bringing differences together harmoniously. Each of you may have your own habits, temperament and ideas about intimacy. Mutual understanding involves finding a rhythm that suits both of you without demanding identical personalities or constant agreement."
+        },
+        "p3": {
+          "ru": "Обрати внимание на различия, которые вызывают напряжение в вашем общении. Попробуй найти решение, которое не требует от одного из вас постоянно подстраиваться под другого. Не обязательно добиваться полного согласия сразу — важна готовность учитывать потребности обоих.",
+          "en": "Notice the differences that create tension between you. Try to find a solution that does not require one person to continually adapt to the other. Complete agreement does not have to come immediately; what matters is a willingness to consider both people's needs."
+        }
+      }
+    }
   },
   "major-15": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Сильное притяжение, сексуальная близость, удовольствие и ощущение собственной желанности. Вместе с тем за стремлением к интенсивным переживаниям может скрываться потребность в подтверждении своей значимости или страх потерять человека, к которому возникла сильная привязанность.",
+          "en": "Strong attraction, sexual intimacy, pleasure and the feeling of being desired. At the same time, a longing for intense experiences may conceal a need for reassurance about your own worth or a fear of losing someone to whom you have become deeply attached."
+        },
+        "p2": {
+          "ru": "Дьявол раскрывает тему страсти, искушения, зависимости и власти желаний над человеком. В отношениях это может проявляться через сильное физическое влечение, ревность, собственничество или трудность отказаться от связи, которая причиняет боль. Важно различать добровольную близость и ограничение свободы.",
+          "en": "The Devil explores passion, temptation, dependency and the power desires can exert over a person. In relationships this may appear as intense physical attraction, jealousy, possessiveness or difficulty letting go of a connection that causes pain. It matters to distinguish freely chosen intimacy from restrictions on freedom."
+        },
+        "p3": {
+          "ru": "Попробуй честно разобраться, что связывает тебя с этим человеком: любовь, страсть, привычка, страх одиночества или зависимость от его внимания. Не осуждай себя за сексуальные желания, но учитывай, насколько свободно ты можешь сказать «нет», отдалиться или принять самостоятельное решение.",
+          "en": "Try to understand honestly what binds you to this person: love, passion, habit, fear of loneliness or dependence on their attention. Do not judge yourself for having sexual desires, but consider how freely you can say no, take some distance or make an independent decision."
+        }
+      }
+    }
   },
   "major-16": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Честность, безопасность и возможность опираться на реальные обстоятельства, а не на иллюзии. Если привычное представление об отношениях вызывает сомнения, тебе может быть особенно важно понять, чему действительно можно доверять и на чём основана ваша близость.",
+          "en": "Honesty, safety and the ability to rely on reality rather than illusions. If your familiar picture of the relationship is called into question, it may be especially important to understand what you can genuinely trust and what your intimacy is founded on."
+        },
+        "p2": {
+          "ru": "Башня символизирует разрушение привычных представлений, резкие противоречия и кризис ненадёжных оснований. В отношениях её смысл связан с ситуациями, когда становится трудно игнорировать накопившиеся проблемы или несоответствие между ожиданиями и действительностью. Это не предсказание неизбежного разрыва.",
+          "en": "The Tower symbolises the collapse of familiar assumptions, sharp contradictions and a crisis of unstable foundations. In relationships it concerns situations in which mounting problems or the gap between expectations and reality become difficult to ignore. It is not a prediction of an inevitable break-up."
+        },
+        "p3": {
+          "ru": "Не закрывай глаза на обстоятельства, которые противоречат твоему представлению об отношениях. Попробуй понять, что действительно заслуживает сохранения, а что держится исключительно на привычке или страхе перемен. Если общение небезопасно, прежде всего позаботься о собственной защищённости.",
+          "en": "Do not turn a blind eye to circumstances that contradict your idea of the relationship. Try to understand what is truly worth preserving and what is held together solely by habit or fear of change. If the relationship is unsafe, put your own safety first."
+        }
+      }
+    }
   },
   "major-17": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Надежда, доверие, душевная открытость и возможность снова верить в любовь, особенно после пережитых разочарований. Возможно, тебе хочется отношений, в которых можно делиться мечтами, чувствовать принятие и не бояться показать свою уязвимость.",
+          "en": "Hope, trust, emotional openness and the opportunity to believe in love again, especially after disappointments. You may want a relationship in which you can share your dreams, feel accepted and show your vulnerability without fear."
+        },
+        "p2": {
+          "ru": "Звезда связана с надеждой, искренностью и восстановлением доверия. Она раскрывает более спокойную сторону близости, основанную на душевном отклике, а не на драматических переживаниях. Вместе с тем важно различать живую связь между людьми и надежду на отношения, которые пока существуют преимущественно в воображении.",
+          "en": "The Star is associated with hope, sincerity and the restoration of trust. It reveals a quieter side of intimacy, grounded in emotional resonance rather than dramatic experiences. At the same time, it matters to distinguish a living connection between two people from hopes for a relationship that still exists mainly in the imagination."
+        },
+        "p3": {
+          "ru": "Позволь себе вспомнить, какими тебе хотелось бы видеть отношения. Не обесценивай эти желания из-за прошлого опыта. Подумай, что из желаемого уже присутствует в вашем общении, а что пока остаётся мечтой. Не принимай надежду за обещание взаимности.",
+          "en": "Allow yourself to remember what you would like a relationship to be. Do not dismiss those desires because of past experiences. Consider which aspects are already present in your connection and which remain dreams. Do not mistake hope for a promise of mutual affection."
+        }
+      }
+    }
   },
   "major-18": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Эмоциональная безопасность, доверие и возможность понимать происходящее между вами. Возможно, тебе особенно тяжело оставаться в неопределённости, когда слова и поступки человека допускают разные объяснения. В таком случае важна возможность открыто говорить о своих страхах и сомнениях.",
+          "en": "Emotional safety, trust and the ability to understand what is happening between you. You may find uncertainty especially difficult when someone's words and actions allow for different interpretations. In that case, being able to speak openly about your fears and doubts matters."
+        },
+        "p2": {
+          "ru": "Луна связана с неясностью, иллюзиями, страхами и скрытыми сторонами человеческих переживаний. В отношениях она раскрывает ситуации, в которых трудно отличить реальность от собственных предположений. Недосказанность может усиливать тревогу, но сама по себе не доказывает обман или неверность.",
+          "en": "The Moon is associated with uncertainty, illusions, fears and hidden aspects of human experience. In relationships it explores situations in which it is hard to distinguish reality from one's own assumptions. Things left unsaid can heighten anxiety, but do not by themselves prove deception or infidelity."
+        },
+        "p3": {
+          "ru": "Определи, что именно вызывает у тебя сомнения. Какие из них связаны с реальными поступками человека, а какие возникают из страха или прошлого опыта? Если тебе необходимо что-то узнать, постарайся задать прямой вопрос вместо поиска скрытого смысла в каждом жесте.",
+          "en": "Identify exactly what is causing your doubts. Which are based on the person's actual actions, and which arise from fear or past experience? If you need to know something, try asking a direct question rather than looking for hidden meaning in every gesture."
+        }
+      }
+    }
   },
   "major-19": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Радость, тепло, открытость и возможность свободно проявлять любовь. Возможно, тебе хочется отношений, в которых не нужно скрывать свою индивидуальность, угадывать настроение другого человека или стесняться простого желания проводить время вместе и наслаждаться близостью.",
+          "en": "Joy, warmth, openness and the freedom to express love. You may want a relationship in which you do not have to hide your individuality, guess the other person's mood or feel embarrassed about simply wanting to spend time together and enjoy intimacy."
+        },
+        "p2": {
+          "ru": "Солнце раскрывает искреннюю симпатию, удовольствие от общения, ясность и жизненную энергию. В отношениях важное место занимают способность радоваться друг другу, открыто проявлять чувства и разделять приятные моменты. При этом настоящая открытость предполагает возможность говорить и о том, что огорчает.",
+          "en": "The Sun reveals genuine affection, enjoyment of each other's company, clarity and vitality. In relationships, delighting in one another, expressing feelings openly and sharing pleasant moments are important themes. Genuine openness also means being able to talk about what makes you unhappy."
+        },
+        "p3": {
+          "ru": "Расскажи человеку, что тебе нравится в вашем общении и какие моменты особенно дороги. Если хочется проводить больше времени вместе, прояви инициативу. Не усложняй выражение любви намёками и играми, когда можно сказать о своих чувствах простыми словами.",
+          "en": "Tell the person what you enjoy about your connection and which moments are especially dear to you. If you want to spend more time together, take the initiative. Do not complicate expressions of love with hints and games when you can describe your feelings in simple words."
+        }
+      }
+    }
   },
   "major-20": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможность освободиться от тяжести прошлого, быть услышанным и осмысленно изменить свою жизнь. Возможно, тебе важно, чтобы отношения не ограничивались прежними ошибками, обидами или привычными ролями, а позволяли честно говорить о том, кем каждый из вас является сейчас.",
+          "en": "The opportunity to free yourself from the weight of the past, be heard and make meaningful changes in your life. You may want a relationship that is not defined by old mistakes, grievances or familiar roles, and allows you to speak honestly about who each of you is now."
+        },
+        "p2": {
+          "ru": "Суд связан с пробуждением, переосмыслением прошлого и глубоким внутренним обновлением. В отношениях он раскрывает тему осознания последствий собственных поступков, возвращения к нерешённым вопросам и необходимости признать произошедшие перемены. Обращение к прошлому не обязательно означает восстановление прежней связи.",
+          "en": "Judgement is associated with awakening, reassessing the past and profound inner renewal. In relationships it explores recognising the consequences of one's actions, revisiting unresolved issues and acknowledging changes that have taken place. Looking back does not necessarily mean restoring a former connection."
+        },
+        "p3": {
+          "ru": "Вспомни события, которые существенно повлияли на ваши отношения. Что ты понимаешь о них сейчас иначе, чем раньше? Если есть необходимость, признай свои ошибки или обсуди оставшиеся вопросы. Не воспринимай прощение или переосмысление прошлого как обязанность возвращаться к человеку.",
+          "en": "Recall the events that significantly affected your relationship. What do you understand differently about them now? If necessary, acknowledge your mistakes or discuss unresolved issues. Do not treat forgiveness or reconsidering the past as an obligation to return to the person."
+        }
+      }
+    }
   },
   "major-21": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Зрелая близость, удовлетворённость и ощущение целостности собственной жизни. Возможно, тебе хочется отношений, которые естественно дополняют твой мир, а не становятся его единственным содержанием. Важно чувствовать полноту связи, сохраняя собственную индивидуальность и жизненные интересы.",
+          "en": "Mature intimacy, fulfilment and a sense of wholeness in your own life. You may want a relationship that naturally enriches your world rather than becoming its sole focus. It matters to feel the fullness of the connection while retaining your individuality and interests."
+        },
+        "p2": {
+          "ru": "Мир символизирует целостность, завершённость и объединение накопленного опыта. В отношениях он раскрывает тему зрелого союза, согласованности разных сторон совместной жизни или естественного завершения определённого этапа. Здесь важно воспринимать связь целиком, а не судить о ней по одному событию.",
+          "en": "The World symbolises wholeness, completion and the integration of accumulated experience. In relationships it explores mature partnership, harmony between different aspects of life together or the natural completion of a particular stage. It matters to see the connection as a whole rather than judging it by a single event."
+        },
+        "p3": {
+          "ru": "Посмотри на ваши отношения как на часть своей жизни. Что они тебе дают, какое место занимают и насколько соответствуют твоему пониманию любви? Признай ценность полученного опыта независимо от того, продолжается ваша связь или определённый её этап уже завершён.",
+          "en": "Look at your relationship as one part of your life. What does it give you, what place does it occupy and how closely does it match your understanding of love? Recognise the value of the experience, whether your connection continues or a particular stage has already ended."
+        }
+      }
+    }
   },
   "wands-01": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Живой интерес, страсть, физическое притяжение и вдохновение. Возможно, тебе хочется вновь почувствовать влюблённость, желание прикоснуться к другому человеку, проводить с ним время и придумывать что-то вместе. Важно, чтобы отношения пробуждали интерес к жизни, а не существовали исключительно по привычке.",
+          "en": "Genuine excitement, passion, physical attraction and inspiration. You may want to experience the thrill of falling in love again, the desire to touch someone, spend time with them and dream up new things together. It matters that your relationship awakens your enthusiasm for life rather than existing purely out of habit."
+        },
+        "p2": {
+          "ru": "Туз Жезлов связан с искрой, из которой может зарождаться увлечение. Это энергия сексуального притяжения, инициативы и желания создавать что-то вместе. Она может проявляться как при знакомстве, так и в давно сложившихся отношениях. Однако сильное влечение ещё не означает глубоких чувств или серьёзных намерений.",
+          "en": "The Ace of Wands is associated with the spark from which attraction can grow. It is the energy of sexual desire, initiative and the wish to create something together. It can emerge in a new encounter or a long-established relationship. However, strong attraction does not necessarily mean deep feelings or serious intentions."
+        },
+        "p3": {
+          "ru": "Прислушайся к своему желанию быть рядом с этим человеком. Что именно тебя привлекает? Если тебе хочется встречи, физической близости или новых совместных впечатлений, не скрывай своего интереса. Проявляй инициативу, оставляя другому человеку свободу ответить на неё.",
+          "en": "Listen to your desire to be with this person. What exactly attracts you? If you want to meet, share physical intimacy or experience something new together, do not hide your interest. Take the initiative while leaving the other person free to respond in their own way."
+        }
+      }
+    }
   },
   "wands-02": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Свобода выбора и понимание того, чего тебе хочется от отношений в дальнейшем. Даже если многое тебя устраивает, может сохраняться желание чего-то большего. Возможно, тебе важно не ограничивать свою жизнь существующими обстоятельствами и иметь возможность строить собственные планы.",
+          "en": "Freedom of choice and an understanding of what you want from the relationship in the future. Even if much of your situation suits you, you may still long for something more. It may be important not to let your present circumstances limit your life, and to be able to make plans of your own."
+        },
+        "p2": {
+          "ru": "Двойка Жезлов раскрывает противоречие между тем, что уже есть, и тем, чего ещё хочется. В отношениях это может проявляться через размышления о совместном будущем, неудовлетворённость привычным общением или желание перемен. При этом привлекательность новых возможностей иногда мешает ценить существующую связь.",
+          "en": "The Two of Wands explores the tension between what you already have and what you still desire. In relationships this may appear as thoughts about a shared future, dissatisfaction with familiar routines or a desire for change. Yet the appeal of new possibilities can sometimes make it harder to appreciate the connection that already exists."
+        },
+        "p3": {
+          "ru": "Спроси себя, чего тебе не хватает в нынешних отношениях. Действительно ли ты хочешь перемен или тебя привлекает сама мысль о другой жизни? Поговори с человеком о ваших желаниях и планах, чтобы понять, насколько они совместимы.",
+          "en": "Ask yourself what is missing from your current relationship. Do you genuinely want change, or are you drawn to the idea of a different life? Talk with the other person about your wishes and plans to understand how compatible they are."
+        }
+      }
+    }
   },
   "wands-03": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Отношения, в которых можно развиваться вместе, строить планы и открывать новые стороны жизни. Возможно, тебе хочется чувствовать, что вы не просто хорошо проводите время, но и способны поддерживать стремления друг друга, осуществлять задуманное и делиться новым опытом.",
+          "en": "A relationship in which you can grow together, make plans and discover new aspects of life. You may want to feel that you do more than enjoy each other's company: that you can support one another's ambitions, bring plans to life and share new experiences."
+        },
+        "p2": {
+          "ru": "Тройка Жезлов связана с развитием уже начатых отношений и совместными усилиями. Важную роль здесь играют общие перспективы, сотрудничество и готовность поддерживать начинания друг друга. Если вас разделяет расстояние или разные жизненные обстоятельства, особенно важно понимать, какие реальные действия помогают сохранять связь.",
+          "en": "The Three of Wands is associated with developing an existing relationship and working together. Shared prospects, cooperation and a willingness to support one another's endeavours are important here. If distance or different life circumstances separate you, it is especially important to understand what practical actions help you stay connected."
+        },
+        "p3": {
+          "ru": "Вспомни, что вы уже сделали вместе и чего вам хотелось бы достичь. Есть ли у вас общие планы, которые интересны обоим? Обсудите, как каждый из вас готов участвовать в их осуществлении, вместо того чтобы ограничиваться разговорами о будущем.",
+          "en": "Recall what you have already accomplished together and what you would like to achieve. Do you have shared plans that genuinely interest both of you? Discuss how each of you is willing to help bring them to life, rather than simply talking about the future."
+        }
+      }
+    }
   },
   "wands-04": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Ощущение дома, душевное тепло и радость от принадлежности друг к другу. Возможно, тебе хочется открытых отношений, в которых можно знакомиться с близкими людьми, вместе отмечать важные события, создавать собственные традиции и чувствовать себя желанным гостем или частью семьи.",
+          "en": "A sense of home, warmth and the joy of belonging together. You may want a relationship that can be shared openly, where you can meet each other's loved ones, celebrate important occasions, create traditions of your own and feel like a welcome guest or part of the family."
+        },
+        "p2": {
+          "ru": "Четвёрка Жезлов связана с миром, согласием, праздником и домашним уютом. Она раскрывает ту сторону отношений, в которой людям приятно быть вместе, принимать гостей, отдыхать и разделять радостные события. Важен не столько официальный статус союза, сколько ощущение, что рядом друг с другом вам действительно хорошо.",
+          "en": "The Four of Wands is associated with peace, harmony, celebration and the comforts of home. It reveals the side of relationships where people enjoy being together, welcoming guests, relaxing and sharing happy occasions. The formal status of the union matters less than the feeling that you are genuinely happy in each other's company."
+        },
+        "p3": {
+          "ru": "Подумай, что создаёт у тебя ощущение дома рядом с этим человеком. Возможно, это совместные завтраки, прогулки, семейные праздники или простые вечера вдвоём. Не жди особого повода, чтобы провести время вместе. Если тебе хочется большей определённости в отношениях, поговори об этом.",
+          "en": "Consider what makes you feel at home with this person. It might be breakfasts together, walks, family celebrations or quiet evenings for two. Do not wait for a special occasion to spend time together. If you want greater certainty in the relationship, talk about it."
+        }
+      }
+    }
   },
   "wands-05": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможность свободно выражать свои желания и не скрывать особенности характера ради постоянного согласия. Возможно, тебе хочется более живого общения, в котором есть место юмору, азарту, спорам и обмену мнениями, но нет необходимости постоянно бороться за внимание или право быть услышанным.",
+          "en": "The freedom to express your desires and show your personality without maintaining harmony at all costs. You may want a livelier connection, with room for humour, playful competition, debate and exchanging opinions, but without constantly having to fight for attention or the right to be heard."
+        },
+        "p2": {
+          "ru": "Пятёрка Жезлов показывает столкновение темпераментов, интересов и амбиций. Такое взаимодействие может быть увлекательным, если соперничество остаётся игрой. Однако постоянные споры, попытки привлечь к себе больше внимания или доказать своё превосходство способны утомлять и мешать людям наслаждаться близостью.",
+          "en": "The Five of Wands depicts a clash of temperaments, interests and ambitions. This dynamic can be exciting when competition remains playful. But constant arguments, attempts to attract more attention or prove superiority can become exhausting and prevent people from enjoying intimacy."
+        },
+        "p3": {
+          "ru": "Обрати внимание на то, из-за чего вы чаще всего спорите. Вам действительно трудно согласовать свои желания или вы просто привыкли состязаться друг с другом? Не лишай отношения живости, но постарайся не превращать каждое различие во мнениях в повод для противостояния.",
+          "en": "Notice what you argue about most often. Do you genuinely struggle to reconcile your wishes, or have you simply grown accustomed to competing with each other? Keep the relationship lively, but try not to turn every difference of opinion into a confrontation."
+        }
+      }
+    }
   },
   "wands-06": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Признание, восхищение и ощущение собственной значимости для любимого человека. Возможно, тебе хочется, чтобы твои достоинства замечали, твоими успехами гордились, а симпатию выражали открыто. Важно чувствовать, что твои усилия и проявления любви не остаются незамеченными.",
+          "en": "Recognition, admiration and the feeling that you matter to someone you love. You may want your qualities to be noticed, your achievements to be celebrated and affection to be expressed openly. It matters to feel that your efforts and expressions of love do not go unnoticed."
+        },
+        "p2": {
+          "ru": "Шестёрка Жезлов связана с признанием, успехом и радостью от достигнутого. В любовных отношениях это может проявляться через взаимное восхищение, гордость друг за друга и удовольствие от ухаживаний. Однако стремление завоевать расположение человека иногда оказывается сильнее желания действительно узнать его и построить близкую связь.",
+          "en": "The Six of Wands is associated with recognition, success and the joy of achievement. In romantic relationships it may appear as mutual admiration, pride in one another and the pleasure of courtship. However, the desire to win someone's affection can sometimes be stronger than the desire to truly know them and build an intimate connection."
+        },
+        "p3": {
+          "ru": "Подумай, что для тебя важнее: получить подтверждение своей привлекательности или быть рядом с этим человеком? Не стесняйся выражать восхищение его качествами и принимать искренние комплименты. При этом не превращай отношения в способ постоянно доказывать собственную ценность.",
+          "en": "Consider what matters more to you: reassurance about your own attractiveness or being with this person? Do not be shy about expressing admiration for their qualities or accepting genuine compliments. At the same time, do not turn the relationship into a way of constantly proving your worth."
+        }
+      }
+    }
   },
   "wands-07": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Уважение к твоим убеждениям, желаниям и личным границам. Возможно, тебе особенно важно чувствовать, что любовь не требует постоянно оправдываться за свои решения или уступать под давлением. Тебе необходимо иметь право отстаивать собственную позицию, даже если близкий человек с ней не согласен.",
+          "en": "Respect for your beliefs, desires and personal boundaries. It may be especially important to feel that love does not require you to constantly justify your decisions or give in to pressure. You need the right to stand by your own position even when someone close disagrees with you."
+        },
+        "p2": {
+          "ru": "Семёрка Жезлов связана с необходимостью защищать то, что имеет значение. В отношениях это может проявляться через отстаивание личных интересов, сопротивление давлению или защиту вашей связи от вмешательства окружающих. Однако постоянная готовность обороняться способна затруднять искреннее и спокойное общение.",
+          "en": "The Seven of Wands is associated with the need to defend what matters. In relationships this may appear as standing up for personal interests, resisting pressure or protecting your connection from outside interference. However, being constantly on the defensive can make honest, calm communication more difficult."
+        },
+        "p3": {
+          "ru": "Определи, за что ты действительно готов постоять в этих отношениях. Какие убеждения и желания имеют для тебя принципиальное значение? Не отказывайся от них ради чужого одобрения, но оставляй возможность услышать другого человека, не воспринимая любое возражение как нападение.",
+          "en": "Identify what you are truly willing to stand up for in this relationship. Which beliefs and desires are essential to you? Do not give them up for someone else's approval, but remain willing to hear the other person without treating every objection as an attack."
+        }
+      }
+    }
   },
   "wands-08": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Живой отклик, непосредственное общение и ощущение, что интерес к другому человеку находит ответ. Возможно, тебе хочется больше встреч, сообщений, признаний и спонтанных проявлений симпатии. Длительное ожидание и неопределённость могут лишать общение той лёгкости, которая для тебя важна.",
+          "en": "An enthusiastic response, spontaneous communication and the feeling that your interest is returned. You may want more meetings, messages, declarations of affection and spontaneous signs of attraction. Long periods of waiting and uncertainty can deprive the connection of the ease that matters to you."
+        },
+        "p2": {
+          "ru": "Восьмёрка Жезлов передаёт стремительность любовных импульсов, оживлённое общение и быстрое сближение. Её образ связан с посланиями и стрелами любви. В отношениях это может выражаться через интенсивную переписку, желание чаще видеться и открыто проявлять чувства. При этом быстрота событий не всегда означает глубину возникшей связи.",
+          "en": "The Eight of Wands conveys the swiftness of romantic impulses, lively communication and rapid closeness. Its imagery is associated with messages and the arrows of love. In relationships this can appear as frequent messaging, a desire to meet more often and open expressions of feeling. The speed of events, however, does not always reflect the depth of the connection."
+        },
+        "p3": {
+          "ru": "Если тебе хочется написать, позвонить, предложить встречу или признаться в симпатии, не усложняй это бесконечными размышлениями. Вместе с тем не требуй от человека немедленного ответа. Обрати внимание на то, насколько естественно складывается ваше общение и комфортен ли вам обоим его темп.",
+          "en": "If you want to send a message, call, suggest meeting or admit your attraction, do not complicate it with endless deliberation. At the same time, do not demand an immediate response. Notice how naturally your communication unfolds and whether its pace feels comfortable to both of you."
+        }
+      }
+    }
   },
   "wands-09": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Надёжность, терпение и возможность чувствовать себя защищённо. Возможно, прежние разочарования научили тебя осторожности, поэтому теперь особенно важно доверять не только словам, но и поступкам. Тебе может быть необходимо время, чтобы открыться другому человеку и позволить себе снова стать уязвимым.",
+          "en": "Reliability, patience and the chance to feel safe. Past disappointments may have taught you caution, making it especially important now to trust actions as well as words. You may need time to open up to another person and allow yourself to become vulnerable again."
+        },
+        "p2": {
+          "ru": "Девятка Жезлов связана со стойкостью, настороженностью и готовностью защищаться. В отношениях желание сохранить близость может сочетаться со страхом снова испытать боль. После непростого опыта даже искренние проявления симпатии иногда встречают осторожность, а сближение требует больше времени и терпения.",
+          "en": "The Nine of Wands is associated with resilience, wariness and readiness to defend yourself. In relationships a desire to maintain intimacy can coexist with a fear of being hurt again. After difficult experiences, even genuine expressions of affection may be met with caution, and growing closer may require more time and patience."
+        },
+        "p3": {
+          "ru": "Попробуй понять, от чего именно ты защищаешься. Есть ли причины для настороженности в нынешних отношениях или ты опасаешься повторения прошлого? Не заставляй себя доверять вопреки собственным ощущениям, но оценивай человека прежде всего по его реальным поступкам.",
+          "en": "Try to understand what you are protecting yourself from. Are there reasons for caution in your current relationship, or are you afraid of repeating the past? Do not force yourself to trust against your own feelings, but judge the person primarily by their actual actions."
+        }
+      }
+    }
   },
   "wands-10": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Поддержка, участие и возможность разделять заботы с близким человеком. Возможно, тебе хочется иногда перестать быть тем, кто всё организует, первым идёт на примирение или постоянно поддерживает общение. Важно иметь возможность отдыхать и чувствовать заботу, не заслуживая её бесконечными усилиями.",
+          "en": "Support, involvement and the opportunity to share responsibilities with someone close. You may sometimes want to stop being the person who organises everything, takes the first step towards reconciliation or keeps the conversation going. It matters that you can rest and feel cared for without having to earn it through endless effort."
+        },
+        "p2": {
+          "ru": "Десятка Жезлов раскрывает тяжесть ответственности и обязательств, которые сопровождают отношения. Даже желанная близость может становиться источником усталости, если требует слишком многих усилий. Бытовые заботы, семейные обязанности или постоянная необходимость поддерживать связь способны постепенно заслонять удовольствие от общения.",
+          "en": "The Ten of Wands explores the burden of responsibilities and commitments that can accompany relationships. Even wanted intimacy can become exhausting when it demands too much effort. Household tasks, family duties or the constant need to keep a connection alive can gradually overshadow the pleasure of being together."
+        },
+        "p3": {
+          "ru": "Подумай, что именно делает ваши отношения утомительными, если ты испытываешь такое чувство. Какие заботы можно разделить, а какие требования к себе стоит пересмотреть? Не считай, что любовь обязательно измеряется количеством усилий, обязанностей и жертв.",
+          "en": "If your relationship feels tiring, consider what exactly is making it so. Which responsibilities could be shared, and which demands on yourself might you reconsider? Do not assume that love must be measured by the amount of effort, duty and sacrifice involved."
+        }
+      }
+    }
   },
   "wands-11": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Лёгкость, флирт, любопытство и радость от знакомства. Возможно, тебе хочется получать приятные сообщения, обмениваться впечатлениями, открывать новые стороны другого человека и чувствовать искренний интерес к себе. Не обязательно заранее знать, во что перерастёт это общение.",
+          "en": "Ease, flirtation, curiosity and the pleasure of getting to know someone. You may want to receive sweet messages, share experiences, discover new sides of another person and feel their genuine interest in you. You do not have to know in advance what the connection will become."
+        },
+        "p2": {
+          "ru": "Паж Жезлов связан с проявлением симпатии, любовными посланиями, энтузиазмом и открытостью новому опыту. Его характер проявляется через непосредственные признания, игривое общение и желание узнать человека поближе. Искренность такого интереса не обязательно означает, что намерения уже окончательно сформировались.",
+          "en": "The Page of Wands is associated with expressions of attraction, romantic messages, enthusiasm and openness to new experiences. Its character appears through spontaneous admissions of affection, playful communication and a desire to get to know someone better. Genuine interest does not necessarily mean that intentions are already fully formed."
+        },
+        "p3": {
+          "ru": "Если человек тебе интересен, позволь себе показать это. Напиши что-нибудь приятное, предложи встречу или задай вопрос о том, что его увлекает. Не пытайся сразу определить будущее ваших отношений. Дай себе возможность узнать человека через естественное общение.",
+          "en": "If you are interested in someone, allow yourself to show it. Write something kind, suggest meeting or ask about what excites them. Do not try to determine the future of your relationship immediately. Give yourself the opportunity to get to know the person through natural conversation."
+        }
+      }
+    }
   },
   "wands-12": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Страсть, приключения, яркие впечатления и свобода. Возможно, тебе хочется отношений, в которых есть место путешествиям, неожиданным встречам, сексуальному притяжению и смелому проявлению чувств. Однообразие и чрезмерная предсказуемость могут не соответствовать твоему темпераменту.",
+          "en": "Passion, adventure, vivid experiences and freedom. You may want a relationship with room for travel, unexpected encounters, sexual attraction and bold expressions of feeling. Monotony and excessive predictability may not suit your temperament."
+        },
+        "p2": {
+          "ru": "Рыцарь Жезлов воплощает порывистость, темперамент и стремление к движению. В отношениях это может проявляться через горячие ухаживания, спонтанные поступки, перемены в привычном общении или временную дистанцию. Сильное увлечение способно сочетаться с потребностью в свободе и нежеланием долго оставаться в неизменных обстоятельствах.",
+          "en": "The Knight of Wands embodies impulsiveness, fiery temperament and a desire for movement. In relationships this may appear as passionate courtship, spontaneous actions, changes in familiar patterns of communication or temporary distance. Intense attraction can coexist with a need for freedom and a reluctance to remain in the same circumstances for long."
+        },
+        "p3": {
+          "ru": "Попробуй понять, привлекает ли тебя сам человек или прежде всего яркость переживаний рядом с ним. Обращай внимание на его поступки не только в моменты страсти. Если тебе важны постоянство и надёжность, не скрывай этого ради сохранения эмоционального накала.",
+          "en": "Try to understand whether you are drawn to the person or primarily to the intensity of your experiences with them. Pay attention to their actions outside moments of passion, too. If consistency and reliability matter to you, do not hide that simply to preserve the excitement."
+        }
+      }
+    }
   },
   "wands-13": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможность чувствовать себя привлекательным, желанным и свободным в проявлении своей индивидуальности. Возможно, тебе хочется отношений, в которых любят не только за заботу или преданность, но и за темперамент, чувство юмора, самостоятельность и способность наслаждаться жизнью.",
+          "en": "The opportunity to feel attractive, desired and free to express your individuality. You may want a relationship in which you are loved not only for your care or devotion, but also for your temperament, sense of humour, independence and ability to enjoy life."
+        },
+        "p2": {
+          "ru": "Королева Жезлов связана с магнетизмом, сердечностью, жизнелюбием и чувственностью. В отношениях её качества раскрываются через естественное обаяние, открытое проявление симпатии и удовольствие от общения. Такая близость оставляет место собственным интересам каждого человека. Однако желание быть привлекательным не должно превращаться в постоянную борьбу за внимание.",
+          "en": "The Queen of Wands is associated with magnetism, warmth, a love of life and sensuality. In relationships these qualities emerge through natural charm, open expressions of attraction and the pleasure of being together. Such intimacy leaves room for each person's own interests. The desire to be attractive, however, should not become a constant struggle for attention."
+        },
+        "p3": {
+          "ru": "Не скрывай свой характер и желания ради того, чтобы понравиться другому человеку. Позволь себе проявлять теплоту, флиртовать и наслаждаться собственной привлекательностью. Обрати внимание, насколько свободно ты можешь оставаться собой рядом с человеком, который тебе дорог.",
+          "en": "Do not hide your personality or desires in order to please someone else. Allow yourself to be warm, flirt and enjoy your own attractiveness. Notice how freely you can remain yourself around someone who matters to you."
+        }
+      }
+    }
   },
   "wands-14": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Страсть, уважение и близость с человеком, который не боится проявлять инициативу и открыто выражать свои намерения. Возможно, тебе особенно важны уверенность, благородство, честность и способность брать ответственность за собственные поступки, не ограничивая твою самостоятельность.",
+          "en": "Passion, respect and intimacy with someone who is not afraid to take the initiative or express their intentions openly. Confidence, nobility, honesty and the ability to take responsibility for one's actions without restricting your independence may be particularly important to you."
+        },
+        "p2": {
+          "ru": "Король Жезлов олицетворяет зрелую страстность, силу характера, инициативность и благородство. В отношениях эти качества проявляются через открытые намерения, щедрость чувств и готовность воплощать совместные планы. Уверенность и решительность могут быть привлекательными, пока не превращаются в стремление определять жизнь другого человека.",
+          "en": "The King of Wands embodies mature passion, strength of character, initiative and nobility. In relationships these qualities appear through open intentions, generosity of feeling and a willingness to put shared plans into action. Confidence and determination can be attractive as long as they do not become a desire to dictate another person's life."
+        },
+        "p3": {
+          "ru": "Если тебе дороги эти отношения, не бойся открыто говорить о своих намерениях и подтверждать их поступками. Обсуди с другим человеком ваши желания и дальнейшие планы. Проявляй решительность там, где она необходима, но уважай право каждого самостоятельно выбирать свой путь.",
+          "en": "If this relationship matters to you, do not be afraid to speak openly about your intentions and support them with actions. Discuss your wishes and future plans together. Be decisive where necessary, but respect each person's right to choose their own path."
+        }
+      }
+    }
   },
   "cups-01": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Любовь, нежность и радость от возможности делиться своими чувствами. Возможно, тебе хочется вновь испытать влюблённость, почувствовать душевное тепло и желание заботиться о ком-то. Важно, чтобы в твоей жизни было место искренним чувствам, которые не приходится скрывать или сдерживать.",
+          "en": "Love, tenderness and the joy of being able to share your feelings. You may want to experience falling in love again, feel emotional warmth and find yourself wanting to care for someone. It matters that your life has room for genuine feelings that you do not have to hide or hold back."
+        },
+        "p2": {
+          "ru": "Туз Кубков символизирует полноту чувств, открытость сердца и зарождение любви. В отношениях это может проявляться через нежность, душевное волнение, желание сблизиться и эмоциональное обновление. Даже в давно сложившемся союзе есть место переживаниям, напоминающим о первых моментах влюблённости.",
+          "en": "The Ace of Cups symbolises an abundance of feeling, an open heart and the beginnings of love. In relationships this may appear as tenderness, emotional excitement, a desire for closeness and renewed feelings. Even a long-established partnership has room for experiences that recall the first moments of falling in love."
+        },
+        "p3": {
+          "ru": "Прислушайся к своим чувствам. Что именно наполняет тебя радостью рядом с этим человеком? Если хочется проявить нежность, выразить благодарность или признаться в симпатии, позволь себе сделать это искренне. Не требуй от собственных чувств немедленной взаимности.",
+          "en": "Listen to your feelings. What exactly fills you with joy when you are with this person? If you want to show tenderness, express gratitude or admit your attraction, allow yourself to do so sincerely. Do not expect your feelings to be reciprocated immediately."
+        }
+      }
+    }
   },
   "cups-02": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Взаимная любовь, притяжение и ощущение, что тебя хотят видеть рядом. Возможно, тебе особенно важно не сомневаться в заинтересованности другого человека, чувствовать его внимание и желание сблизиться. Хочется отношений, в которых не приходится постоянно добиваться любви или угадывать, что ты значишь для партнёра.",
+          "en": "Mutual love, attraction and the feeling that someone wants you by their side. It may be particularly important not to doubt the other person's interest, and to feel their attention and desire for closeness. You want a relationship in which you do not constantly have to earn love or guess what you mean to your partner."
+        },
+        "p2": {
+          "ru": "Двойка Кубков раскрывает тему взаимной симпатии, любовного притяжения, согласия и душевного родства. Главный смысл карты — встречное движение двух людей друг к другу. Важны не только сила чувств, но и желание обоих проявлять нежность, узнавать друг друга и поддерживать связь.",
+          "en": "The Two of Cups explores mutual affection, romantic attraction, harmony and emotional kinship. At the heart of the card is the idea of two people moving towards each other. What matters is not only the strength of their feelings but also their shared desire to show tenderness, get to know one another and maintain the connection."
+        },
+        "p3": {
+          "ru": "Обрати внимание на то, как проявляется взаимность между вами. Кто предлагает встречи, интересуется переживаниями другого, проявляет нежность и заботу? Если тебе трудно понять характер ваших отношений, открыто поговори о своих чувствах и выслушай другого человека.",
+          "en": "Notice how mutual affection is expressed between you. Who suggests meeting, takes an interest in the other person's feelings, and shows tenderness and care? If you find it difficult to understand the nature of your relationship, speak openly about your feelings and listen to the other person."
+        }
+      }
+    }
   },
   "cups-03": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Радость, дружеское тепло и удовольствие от общения. Возможно, тебе хочется отношений, в которых можно вместе смеяться, отдыхать, встречаться с друзьями и отмечать приятные события. Важно чувствовать, что любимый человек может быть не только партнёром, но и близким другом.",
+          "en": "Joy, the warmth of friendship and the pleasure of being together. You may want a relationship in which you can laugh together, relax, meet friends and celebrate happy occasions. It matters to feel that someone you love can be not only a partner but also a close friend."
+        },
+        "p2": {
+          "ru": "Тройка Кубков связана с праздником, дружбой, душевным участием и радостью, которую люди разделяют друг с другом. В отношениях это проявляется через общие увлечения, приятные встречи и способность поднимать друг другу настроение. Карта также раскрывает значение дружеской поддержки и общения за пределами любовного союза.",
+          "en": "The Three of Cups is associated with celebration, friendship, emotional support and shared joy. In relationships this appears through shared interests, enjoyable gatherings and the ability to lift each other's spirits. The card also explores the importance of friendship and social connections beyond the romantic relationship."
+        },
+        "p3": {
+          "ru": "Вспомни, когда вам в последний раз было по-настоящему весело вместе. Предложи встретиться с друзьями, сходить куда-нибудь или устроить небольшой праздник. Обрати внимание на то, насколько вам интересно общество друг друга, когда не нужно решать бытовые проблемы или обсуждать серьёзные вопросы.",
+          "en": "Recall the last time you truly had fun together. Suggest meeting friends, going somewhere or having a little celebration. Notice how much you enjoy each other's company when you do not have to deal with household problems or discuss serious matters."
+        }
+      }
+    }
   },
   "cups-04": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Возможно, привычные проявления любви перестали тебя радовать, а общение больше не вызывает прежнего интереса. Тебе может не хватать новых впечатлений, искреннего душевного отклика или времени для себя. Иногда трудно понять, чего именно хочется, когда даже получаемое внимание не приносит удовольствия.",
+          "en": "Perhaps familiar expressions of love no longer bring you joy, and spending time together no longer feels as engaging as it once did. You may be missing new experiences, genuine emotional responsiveness or time for yourself. Sometimes it is hard to know what you want when even the attention you receive brings little pleasure."
+        },
+        "p2": {
+          "ru": "Четвёрка Кубков связана с пресыщенностью, скукой и равнодушием к тому, что предлагается. В отношениях это может выражаться через отсутствие желания общаться, привычку оставлять без внимания нежность другого человека или неудовлетворённость, причины которой трудно объяснить. Даже искренние попытки сближения иногда остаются без отклика.",
+          "en": "The Four of Cups is associated with emotional saturation, boredom and indifference towards what is being offered. In relationships this can appear as a lack of desire to connect, a habit of overlooking someone's tenderness or a dissatisfaction that is difficult to explain. Even genuine attempts at closeness sometimes go unanswered."
+        },
+        "p3": {
+          "ru": "Попробуй понять, что именно вызывает у тебя неудовлетворённость. Тебе не хватает чего-то в отношениях или ты просто устал от общения? Обрати внимание на проявления заботы, которые могли стать привычными и незаметными. Не заставляй себя испытывать чувства, которых сейчас нет.",
+          "en": "Try to understand what is causing your dissatisfaction. Is something missing from the relationship, or are you simply tired of interacting? Notice the expressions of care that may have become so familiar that you no longer see them. Do not force yourself to feel something you do not currently feel."
+        }
+      }
+    }
   },
   "cups-05": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Сочувствие, понимание и возможность открыто переживать душевную боль. Если тебе знакомы разочарование в любви, несбывшиеся надежды или потеря прежней близости, сейчас особенно важно иметь право грустить, не оправдывая своих чувств и не притворяясь, что произошедшее больше тебя не волнует.",
+          "en": "Compassion, understanding and the freedom to experience emotional pain openly. If you have known disappointment in love, unfulfilled hopes or the loss of former intimacy, it may be particularly important now to allow yourself to grieve without justifying your feelings or pretending that what happened no longer matters to you."
+        },
+        "p2": {
+          "ru": "Пятёрка Кубков раскрывает горечь утраты, сожаление и разочарование. В отношениях внимание может быть сосредоточено на том, что не получилось, изменилось или осталось в прошлом. Однако две уцелевшие чаши напоминают, что даже болезненный опыт не обязательно обесценивает всё хорошее, что связывало или продолжает связывать людей.",
+          "en": "The Five of Cups explores the bitterness of loss, regret and disappointment. In relationships, attention may be focused on what went wrong, what has changed or what was left behind. Yet the two remaining cups remind us that even painful experiences do not necessarily diminish all the good that once connected people or continues to connect them."
+        },
+        "p3": {
+          "ru": "Признай, о чём именно ты сожалеешь и что причиняет тебе боль. Не торопись прощать, забывать или искать утешение. Когда почувствуешь готовность, обрати внимание на то, что по-прежнему имеет для тебя ценность — как в этих отношениях, так и за их пределами.",
+          "en": "Acknowledge what you regret and what is causing you pain. Do not rush to forgive, forget or seek consolation. When you feel ready, notice what still matters to you, both within this relationship and beyond it."
+        }
+      }
+    }
   },
   "cups-06": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Нежность, искренность и душевное тепло, напоминающее о счастливых моментах прошлого. Возможно, тебе хочется простых проявлений любви, знакомых знаков внимания и ощущения, что рядом с человеком можно быть непосредственным, не опасаясь показаться наивным или слишком чувствительным.",
+          "en": "Tenderness, sincerity and emotional warmth that recalls happy moments from the past. You may want simple expressions of love, familiar gestures of affection and the freedom to be spontaneous around someone without worrying about seeming naive or overly sensitive."
+        },
+        "p2": {
+          "ru": "Шестёрка Кубков связана с воспоминаниями, детством, ностальгией и невинностью чувств. Общие переживания, давняя симпатия или знакомые проявления нежности могут занимать особое место в отношениях. Иногда воспоминания о том, как хорошо было раньше, мешают замечать, насколько изменились сами люди и характер их связи.",
+          "en": "The Six of Cups is associated with memories, childhood, nostalgia and innocence of feeling. Shared experiences, longstanding affection or familiar gestures of tenderness may hold a special place in relationships. Sometimes memories of how good things once were make it harder to notice how much the people themselves and their connection have changed."
+        },
+        "p3": {
+          "ru": "Вспомни, какие моменты ваших отношений вызывают у тебя особенно тёплые чувства. Что именно было в них таким ценным? Возможно, какие-то приятные привычки или совместные занятия тебе хотелось бы вернуть. При этом не путай тоску по прошлым переживаниям с желанием вернуть самих людей или прежние отношения.",
+          "en": "Recall which moments in your relationship bring up particularly warm feelings. What made them so precious? There may be enjoyable habits or shared activities you would like to revive. At the same time, do not confuse longing for past experiences with wanting the people themselves or a former relationship back."
+        }
+      }
+    }
   },
   "cups-07": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Романтика, яркие чувства и возможность мечтать о любви. Возможно, в твоём воображении существует образ идеальных отношений или человека, рядом с которым могли бы исполниться твои желания. Важно разобраться, какие из этих мечтаний отражают настоящие потребности, а какие привлекают прежде всего своей красотой.",
+          "en": "Romance, vivid feelings and the freedom to dream about love. You may have an image in your mind of an ideal relationship or a person with whom your wishes could come true. It matters to understand which of these dreams reflect genuine needs and which appeal mainly because of their beauty."
+        },
+        "p2": {
+          "ru": "Семёрка Кубков символизирует мир фантазий, соблазнов и привлекательных, но не всегда реальных возможностей. В любви это может проявляться через идеализацию партнёра, увлечённость несколькими вариантами отношений или мечты о прекрасном будущем. Воображаемая история любви иногда становится привлекательнее самого человека.",
+          "en": "The Seven of Cups symbolises a world of fantasies, temptations and appealing but not always realistic possibilities. In love this may appear as idealising a partner, being drawn to several possible relationships or dreaming of a beautiful future. An imagined love story sometimes becomes more appealing than the person themselves."
+        },
+        "p3": {
+          "ru": "Попробуй описать человека таким, каким знаешь его в действительности. Что тебе нравится в его характере и поступках? Какие качества ты ему приписываешь, хотя пока не знаешь, обладает ли он ими? Не отказывайся от романтических мечтаний, но различай желаемые отношения и те, которые существуют сейчас.",
+          "en": "Try describing the person as you actually know them. What do you like about their character and actions? Which qualities do you attribute to them without yet knowing whether they possess them? Do not give up your romantic dreams, but distinguish the relationship you wish for from the one that exists now."
+        }
+      }
+    }
   },
   "cups-08": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Отношения, которые имеют для тебя настоящую душевную ценность. Возможно, тебе уже недостаточно привычного общения, физической близости или внешнего благополучия. Хочется чувствовать более глубокую связь или иметь возможность оставить позади то, что перестало приносить эмоциональное удовлетворение.",
+          "en": "A relationship that holds genuine emotional value for you. Familiar routines, physical intimacy or the outward appearance of well-being may no longer be enough. You want a deeper connection or the freedom to leave behind what has ceased to be emotionally fulfilling."
+        },
+        "p2": {
+          "ru": "Восьмёрка Кубков связана с уходом от того, что прежде было дорогим и приносило радость. В отношениях она раскрывает постепенное отдаление, угасание прежнего интереса или изменение чувств. Иногда связь, в которую было вложено много душевных сил, перестаёт занимать прежнее место в жизни человека.",
+          "en": "The Eight of Cups is associated with walking away from something that was once precious and brought joy. In relationships it explores gradual distancing, fading interest or changing feelings. Sometimes a connection into which a person has poured much emotional energy no longer occupies the same place in their life."
+        },
+        "p3": {
+          "ru": "Спроси себя, хочется ли тебе по-прежнему быть рядом с этим человеком или ты держишься преимущественно за общие воспоминания и привычный уклад жизни. Попробуй понять, чего тебе действительно не хватает. Различай временную усталость от отношений и более глубокое изменение собственных чувств.",
+          "en": "Ask yourself whether you still want to be with this person or are mainly holding on to shared memories and a familiar way of life. Try to understand what you are genuinely missing. Distinguish temporary weariness with the relationship from a deeper change in your feelings."
+        }
+      }
+    }
   },
   "cups-09": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Удовольствие, чувственная близость и возможность наслаждаться любовью. Возможно, тебе хочется романтических встреч, приятных прикосновений, внимания и исполнения личных желаний. Важно, чтобы отношения приносили радость, а не воспринимались исключительно как серьёзная работа, ответственность или необходимость постоянно преодолевать трудности.",
+          "en": "Pleasure, sensual intimacy and the opportunity to enjoy love. You may want romantic encounters, pleasant touch, attention and the fulfilment of personal desires. It matters that your relationship brings joy rather than being experienced solely as hard work, responsibility or a constant need to overcome difficulties."
+        },
+        "p2": {
+          "ru": "Девятка Кубков раскрывает тему удовлетворения желаний, чувственного комфорта и удовольствия от близости. В отношениях это может проявляться через приятное совместное время, сексуальную удовлетворённость и возможность наслаждаться обществом друг друга. Вместе с тем собственное довольство не всегда означает, что другому человеку столь же хорошо.",
+          "en": "The Nine of Cups explores the fulfilment of wishes, sensual comfort and the pleasure of intimacy. In relationships this may appear as enjoyable time together, sexual satisfaction and delight in each other's company. At the same time, your own contentment does not always mean the other person feels equally happy."
+        },
+        "p3": {
+          "ru": "Подумай, какие моменты ваших отношений доставляют тебе наибольшее удовольствие. Позволь себе открыто говорить о своих желаниях, в том числе о физической близости. Поинтересуйся и желаниями другого человека, не предполагая заранее, что вам обоим нравится одно и то же.",
+          "en": "Consider which moments in your relationship bring you the most pleasure. Allow yourself to speak openly about your desires, including physical intimacy. Ask about the other person's wishes as well, without assuming in advance that you both enjoy the same things."
+        }
+      }
+    }
   },
   "cups-10": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Любовь, душевный покой и ощущение принадлежности к чему-то общему. Возможно, тебе хочется не только романтики и влюблённости, но и близкого человека, с которым можно разделять повседневную жизнь, заботиться друг о друге, создавать семью или чувствовать себя дома.",
+          "en": "Love, peace of mind and a sense of belonging to something shared. You may want not only romance and the thrill of falling in love, but also someone close with whom you can share everyday life, care for each other, build a family or feel at home."
+        },
+        "p2": {
+          "ru": "Десятка Кубков символизирует счастье в любви, душевное согласие и радость семейной жизни. Её смысл раскрывается через искреннюю привязанность, общие радости, чувство принадлежности и удовольствие от благополучия близких. Это не обязательно традиционная семья, но прежде всего ощущение полноты и тепла совместной жизни.",
+          "en": "The Ten of Cups symbolises happiness in love, emotional harmony and the joy of family life. Its meaning emerges through genuine affection, shared joys, a sense of belonging and pleasure in the well-being of loved ones. This does not necessarily mean a traditional family, but above all the fullness and warmth of a life shared together."
+        },
+        "p3": {
+          "ru": "Представь, что для тебя означает счастливая совместная жизнь. Какие простые повседневные моменты делают её ценной? Поговорите о том, что каждый из вас понимает под семейным счастьем. Обрати внимание не только на общие мечты, но и на то, насколько вам приятно жить рядом друг с другом сейчас.",
+          "en": "Imagine what a happy life together means to you. Which simple everyday moments make it precious? Talk about what family happiness means to each of you. Notice not only the dreams you share but also how much you enjoy living alongside each other now."
+        }
+      }
+    }
   },
   "cups-11": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Нежные слова, трогательные знаки внимания и возможность искренне выражать свои чувства. Возможно, тебе хочется получать романтические сообщения, небольшие подарки или неожиданные признания. Особенно ценно ощущение, что даже немного неловкое проявление симпатии может быть принято с теплотой.",
+          "en": "Tender words, touching gestures and the freedom to express your feelings sincerely. You may want romantic messages, small gifts or unexpected declarations of affection. It is particularly precious to feel that even a slightly awkward expression of attraction can be received with warmth."
+        },
+        "p2": {
+          "ru": "Паж Кубков связан с душевной непосредственностью, воображением и первыми попытками выразить чувства. В отношениях это может проявляться через нежные послания, робкие признания, мечтательность или искреннее желание помириться. Чувства могут быть настоящими, даже если человеку пока трудно выразить их словами.",
+          "en": "The Page of Cups is associated with emotional spontaneity, imagination and the first attempts to express feelings. In relationships this can appear as tender messages, shy confessions, daydreaming or a sincere desire to make peace. Feelings can be genuine even when someone still finds them difficult to put into words."
+        },
+        "p3": {
+          "ru": "Если тебе хочется сказать человеку что-то нежное, не переживай о том, насколько красиво прозвучат твои слова. Искреннее сообщение, небольшой знак внимания или признание в симпатии не требуют особого мастерства. Позволь себе быть непосредственным и не оценивай слишком строго чужие проявления чувств.",
+          "en": "If you want to say something tender to someone, do not worry about how beautifully your words will sound. A sincere message, a small gesture or an admission of affection requires no special skill. Allow yourself to be spontaneous, and do not judge other people's expressions of feeling too harshly."
+        }
+      }
+    }
   },
   "cups-12": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Романтика, ухаживания и ощущение, что ради встречи с тобой человеку хочется проявлять инициативу. Возможно, тебе особенно приятны приглашения на свидания, красивые признания, цветы и другие знаки внимания. Хочется чувствовать не только симпатию, но и желание другого человека сделать ваше общение особенным.",
+          "en": "Romance, courtship and the feeling that someone wants to take the initiative to see you. Invitations to dates, beautiful declarations, flowers and other gestures of affection may be particularly delightful to you. You want to feel not only attraction but also the other person's desire to make your time together special."
+        },
+        "p2": {
+          "ru": "Рыцарь Кубков воплощает романтическое стремление к любви, ухаживание и желание очаровать. Его характер раскрывается через приглашения, признания и красивые поступки. Однако увлечённость самим переживанием влюблённости иногда заслоняет реального человека, а привлекательный романтический образ оказывается важнее повседневной близости.",
+          "en": "The Knight of Cups embodies a romantic pursuit of love, courtship and a desire to charm. Its character emerges through invitations, declarations and beautiful gestures. Yet fascination with the experience of being in love itself can sometimes overshadow the real person, making an appealing romantic image more important than everyday intimacy."
+        },
+        "p3": {
+          "ru": "Наслаждайся романтикой, если она приносит тебе радость. При этом попробуй понять, что тебе нравится в человеке помимо его ухаживаний. Интересно ли тебе общаться с ним в обычных обстоятельствах? Обращай внимание не только на красоту признаний, но и на искренность поступков.",
+          "en": "Enjoy romance if it brings you joy. At the same time, try to understand what you like about the person beyond their courtship. Do you enjoy talking with them in ordinary circumstances? Pay attention not only to the beauty of their declarations but also to the sincerity of their actions."
+        }
+      }
+    }
   },
   "cups-13": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Душевное понимание, нежность и забота, которую можно почувствовать не только в словах, но и в поступках. Возможно, тебе особенно важно иметь рядом человека, способного выслушать, разделить твои переживания и проявить участие, даже когда тебе трудно объяснить собственные чувства.",
+          "en": "Emotional understanding, tenderness and care that can be felt through actions as well as words. It may be especially important to have someone by your side who can listen, share in your experiences and show compassion even when you struggle to explain your own feelings."
+        },
+        "p2": {
+          "ru": "Королева Кубков соединяет глубокую любовь, чуткость, преданность и деятельную заботу. В отношениях её качества раскрываются через внимание к внутреннему миру другого человека, желание поддерживать и делать его жизнь приятнее. Однако сильная душевная вовлечённость иногда мешает замечать собственные желания и потребности.",
+          "en": "The Queen of Cups brings together deep love, sensitivity, devotion and active care. In relationships these qualities emerge through attention to another person's inner world, a desire to support them and make their life more pleasant. However, deep emotional involvement can sometimes make it harder to notice one's own desires and needs."
+        },
+        "p3": {
+          "ru": "Обрати внимание на то, как проявляется забота в ваших отношениях. Что помогает тебе чувствовать себя любимым и понятым? Если хочется поддержать другого человека, постарайся услышать, чего он действительно хочет. Не забывай, что тебе тоже необходимы нежность, внимание и возможность делиться переживаниями.",
+          "en": "Notice how care is expressed in your relationship. What helps you feel loved and understood? If you want to support the other person, try to listen to what they actually want. Remember that you too need tenderness, attention and a chance to share your feelings."
+        }
+      }
+    }
   },
   "cups-14": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Зрелая любовь, душевная надёжность и доброжелательное отношение. Возможно, тебе хочется близости с человеком, который способен проявлять глубокие чувства, сохранять уважение во время разногласий и отвечать за собственные поступки. Важно ощущать, что любовь не зависит исключительно от переменчивого настроения.",
+          "en": "Mature love, emotional dependability and kindness. You may want intimacy with someone who can express deep feelings, remain respectful during disagreements and take responsibility for their own actions. It matters to feel that love does not depend solely on changing moods."
+        },
+        "p2": {
+          "ru": "Король Кубков связан с эмоциональной мудростью, ответственностью, великодушием и справедливостью. В отношениях эти качества проявляются через способность любить, поддерживать и учитывать чувства другого человека, не подчиняясь каждому эмоциональному порыву. Сдержанность здесь может сочетаться с глубокой привязанностью и искренним участием.",
+          "en": "The King of Cups is associated with emotional wisdom, responsibility, generosity of spirit and fairness. In relationships these qualities appear through the ability to love, support and consider another person's feelings without being ruled by every emotional impulse. Restraint here can coexist with deep affection and genuine care."
+        },
+        "p3": {
+          "ru": "Обращай внимание на то, как любовь проявляется в поступках, особенно в непростых обстоятельствах. Можешь ли ты открыто говорить о своих переживаниях и рассчитывать на уважительное отношение? Не измеряй глубину чувств исключительно яркостью признаний, но и не принимай эмоциональную закрытость за обязательный признак зрелости.",
+          "en": "Notice how love is expressed through actions, especially in difficult circumstances. Can you speak openly about your feelings and expect to be treated with respect? Do not measure the depth of affection solely by the intensity of declarations, but do not assume emotional unavailability is necessarily a sign of maturity either."
+        }
+      }
+    }
   },
   "swords-01": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Честность, определённость и сила чувств. Возможно, тебе хочется открытого признания в любви, решительных поступков или ясного понимания того, что связывает вас друг с другом. Тебе может быть особенно важно знать правду, даже если она отличается от твоих ожиданий.",
+          "en": "Honesty, certainty and strength of feeling. You may want an open declaration of love, decisive actions or a clear understanding of what connects you to each other. Knowing the truth may be especially important to you, even if it differs from what you expected."
+        },
+        "p2": {
+          "ru": "Туз Мечей символизирует силу, решительность и стремление добиться желаемого. В любви эта энергия может проявляться через смелые признания, настойчивые ухаживания и принципиальные решения. Однако сила чувств способна выражаться как в искреннем желании быть вместе, так и в непримиримости во время разногласий.",
+          "en": "The Ace of Swords symbolises strength, determination and the pursuit of what you desire. In love this energy may appear through bold declarations, persistent courtship and decisions based on firm convictions. Yet intense feelings can express themselves both as a sincere desire to be together and as unwillingness to compromise during disagreements."
+        },
+        "p3": {
+          "ru": "Если тебе хочется признаться в своих чувствах, задать важный вопрос или принять решение, не прячь свои намерения за намёками. Постарайся выразить главное простыми словами. Помни, что честность предполагает готовность не только высказать собственную правду, но и услышать ответ другого человека.",
+          "en": "If you want to confess your feelings, ask an important question or make a decision, do not hide your intentions behind hints. Try to express what matters in simple words. Remember that honesty means being willing not only to speak your own truth but also to hear the other person's response."
+        }
+      }
+    }
   },
   "swords-02": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Спокойствие, нежность и возможность сохранить близость, не испытывая давления. Возможно, ты дорожишь человеком, но пока не можешь разобраться в некоторых своих чувствах. Тебе необходимо время, чтобы понять, чего хочется от отношений, не принимая поспешных решений.",
+          "en": "Peace, tenderness and the ability to remain close without feeling pressured. You may care deeply about someone but still struggle to make sense of some of your feelings. You need time to understand what you want from the relationship without making hasty decisions."
+        },
+        "p2": {
+          "ru": "Двойка Мечей связана с хрупким согласием, сдержанностью и стремлением сохранить равновесие. Между людьми могут существовать симпатия и привязанность, несмотря на нерешённые вопросы. Иногда желание не нарушать мир оказывается настолько сильным, что важные чувства и противоречия остаются невысказанными.",
+          "en": "The Two of Swords is associated with fragile harmony, restraint and a desire to maintain balance. Affection and attachment can exist between people despite unresolved questions. Sometimes the desire to keep the peace is so strong that important feelings and disagreements remain unspoken."
+        },
+        "p3": {
+          "ru": "Попробуй понять, о чём тебе особенно трудно говорить с этим человеком. Возможно, ты опасаешься нарушить существующую близость или услышать неприятный ответ. Дай себе время разобраться в своих чувствах, но не закрывай глаза на вопросы, которые действительно имеют для тебя значение.",
+          "en": "Try to understand what you find especially difficult to discuss with this person. Perhaps you fear disrupting the closeness you share or hearing an unwelcome answer. Give yourself time to make sense of your feelings, but do not turn a blind eye to questions that truly matter to you."
+        }
+      }
+    }
   },
   "swords-03": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Душевное тепло, сочувствие и возможность не скрывать свою печаль. Если тебе знакомы разлука, неразделённая любовь или болезненное разочарование, особенно важно чувствовать, что твои переживания не остаются без внимания. Иногда больше всего хочется, чтобы тебя просто поняли.",
+          "en": "Warmth, compassion and the freedom not to hide your sorrow. If you have experienced separation, unrequited love or painful disappointment, it may be particularly important to feel that your feelings are not overlooked. Sometimes what you want most is simply to be understood."
+        },
+        "p2": {
+          "ru": "Тройка Мечей символизирует раненое сердце, печаль и разлуку. В отношениях это может быть боль от горьких слов, несовпадения чувств, несбывшихся надежд или невозможности быть рядом с любимым человеком. Даже искренняя любовь иногда сопровождается страданием, когда обстоятельства разделяют людей.",
+          "en": "The Three of Swords symbolises a wounded heart, sorrow and separation. In relationships this may mean the pain of bitter words, feelings that are not shared, unfulfilled hopes or being unable to be with someone you love. Even sincere love can sometimes bring suffering when circumstances keep people apart."
+        },
+        "p3": {
+          "ru": "Признай, что именно причиняет тебе боль. Ты тоскуешь по человеку, сожалеешь о случившемся или переживаешь из-за отсутствия взаимности? Не требуй от себя немедленно справиться с этими чувствами. Позволь себе погрустить и обратиться за поддержкой, если тебе этого хочется.",
+          "en": "Acknowledge what exactly is hurting you. Are you longing for someone, regretting what happened or struggling with feelings that are not returned? Do not demand that you overcome these feelings immediately. Allow yourself to grieve and seek support if you wish."
+        }
+      }
+    }
   },
   "swords-04": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Тишина, покой и возможность немного отдохнуть от любовных переживаний. Возможно, тебе хочется перестать постоянно ждать сообщений, думать о чужих поступках или возвращаться к сложным разговорам. Даже когда человек тебе дорог, иногда необходимо побыть наедине с собой.",
+          "en": "Quiet, peace and a chance to take a break from romantic worries. You may want to stop constantly waiting for messages, thinking about someone else's actions or returning to difficult conversations. Even when someone is dear to you, sometimes you need time alone."
+        },
+        "p2": {
+          "ru": "Четвёрка Мечей связана с уединением, временным отстранением и покоем. В отношениях это может проявляться через молчание, редкие встречи или желание ненадолго отдалиться друг от друга. Не всегда за такой паузой скрывается охлаждение чувств: иногда человеку просто необходимо восстановить силы.",
+          "en": "The Four of Swords is associated with solitude, temporary withdrawal and rest. In relationships this may appear as silence, infrequent meetings or a wish to take some distance from one another. Such a pause does not always mean affection is fading; sometimes a person simply needs to regain their strength."
+        },
+        "p3": {
+          "ru": "Если мысли об отношениях утомляют тебя, удели время собственной жизни. Отдохни, займись любимым делом или побудь в тишине. Не обязательно искать ответы на все вопросы именно сейчас. Если тебе необходима пауза в общении, по возможности объясни это другому человеку.",
+          "en": "If thoughts about the relationship are exhausting you, devote some time to your own life. Rest, do something you love or spend some time in quiet. You do not have to find answers to every question right now. If you need a break from communication, explain this to the other person if possible."
+        }
+      }
+    }
   },
   "swords-05": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Уважение и возможность сохранять собственное достоинство даже во время ссор. Возможно, тебе особенно важно чувствовать, что любимый человек не станет намеренно причинять боль, высмеивать твои слабости или использовать сказанное тобой в минуты откровенности.",
+          "en": "Respect and the ability to maintain your dignity even during arguments. It may be especially important to feel that someone you love will not deliberately hurt you, mock your vulnerabilities or use things you said in moments of openness against you."
+        },
+        "p2": {
+          "ru": "Пятёрка Мечей раскрывает ту сторону отношений, в которой желание победить оказывается сильнее желания сохранить близость. Колкие замечания, унижение, обидные слова и стремление доказать своё превосходство могут разрушать доверие. Иногда человек добивается своего, но одновременно теряет расположение того, кто ему дорог.",
+          "en": "The Five of Swords reveals the side of relationships where the desire to win becomes stronger than the desire to stay close. Cutting remarks, humiliation, hurtful words and attempts to prove superiority can destroy trust. Sometimes a person gets their way while losing the goodwill of someone dear to them."
+        },
+        "p3": {
+          "ru": "Обрати внимание на то, как вы ведёте себя во время ссор. Остаётся ли между вами уважение, когда кто-то обижен или раздражён? Подумай, какие поступки для тебя неприемлемы. Желание сохранить любовь не обязывает тебя терпеть унижение или жестокость.",
+          "en": "Notice how you treat each other during arguments. Does respect remain when one of you is hurt or irritated? Consider which actions are unacceptable to you. Wanting to preserve love does not oblige you to endure humiliation or cruelty."
+        }
+      }
+    }
   },
   "swords-06": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Спокойствие, перемены и возможность оставить позади то, что долго тебя беспокоило. Возможно, тебе хочется начать новую главу в отношениях или освободиться от переживаний, связанных с прошлым. Важно чувствовать, что твоя жизнь не ограничивается прежними обидами и разочарованиями.",
+          "en": "Peace, change and the opportunity to leave behind what has troubled you for a long time. You may want to begin a new chapter in your relationship or free yourself from feelings associated with the past. It matters to feel that your life is not defined by old grievances and disappointments."
+        },
+        "p2": {
+          "ru": "Шестёрка Мечей связана с путешествием, переходом и поиском выхода из сложившейся ситуации. В отношениях это может проявляться через смену обстановки, физическое расстояние, постепенное примирение или движение в разных направлениях. Главная тема карты — переход от привычных обстоятельств к другим условиям жизни и общения.",
+          "en": "The Six of Swords is associated with journeys, transitions and finding a way out of a situation. In relationships this may appear as a change of surroundings, physical distance, gradual reconciliation or moving in different directions. The card's central theme is a transition from familiar circumstances to a different way of living and relating."
+        },
+        "p3": {
+          "ru": "Подумай, какие перемены могли бы сделать твою жизнь спокойнее. Возможно, тебе хочется вместе с любимым человеком сменить обстановку, по-другому проводить время или оставить в прошлом затянувшийся спор. Если тебе необходима дистанция, постарайся понять, чего ты ожидаешь от неё.",
+          "en": "Consider which changes could make your life more peaceful. Perhaps you want a change of scenery with someone you love, a different way of spending time together or to leave a long-running argument behind. If you need distance, try to understand what you hope to gain from it."
+        }
+      }
+    }
   },
   "swords-07": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Самостоятельность, личное пространство и свобода действовать по собственному усмотрению. Возможно, тебе важно иметь возможность сохранять некоторые мысли и желания при себе. Вместе с тем хочется отношений, в которых не нужно прибегать к хитрости или постоянно сомневаться в искренности другого человека.",
+          "en": "Independence, personal space and the freedom to act at your own discretion. It may be important to keep some thoughts and desires to yourself. At the same time, you want a relationship in which you do not have to resort to cunning or constantly question the other person's sincerity."
+        },
+        "p2": {
+          "ru": "Семёрка Мечей связана с замыслами, непрямыми действиями и попытками добиться желаемого обходным путём. В отношениях это может проявляться через любовные игры, тайные планы, осторожность или нежелание раскрывать все свои намерения. Однако хитроумные способы привлечь внимание человека не всегда соответствуют его желаниям и могут оказаться неудачными.",
+          "en": "The Seven of Swords is associated with plans, indirect actions and attempts to obtain what you want by roundabout means. In relationships this may appear as romantic games, secret plans, caution or an unwillingness to reveal every intention. However, clever ways of attracting someone's attention do not always align with their wishes and may fail."
+        },
+        "p3": {
+          "ru": "Подумай, чего ты пытаешься добиться в этих отношениях и каким способом. Если тебе хочется привлечь внимание человека, вызвать ревность или проверить его чувства, стоит задуматься, действительно ли это поможет понять друг друга. Не путай право на личное пространство с необходимостью скрывать важные для отношений намерения.",
+          "en": "Consider what you are trying to achieve in this relationship and how you are going about it. If you want to attract someone's attention, provoke jealousy or test their feelings, consider whether this will truly help you understand each other. Do not confuse the right to privacy with a need to conceal intentions that matter to the relationship."
+        }
+      }
+    }
   },
   "swords-08": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Свобода выбора и возможность самостоятельно распоряжаться своей жизнью. Возможно, тебе хочется избавиться от ощущения, что твоё благополучие полностью зависит от другого человека. Особенно важно иметь право выражать свои желания, отказываться от неприятного и принимать решения, не испытывая постоянного страха.",
+          "en": "Freedom of choice and the ability to direct your own life. You may want to be free of the feeling that your well-being depends entirely on another person. It is especially important to be able to express your desires, refuse what makes you uncomfortable and make decisions without constant fear."
+        },
+        "p2": {
+          "ru": "Восьмёрка Мечей символизирует ограничение свободы и обстоятельства, в которых человеку трудно действовать по собственному желанию. В отношениях это может быть связано с давлением, зависимостью, страхом одиночества или отсутствием необходимых средств для перемен. Однако нынешние ограничения необязательно являются непреодолимыми или постоянными.",
+          "en": "The Eight of Swords symbolises restrictions on freedom and circumstances in which it is difficult to act according to one's own wishes. In relationships this may involve pressure, dependency, fear of loneliness or a lack of resources needed for change. Yet present restrictions are not necessarily insurmountable or permanent."
+        },
+        "p3": {
+          "ru": "Попробуй понять, что именно мешает тебе свободно принимать решения. Возможно, существуют реальные препятствия, о которых трудно говорить. Не обвиняй себя за то, что пока не можешь изменить ситуацию. Подумай, какая помощь или поддержка могла бы расширить твои возможности.",
+          "en": "Try to understand what prevents you from making decisions freely. There may be real obstacles that are difficult to discuss. Do not blame yourself for being unable to change the situation yet. Consider what help or support might give you more options."
+        }
+      }
+    }
   },
   "swords-09": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Утешение, душевное спокойствие и возможность освободиться от мучительных мыслей. Возможно, тебе хочется перестать бояться потери любимого человека, переживать из-за прежних ошибок или проводить бессонные ночи, мысленно возвращаясь к неприятным событиям. Особенно важно иметь возможность поделиться тем, что тебя беспокоит.",
+          "en": "Comfort, peace of mind and relief from painful thoughts. You may want to stop fearing the loss of someone you love, worrying about past mistakes or spending sleepless nights replaying unpleasant events. It is particularly important to be able to share what is troubling you."
+        },
+        "p2": {
+          "ru": "Девятка Мечей связана с глубокой печалью, тревогой, отчаянием и мучительными переживаниями. В любви это может проявляться через страх потерять близость, сожаление о собственных поступках или болезненное ожидание неприятных известий. Иногда отношения занимают столько места в мыслях, что становится трудно наслаждаться остальными сторонами жизни.",
+          "en": "The Nine of Swords is associated with deep sorrow, anxiety, despair and tormenting thoughts. In love this may appear as fear of losing intimacy, regret about one's actions or painful anticipation of bad news. Sometimes a relationship occupies so much of your thoughts that it becomes difficult to enjoy other aspects of life."
+        },
+        "p3": {
+          "ru": "Попробуй назвать то, что тревожит тебя сильнее всего. Различай события, которые действительно произошли, и те, которых ты только опасаешься. Если тебя мучает сожаление о собственном поступке, подумай, можно ли что-то исправить. Не оставайся наедине с тяжёлыми переживаниями, когда тебе нужна поддержка.",
+          "en": "Try to name what worries you most. Distinguish events that have actually happened from those you merely fear. If you are tormented by regret about something you did, consider whether anything can be put right. Do not face painful feelings alone when you need support."
+        }
+      }
+    }
   },
   "swords-10": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Покой, освобождение от боли и возможность восстановиться после тяжёлых переживаний. Если любовь принесла тебе много разочарований, возможно, сейчас особенно важно перестать требовать от себя новых усилий. Хочется почувствовать, что больше не нужно постоянно возвращаться к тому, что причиняет страдания.",
+          "en": "Peace, relief from pain and the chance to recover after difficult experiences. If love has brought you many disappointments, it may be especially important now to stop demanding more effort from yourself. You want to feel that you no longer have to keep returning to what causes you suffering."
+        },
+        "p2": {
+          "ru": "Десятка Мечей символизирует глубокое страдание, опустошение и болезненный итог. В отношениях она раскрывает ситуации, когда накопившиеся обиды или разочарования становятся особенно тяжёлыми. Прежняя форма близости может потерять смысл, даже если сохраняются привязанность и воспоминания о счастливых моментах.",
+          "en": "The Ten of Swords symbolises deep suffering, devastation and a painful conclusion. In relationships it explores situations in which accumulated hurts or disappointments become especially burdensome. A former way of being close may lose its meaning even when attachment and memories of happy moments remain."
+        },
+        "p3": {
+          "ru": "Подумай, какие обстоятельства ты больше не хочешь переживать снова. Не заставляй себя продолжать безуспешные попытки изменить то, что причиняет тебе боль. Позволь себе признать тяжесть полученного опыта. Сейчас необязательно знать, как сложится твоя дальнейшая личная жизнь.",
+          "en": "Consider which circumstances you no longer want to experience again. Do not force yourself to continue unsuccessful attempts to change what causes you pain. Allow yourself to acknowledge the weight of what you have been through. You do not need to know right now how your love life will unfold in the future."
+        }
+      }
+    }
   },
   "swords-11": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Интересное общение и возможность лучше узнать человека. Возможно, тебя привлекают остроумие, любознательность, необычные взгляды и способность поддерживать увлекательный разговор. Вместе с тем тебе может быть особенно важно понимать, насколько искренен с тобой человек и можно ли доверять его словам.",
+          "en": "Engaging conversation and the opportunity to get to know someone better. You may be drawn to wit, curiosity, unusual perspectives and the ability to sustain a fascinating conversation. At the same time, it may be especially important to understand how sincere the person is with you and whether their words can be trusted."
+        },
+        "p2": {
+          "ru": "Паж Мечей связан с наблюдательностью, бдительностью и стремлением узнать больше. В отношениях это может проявляться через внимательное изучение друг друга, интерес к жизни любимого человека или осторожность при знакомстве. Однако чрезмерное внимание к чужим словам и поступкам иногда перерастает в подозрительность и постоянные проверки.",
+          "en": "The Page of Swords is associated with observation, vigilance and a desire to learn more. In relationships this may appear as studying each other closely, taking an interest in a loved one's life or being cautious when getting acquainted. However, excessive attention to another person's words and actions can sometimes turn into suspicion and constant checking."
+        },
+        "p3": {
+          "ru": "Если тебе хочется лучше узнать человека, интересуйся его взглядами, увлечениями и жизнью. Слушай ответы, не пытаясь обнаружить скрытый смысл в каждой фразе. Оставляй ему право на личное пространство. Не превращай естественное любопытство в расследование.",
+          "en": "If you want to know someone better, take an interest in their views, passions and life. Listen to their answers without trying to uncover a hidden meaning in every phrase. Respect their right to personal space. Do not turn natural curiosity into an investigation."
+        }
+      }
+    }
   },
   "swords-12": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Смелость, прямота и решительное проявление чувств. Возможно, тебя привлекают люди, которые не боятся отстаивать свои убеждения, защищать близких и открыто говорить о своих намерениях. Важно, чтобы сила характера сочеталась с уважением к тебе и твоим желаниям.",
+          "en": "Courage, directness and a decisive expression of feelings. You may be attracted to people who are not afraid to stand up for their beliefs, protect those they love and speak openly about their intentions. It matters that strength of character is accompanied by respect for you and your wishes."
+        },
+        "p2": {
+          "ru": "Рыцарь Мечей воплощает храбрость, стремительность и готовность бороться за то, что имеет значение. В любви это может проявляться через решительные признания, благородные поступки и желание защищать дорогого человека. Обратная сторона такой энергии — горячность, нетерпение, резкие слова и склонность превращать разногласия в противостояние.",
+          "en": "The Knight of Swords embodies courage, swiftness and a willingness to fight for what matters. In love this may appear as decisive declarations, noble actions and a desire to protect someone dear. The other side of this energy is hot-headedness, impatience, sharp words and a tendency to turn disagreements into confrontations."
+        },
+        "p3": {
+          "ru": "Если тебе хочется решительно изменить что-то в отношениях, подумай, чего именно ты стремишься добиться. Не бойся проявлять смелость там, где она необходима. Вместе с тем не позволяй раздражению или нетерпению определять твои слова и поступки.",
+          "en": "If you want to make a decisive change in the relationship, consider what exactly you are trying to achieve. Do not be afraid to show courage when it is needed. At the same time, do not let irritation or impatience dictate your words and actions."
+        }
+      }
+    }
   },
   "swords-13": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Честность, уважение и возможность сохранять самостоятельность в любви. Возможно, жизненный опыт научил тебя осторожнее относиться к обещаниям и особенно ценить искренность. Тебе хочется близости, в которой не нужно отказываться от собственных убеждений или закрывать глаза на неприятную правду.",
+          "en": "Honesty, respect and the ability to retain your independence in love. Life experience may have taught you to be more cautious about promises and to value sincerity above all. You want intimacy that does not require you to abandon your beliefs or turn a blind eye to an uncomfortable truth."
+        },
+        "p2": {
+          "ru": "Королева Мечей связана с пережитой печалью, разлукой, одиночеством и жизненной мудростью. В отношениях её характер может проявляться через сдержанность, проницательность и осторожность в выражении чувств. За внешней строгостью иногда стоит непростой опыт любви, хотя сама по себе сдержанность не говорит об отсутствии нежности.",
+          "en": "The Queen of Swords is associated with past sorrow, separation, solitude and the wisdom of life experience. In relationships her character may appear as restraint, perceptiveness and caution in expressing feelings. Behind an outwardly stern manner there may be difficult experiences in love, although restraint itself does not indicate a lack of tenderness."
+        },
+        "p3": {
+          "ru": "Вспомни, чему тебя научил прежний любовный опыт. Какие качества человека ты теперь особенно ценишь? Не отказывайся от своих принципов ради красивых обещаний, но и не суди о каждом новом знакомстве исключительно по прошлым разочарованиям. Оставляй в своей жизни место для искренних чувств.",
+          "en": "Recall what your past experiences in love have taught you. Which qualities in a person do you especially value now? Do not abandon your principles for beautiful promises, but do not judge every new acquaintance solely through past disappointments. Leave room in your life for genuine feelings."
+        }
+      }
+    }
   },
   "swords-14": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Взаимное уважение, интеллектуальная близость и ясность намерений. Возможно, тебе особенно привлекательны рассудительность, уверенность, образованность и способность человека отвечать за свои решения. Важно чувствовать, что твоё мнение воспринимается всерьёз, а отношения строятся не только на переменчивых эмоциях.",
+          "en": "Mutual respect, intellectual intimacy and clarity of intentions. You may be especially attracted to sound judgement, confidence, education and the ability to take responsibility for one's decisions. It matters to feel that your opinion is taken seriously and that the relationship is built on more than changing emotions."
+        },
+        "p2": {
+          "ru": "Король Мечей символизирует власть разума, авторитет и силу суждений. В отношениях эти качества могут проявляться через принципиальность, ясные договорённости и способность принимать взвешенные решения. Однако стремление единолично определять, что правильно, или оценивать каждое чувство с позиции логики способно создавать холодность и дистанцию.",
+          "en": "The King of Swords symbolises the authority of reason, leadership and strength of judgement. In relationships these qualities may appear as firm principles, clear agreements and the ability to make considered decisions. However, insisting on being the sole judge of what is right, or assessing every feeling through logic, can create coldness and distance."
+        },
+        "p3": {
+          "ru": "Оцени ваши отношения, учитывая и реальные поступки человека, и собственные чувства рядом с ним. Не отказывайся от самостоятельности суждений ради чужого авторитета. Помни, что любовь не всегда поддаётся логическому объяснению, а переживания человека заслуживают внимания, даже если ты не разделяешь их.",
+          "en": "Consider your relationship in light of both the person's actual actions and your own feelings when you are with them. Do not surrender your independent judgement to someone else's authority. Remember that love cannot always be explained logically, and a person's feelings deserve attention even if you do not share them."
+        }
+      }
+    }
   },
   "pentacles-01": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Удовольствие от близости, надёжность и возможность чувствовать любовь не только на словах. Возможно, тебе хочется чаще видеть дорогого человека, наслаждаться прикосновениями, проводить вместе время и получать простые, но искренние знаки внимания. Важно, чтобы любовь была ощутимой частью твоей жизни.",
+          "en": "The pleasure of intimacy, reliability and the opportunity to experience love through more than words. You may want to see someone dear to you more often, enjoy their touch, spend time together and receive simple but sincere gestures of affection. It matters that love is a tangible part of your life."
+        },
+        "p2": {
+          "ru": "Туз Пентаклей связан с благополучием, удовлетворённостью и возможностью обрести что-то по-настоящему ценное. В отношениях это может проявляться через удовольствие от физической близости, подарки, конкретные предложения и желание проводить время вместе. Симпатия приобретает более осязаемую форму, когда чувства находят выражение в реальных поступках.",
+          "en": "The Ace of Pentacles is associated with well-being, contentment and the opportunity to gain something truly valuable. In relationships this may appear as enjoyment of physical intimacy, gifts, concrete invitations and a desire to spend time together. Affection takes a more tangible form when feelings find expression in real actions."
+        },
+        "p3": {
+          "ru": "Подумай, какие проявления любви делают тебя счастливее. Возможно, тебе хочется встречи, объятий, совместного ужина или маленького знака внимания. Если человек тебе дорог, попробуй выразить свои чувства конкретным поступком. Не оставляй всё приятное, что вы могли бы разделить, исключительно в мечтах.",
+          "en": "Consider which expressions of love make you happier. You may want to meet, share a hug, enjoy dinner together or receive a small gesture of affection. If someone is dear to you, try expressing your feelings through a concrete action. Do not leave all the pleasant things you could share together solely in your dreams."
+        }
+      }
+    }
   },
   "pentacles-02": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Лёгкость, живое общение и возможность находить время для любви среди повседневных забот. Возможно, тебе хочется отношений, в которых можно вместе смеяться, спонтанно встречаться и радоваться простым вещам, не превращая близость в очередную обязанность.",
+          "en": "Ease, lively communication and the ability to find time for love amid everyday responsibilities. You may want a relationship in which you can laugh together, meet spontaneously and enjoy simple things without turning intimacy into yet another obligation."
+        },
+        "p2": {
+          "ru": "Двойка Пентаклей соединяет веселье, переменчивость и необходимость справляться с житейскими трудностями. В отношениях это может проявляться через спонтанные встречи, меняющиеся планы и попытки совмещать любовь с работой или другими обязанностями. Иногда людям действительно хорошо вместе, но обстоятельства мешают проводить столько времени друг с другом, сколько им хотелось бы.",
+          "en": "The Two of Pentacles combines merriment, changeability and the need to manage everyday difficulties. In relationships this may appear as spontaneous meetings, changing plans and attempts to balance love with work or other responsibilities. Sometimes people genuinely enjoy being together, but circumstances prevent them from spending as much time together as they would like."
+        },
+        "p3": {
+          "ru": "Обрати внимание на то, насколько легко вам находить время друг для друга. Возможно, стоит изменить привычный распорядок или придумать более удобный способ поддерживать общение. Не забывай оставлять место для совместных удовольствий, даже когда повседневная жизнь требует много внимания.",
+          "en": "Notice how easily you find time for each other. It may help to change your usual routine or find a more convenient way to stay in touch. Remember to leave room for shared pleasures, even when everyday life demands a great deal of attention."
+        }
+      }
+    }
   },
   "pentacles-03": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Партнёрство, уважение и ощущение, что близкий человек ценит твои способности. Возможно, тебе хочется не только испытывать любовь, но и вместе создавать что-то значимое: обустраивать дом, заниматься общим делом или воплощать мечты. Особенно приятно чувствовать, что твой вклад замечают и ценят.",
+          "en": "Partnership, respect and the feeling that someone close appreciates your abilities. You may want not only to experience love but also to create something meaningful together: make a home, work on a shared project or bring dreams to life. It is especially rewarding to feel that your contribution is noticed and valued."
+        },
+        "p2": {
+          "ru": "Тройка Пентаклей связана с мастерством, признанием достоинств и созиданием. В отношениях её смысл раскрывается через уважение к талантам друг друга и способность объединять усилия. Люди могут обладать совершенно разными качествами, но именно эти различия помогают им дополнять друг друга и создавать то, что трудно осуществить в одиночку.",
+          "en": "The Three of Pentacles is associated with skill, recognition of merit and creation. In relationships its meaning emerges through respect for each other's talents and the ability to combine efforts. People may possess entirely different qualities, yet these very differences help them complement each other and create things that would be difficult to achieve alone."
+        },
+        "p3": {
+          "ru": "Вспомни, какие качества и способности особенно привлекают тебя в этом человеке. Скажи ему, что именно ты ценишь. Возможно, вам стоит заняться чем-то вместе, чтобы лучше узнать друг друга в деле. Обрати внимание на то, насколько приятно вам объединять усилия и радоваться общим результатам.",
+          "en": "Recall which qualities and abilities especially attract you to this person. Tell them what you appreciate. Perhaps you could do something together to get to know one another through shared activity. Notice how much you enjoy combining your efforts and celebrating the results together."
+        }
+      }
+    }
   },
   "pentacles-04": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Постоянство, верность и уверенность в том, что дорогой тебе человек останется частью твоей жизни. Возможно, тебе особенно важно ощущать устойчивость отношений и не бояться внезапной потери близости. Желание сохранить то, что дорого сердцу, иногда становится сильнее стремления к новым впечатлениям.",
+          "en": "Consistency, fidelity and reassurance that someone dear to you will remain part of your life. It may be especially important to feel that the relationship is stable and not fear a sudden loss of intimacy. The desire to preserve what is dear to your heart can sometimes be stronger than the longing for new experiences."
+        },
+        "p2": {
+          "ru": "Четвёрка Пентаклей символизирует стремление удерживать то, чем человек дорожит. В любви это может проявляться через крепкую привязанность, желание сохранить существующий союз и бережное отношение к привычной жизни. Однако страх потери способен порождать ревность, собственничество, эмоциональную закрытость и нежелание принимать перемены.",
+          "en": "The Four of Pentacles symbolises the desire to hold on to what one treasures. In love this may appear as strong attachment, a wish to preserve an existing partnership and care for a familiar way of life. However, fear of loss can give rise to jealousy, possessiveness, emotional reserve and unwillingness to accept change."
+        },
+        "p3": {
+          "ru": "Спроси себя, чего ты больше всего боишься лишиться в этих отношениях. Самого человека, его любви, чувства безопасности или привычного уклада жизни? Попробуй понять, где твоё желание сохранить близость помогает отношениям, а где мешает свободно проявлять чувства и уважать самостоятельность друг друга.",
+          "en": "Ask yourself what you most fear losing in this relationship. The person themselves, their love, your sense of security or your familiar way of life? Try to understand when your desire to preserve intimacy helps the relationship and when it prevents you from expressing feelings freely and respecting each other's independence."
+        }
+      }
+    }
   },
   "pentacles-05": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Тепло, участие и возможность чувствовать себя любимым даже в трудные времена. Возможно, тебе особенно важно знать, что близость не исчезнет из-за болезни, финансовых трудностей или других жизненных неудач. Хочется иметь рядом человека, с которым можно разделить не только радости, но и непростые моменты жизни.",
+          "en": "Warmth, compassion and the ability to feel loved even in difficult times. It may be especially important to know that intimacy will not disappear because of illness, financial hardship or other setbacks in life. You want someone by your side with whom you can share not only life's joys but also its more difficult moments."
+        },
+        "p2": {
+          "ru": "Пятёрка Пентаклей связана с лишениями, уязвимостью и ощущением, что человеку не хватает тепла или поддержки. В отношениях это может проявляться через одиночество, материальные трудности или чувство отчуждённости. Вместе с тем карта раскрывает и другую сторону любви — привязанность, душевное родство и желание оставаться рядом, несмотря на неблагоприятные обстоятельства.",
+          "en": "The Five of Pentacles is associated with hardship, vulnerability and a feeling of lacking warmth or support. In relationships this may appear as loneliness, financial difficulties or a sense of alienation. At the same time, the card reveals another side of love: attachment, emotional kinship and the desire to stay together despite difficult circumstances."
+        },
+        "p3": {
+          "ru": "Подумай, чувствуешь ли ты поддержку в моменты, когда тебе особенно трудно. Возможно, близкий человек не знает, насколько сильно ты нуждаешься в его участии. Не стесняйся говорить о своих переживаниях и просить о помощи. Обрати внимание и на то, что помогает вам сохранять тепло друг к другу в непростые времена.",
+          "en": "Consider whether you feel supported when life is especially difficult. Someone close to you may not realise how much you need their care. Do not be shy about sharing your feelings or asking for help. Notice, too, what helps you remain warm towards one another in difficult times."
+        }
+      }
+    }
   },
   "pentacles-06": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Щедрость, внимание и возможность чувствовать, что о тебе заботятся. Возможно, тебе хочется получать небольшие подарки, помощь, приятные знаки внимания или просто знать, что близкий человек готов поделиться с тобой своим временем. Важно иметь возможность принимать любовь, не чувствуя себя обязанным постоянно её заслуживать.",
+          "en": "Generosity, attention and the feeling of being cared for. You may want small gifts, practical help, thoughtful gestures or simply to know that someone close is willing to share their time with you. It matters to be able to receive love without feeling that you must constantly earn it."
+        },
+        "p2": {
+          "ru": "Шестёрка Пентаклей раскрывает тему щедрости, доброты и удовольствия от возможности делиться. В отношениях это проявляется через подарки, помощь и готовность сделать жизнь другого человека немного легче. Однако различие в материальных возможностях или положении людей иногда приводит к тому, что один преимущественно даёт, а другой оказывается в зависимом положении.",
+          "en": "The Six of Pentacles explores generosity, kindness and the pleasure of being able to share. In relationships this appears through gifts, help and a willingness to make another person's life a little easier. However, differences in financial means or social position sometimes lead to one person doing most of the giving while the other becomes dependent."
+        },
+        "p3": {
+          "ru": "Обрати внимание на то, как вы проявляете щедрость друг к другу. Приносит ли тебе радость возможность заботиться о человеке? Можешь ли ты принимать его помощь без чувства неловкости или долга? Подумай, какие проявления внимания действительно сближают вас, независимо от их денежной стоимости.",
+          "en": "Notice how you show generosity to one another. Does caring for this person bring you joy? Can you accept their help without feeling awkward or indebted? Consider which gestures of attention genuinely bring you closer, regardless of their monetary value."
+        }
+      }
+    }
   },
   "pentacles-07": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Ощущение, что любовь, время и забота, которыми ты делишься, имеют значение. Возможно, тебе хочется понимать, что ваши отношения постепенно становятся глубже и что прежние усилия не были напрасными. Особенно важно замечать, как меняется ваша связь и что удалось создать вместе.",
+          "en": "The feeling that the love, time and care you share matter. You may want to know that your relationship is gradually deepening and that your past efforts have not been in vain. It is especially important to notice how your connection changes and what you have managed to create together."
+        },
+        "p2": {
+          "ru": "Семёрка Пентаклей раскрывает момент размышления о том, что уже стало дорогим человеку. В отношениях это может быть период ожидания, сомнений или переосмысления совместного опыта. Иногда возникает желание понять, насколько нынешняя близость соответствует надеждам и стоит ли продолжать уделять ей столько же времени и сил.",
+          "en": "The Seven of Pentacles explores a moment of reflection on what has already become precious to someone. In relationships this may be a period of waiting, doubt or reconsidering shared experiences. Sometimes you want to understand how well the intimacy you share now matches your hopes, and whether it is worth continuing to devote the same amount of time and energy to it."
+        },
+        "p3": {
+          "ru": "Вспомни, какими ваши отношения были раньше и какими стали сейчас. Что сблизило вас за это время? Какие надежды оправдались, а какие пока остаются без ответа? Оценивай не только то, сколько сил ты уже вложил в эту связь, но и то, какую радость и близость она приносит тебе сегодня.",
+          "en": "Recall what your relationship was like before and what it has become. What has brought you closer during that time? Which hopes have been fulfilled, and which remain unanswered? Consider not only how much effort you have already put into this connection but also how much joy and intimacy it brings you today."
+        }
+      }
+    }
   },
   "pentacles-08": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Постоянное внимание и ощущение, что близкий человек продолжает дорожить отношениями даже после того, как проходит первоначальная влюблённость. Возможно, тебе особенно приятны небольшие повседневные проявления любви: забота, интерес к твоим делам, выполненные обещания и желание становиться ближе друг к другу.",
+          "en": "Consistent attention and the feeling that someone close continues to cherish the relationship even after the initial thrill of falling in love has faded. You may particularly appreciate small everyday expressions of love: care, interest in your life, promises kept and a desire to grow closer to one another."
+        },
+        "p2": {
+          "ru": "Восьмёрка Пентаклей связана с усердием, мастерством и вниманием к деталям. В отношениях это раскрывается через желание лучше узнавать друг друга, замечать привычки и предпочтения близкого человека, учиться проявлять любовь так, чтобы она действительно приносила радость. Здесь важнее постоянство маленьких поступков, чем редкие эффектные жесты.",
+          "en": "The Eight of Pentacles is associated with diligence, skill and attention to detail. In relationships this emerges through the desire to know each other better, notice a loved one's habits and preferences, and learn to express love in ways that truly bring joy. Consistent small actions matter more here than occasional impressive gestures."
+        },
+        "p3": {
+          "ru": "Обрати внимание на мелочи, благодаря которым человек чувствует твою любовь. Возможно, ему особенно дороги утренние сообщения, совместные прогулки, объятия или твоё внимание к его рассказам. Попробуй уделять больше времени тому, что действительно сближает вас, не превращая любовь в бесконечный список обязанностей.",
+          "en": "Notice the little things that help this person feel your love. Perhaps morning messages, walks together, hugs or your attentive listening are especially dear to them. Try to devote more time to what genuinely brings you closer, without turning love into an endless list of duties."
+        }
+      }
+    }
   },
   "pentacles-09": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Самостоятельность, личный комфорт и возможность наслаждаться любовью, не теряя собственной свободы. Возможно, тебе особенно важно иметь свои интересы, достаток и пространство, которым можно распоряжаться по собственному желанию. Хочется выбирать близкого человека из искренней симпатии, а не из страха остаться в одиночестве или без поддержки.",
+          "en": "Independence, personal comfort and the opportunity to enjoy love without losing your freedom. It may be particularly important to have interests of your own, financial well-being and space you can use as you wish. You want to choose someone out of genuine affection rather than fear of being alone or without support."
+        },
+        "p2": {
+          "ru": "Девятка Пентаклей связана с благополучием, достоинством, самостоятельностью и удовольствием от собственных достижений. В отношениях она раскрывает близость, при которой каждый человек сохраняет свою индивидуальность и право на собственную жизнь. Вместе с тем привычка к независимости иногда делает человека более разборчивым или осторожным в вопросах сближения.",
+          "en": "The Nine of Pentacles is associated with prosperity, dignity, independence and enjoyment of one's own achievements. In relationships it explores intimacy in which each person retains their individuality and the right to a life of their own. At the same time, being accustomed to independence can make someone more discerning or cautious about growing closer."
+        },
+        "p3": {
+          "ru": "Подумай, какие стороны собственной жизни особенно дороги тебе и как они сочетаются с любовью. Можешь ли ты наслаждаться близостью, сохраняя личную свободу? Не отказывайся от того, что делает тебя счастливым вне отношений, но и не лишай себя возможности разделить это счастье с другим человеком.",
+          "en": "Consider which aspects of your own life are particularly dear to you and how they fit with love. Can you enjoy intimacy while preserving your personal freedom? Do not give up what makes you happy outside the relationship, but do not deny yourself the opportunity to share that happiness with someone else."
+        }
+      }
+    }
   },
   "pentacles-10": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Прочный союз, семейное благополучие и ощущение, что у любви есть место в твоём будущем. Возможно, тебе хочется общего дома, устойчивого быта, семейных традиций и уверенности в завтрашнем дне. Особенно важно чувствовать, что отношения могут стать значимой и долговременной частью вашей жизни.",
+          "en": "A lasting partnership, family well-being and the feeling that love has a place in your future. You may want a shared home, a stable everyday life, family traditions and confidence in what tomorrow brings. It is especially important to feel that the relationship can become a meaningful and enduring part of both your lives."
+        },
+        "p2": {
+          "ru": "Десятка Пентаклей связана с семьёй, общим домом, достатком и преемственностью поколений. В отношениях важное место могут занимать семейные ценности, участие родственников, совместное имущество и представления о будущем. Прочность такой связи раскрывается не только через чувства двух людей, но и через жизнь, которую они создают вместе.",
+          "en": "The Ten of Pentacles is associated with family, a shared home, prosperity and continuity across generations. Family values, the involvement of relatives, shared property and ideas about the future may hold an important place in relationships. The strength of such a connection is revealed not only through two people's feelings but also through the life they build together."
+        },
+        "p3": {
+          "ru": "Представь, какой совместной жизни тебе хотелось бы через несколько лет. Что для тебя особенно важно: собственный дом, семья, материальная свобода, общие традиции или возможность заботиться о близких? Поговорите о ваших представлениях о будущем и о том, насколько естественно они сочетаются друг с другом.",
+          "en": "Imagine what kind of life together you would like to have in a few years. What is particularly important to you: a home of your own, family, financial freedom, shared traditions or the ability to care for loved ones? Talk about your visions for the future and how naturally they fit together."
+        }
+      }
+    }
   },
   "pentacles-11": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Искренний интерес и возможность постепенно узнавать человека. Возможно, тебе особенно приятны продуманные знаки внимания, конкретные приглашения на встречу и желание другого человека находить для тебя время. Хочется чувствовать, что симпатия проявляется не только в словах, но и в небольших поступках.",
+          "en": "Genuine interest and the opportunity to get to know someone gradually. You may particularly appreciate thoughtful gestures, definite invitations to meet and the other person's willingness to make time for you. You want to feel that affection is expressed not only in words but also in small actions."
+        },
+        "p2": {
+          "ru": "Паж Пентаклей связан с внимательным изучением нового, заинтересованностью и готовностью учиться. В отношениях это может проявляться через постепенное знакомство, внимание к особенностям другого человека и первые конкретные шаги навстречу. Такая симпатия может выражаться достаточно скромно, но сопровождаться искренним желанием лучше узнать друг друга.",
+          "en": "The Page of Pentacles is associated with attentive exploration of new things, interest and a willingness to learn. In relationships this may appear as getting to know each other gradually, paying attention to the other person's particular qualities and taking the first concrete steps towards one another. Such affection may be expressed quite modestly, yet accompanied by a genuine desire to know each other better."
+        },
+        "p3": {
+          "ru": "Если человек тебе интересен, попробуй узнать его в обычной жизни. Поинтересуйся его увлечениями, привычками и планами. Предложи встретиться или заняться чем-то вместе. Не торопись делать окончательные выводы о характере вашей связи, пока вы ещё только открываете друг друга.",
+          "en": "If you are interested in someone, try getting to know them in everyday life. Ask about their interests, habits and plans. Suggest meeting or doing something together. Do not rush to draw final conclusions about your connection while you are still discovering each other."
+        }
+      }
+    }
   },
   "pentacles-12": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Верность, постоянство и возможность положиться на близкого человека. Возможно, для тебя особенно ценны регулярные встречи, выполненные обещания и спокойная уверенность в том, что тебя не забудут при первой перемене обстоятельств. Хочется любви, которая проявляется не только в особенные моменты, но и каждый день.",
+          "en": "Fidelity, consistency and the ability to rely on someone close. Regular meetings, promises kept and the quiet reassurance that you will not be forgotten at the first change of circumstances may be especially valuable to you. You want love that shows itself not only on special occasions but every day."
+        },
+        "p2": {
+          "ru": "Рыцарь Пентаклей воплощает терпение, добросовестность и ответственность. В отношениях его характер проявляется через последовательность, готовность помогать и серьёзное отношение к своим обязательствам. Такая любовь может быть лишена бурных признаний, но находить выражение в надёжности и постоянной заботе. Вместе с тем привязанность к привычкам иногда делает совместную жизнь однообразной.",
+          "en": "The Knight of Pentacles embodies patience, conscientiousness and responsibility. In relationships its character appears through consistency, a willingness to help and taking commitments seriously. Such love may lack dramatic declarations, yet find expression in dependability and steady care. At the same time, attachment to familiar routines can sometimes make life together monotonous."
+        },
+        "p3": {
+          "ru": "Вспомни, как этот человек проявляет своё отношение к тебе в обычных обстоятельствах. Какие его поступки вызывают доверие? Если тебе не хватает романтики или новых впечатлений, подумай, как можно привнести их в ваше общение. Цени постоянство, не забывая о том, что отношения должны приносить удовольствие обоим.",
+          "en": "Recall how this person shows their feelings towards you in ordinary circumstances. Which of their actions inspire trust? If you miss romance or new experiences, consider how you could bring them into your time together. Appreciate consistency while remembering that the relationship should bring pleasure to both of you."
+        }
+      }
+    }
   },
   "pentacles-13": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Тепло, нежность, телесная близость и ощущение, что о тебе заботятся. Возможно, тебе особенно приятно чувствовать любовь в объятиях, приготовленном ужине, внимании к твоему самочувствию и других простых проявлениях участия. Хочется иметь рядом человека, с которым уютно, спокойно и приятно жить.",
+          "en": "Warmth, tenderness, physical intimacy and the feeling of being cared for. You may particularly enjoy experiencing love through hugs, a meal prepared for you, attention to your well-being and other simple expressions of care. You want someone by your side with whom everyday life feels comfortable, peaceful and pleasant."
+        },
+        "p2": {
+          "ru": "Королева Пентаклей соединяет великодушие, щедрость, чувственность и способность создавать благополучие. В отношениях её качества раскрываются через гостеприимство, заботу о близких, удовольствие от прикосновений и внимание к повседневной жизни. Такая любовь помогает человеку чувствовать себя желанным и защищённым, сохраняя при этом свободу и собственное достоинство.",
+          "en": "The Queen of Pentacles brings together magnanimity, generosity, sensuality and the ability to create well-being. In relationships these qualities emerge through hospitality, care for loved ones, the pleasure of touch and attention to everyday life. Such love helps a person feel desired and secure while retaining their freedom and dignity."
+        },
+        "p3": {
+          "ru": "Подумай, какие простые проявления заботы особенно дороги тебе. Возможно, тебе хочется чаще обнимать любимого человека, готовить что-нибудь вместе, отдыхать или просто наслаждаться уютным вечером вдвоём. Позволь себе не только дарить тепло, но и принимать его. Не забывай о собственном удовольствии и комфорте.",
+          "en": "Consider which simple expressions of care are especially dear to you. Perhaps you want to hug someone you love more often, cook something together, relax or simply enjoy a cosy evening for two. Allow yourself not only to offer warmth but also to receive it. Remember your own pleasure and comfort."
+        }
+      }
+    }
   },
   "pentacles-14": {
     "status": "missing",
-    "positions": {}
+    "positions": {
+      "relationships": {
+        "p1": {
+          "ru": "Надёжность, жизненная устойчивость и близость с человеком, который умеет воплощать свои намерения в поступках. Возможно, тебя особенно привлекают уверенность, практический ум, щедрость и способность самостоятельно справляться с жизненными трудностями. Важно чувствовать, что на близкого человека можно положиться не только в любви, но и в повседневной жизни.",
+          "en": "Reliability, stability in life and intimacy with someone who knows how to turn intentions into actions. You may be especially drawn to confidence, practical intelligence, generosity and the ability to manage life's difficulties independently. It matters to feel that you can rely on someone close not only in love but also in everyday life."
+        },
+        "p2": {
+          "ru": "Король Пентаклей связан с практической мудростью, достатком, жизненной состоятельностью и умением создавать благополучие. В отношениях его качества раскрываются через ответственность, щедрость и готовность обеспечивать устойчивость совместной жизни. Однако стремление распоряжаться материальными благами иногда сопровождается желанием определять условия, на которых строятся отношения.",
+          "en": "The King of Pentacles is associated with practical wisdom, prosperity, worldly success and the ability to create well-being. In relationships these qualities emerge through responsibility, generosity and a willingness to build a stable life together. However, a desire to control material resources sometimes goes hand in hand with a desire to dictate the terms of the relationship."
+        },
+        "p3": {
+          "ru": "Подумай, что делает человека по-настоящему надёжным в твоих глазах. Это его достаток, жизненный опыт, щедрость или способность выполнять обещания и заботиться о близких? Если для тебя важна совместная жизнь, обсуди ваши представления о деньгах, ответственности и личной свободе. Цени благополучие, не подменяя им саму любовь.",
+          "en": "Consider what makes someone truly reliable in your eyes. Is it their prosperity, life experience, generosity or ability to keep promises and care for loved ones? If building a life together matters to you, discuss your views on money, responsibility and personal freedom. Value well-being without letting it take the place of love itself."
+        }
+      }
+    }
   }
 }
