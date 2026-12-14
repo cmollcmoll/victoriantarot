@@ -1,7 +1,25 @@
-import {track} from './analytics.js';import {dateKey,formatDate,draw,daily} from './modules/tarot.js';import {load,save} from './storage.js';import {init,user,telegram} from './integrations/telegram.js';import {tabs,icons,cardOutline,spreadIcons} from './navigation.js';
+import {track} from './analytics.js';import {dateKey,formatDate,draw,daily} from './modules/tarot.js';import {load,save,pruneHistory} from './storage.js';import {init,user,telegram} from './integrations/telegram.js';import {tabs,icons,cardOutline,spreadIcons} from './navigation.js';
 const app=document.querySelector('#app'),nav=document.querySelector('#nav');const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()};const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let store;try{store=localStorage}catch{}const key='lvt.v1.'+(user?.id??'guest');const state=load(store,key);state.lang??=(user?.language_code??navigator.language).startsWith('ru')?'ru':'en';let locales,deck,cards,meanings,positionTexts,spreads,tab=window.location.hash==='#settings'?'settings':'daily',views={spreads:null,history:null,settings:null},storageOK=true,lastDay;
-const t=k=>locales[state.lang][k]??k, l=x=>x?.[state.lang]??'', card=id=>cards.find(c=>c.id===id), today=()=>dateKey(new Date(),state.zone), date=k=>formatDate(k,state.lang), persist=()=>{storageOK=save(store,key,state)}, txt=x=>esc(x||t('missing')), title=x=>`<h1>${esc(x)}</h1>`, btn=(label,action,value='',cls='')=>`<button class="${cls}" data-action="${action}" data-value="${esc(value)}">${esc(label)}</button>`, panel=(heading,body)=>`<section class="panel"><h2>${esc(heading)}</h2>${body}</section>`;
-function image(c){const path=c?c.image:deck.back;return `<figure class="card-art"><img src="${esc(path||deck.placeholder)}" alt="${esc(path?(c?l(c.name):t('open')):t('placeholder'))}">${path?'':`<figcaption>${esc(t('placeholder'))}</figcaption>`}</figure>`}
+const t=k=>locales[state.lang][k]??k, l=x=>x?.[state.lang]??'', card=id=>cards.find(c=>c.id===id), today=()=>dateKey(new Date(),state.zone), date=k=>formatDate(k,state.lang), persist=()=>{pruneHistory(state,today());storageOK=save(store,key,state)}, txt=x=>esc(x||t('missing')), title=x=>`<h1>${esc(x)}</h1>`, btn=(label,action,value='',cls='')=>`<button class="${cls}" data-action="${action}" data-value="${esc(value)}">${esc(label)}</button>`, panel=(heading,body)=>`<section class="panel"><h2>${esc(heading)}</h2>${body}</section>`;
+function image(c,zoom=false){
+  const path=c?c.image:deck.back;
+  const art=`<img src="${esc(path||deck.placeholder)}" alt="${esc(path?(c?l(c.name):t('open')):t('placeholder'))}">`;
+  const content=zoom&&c?`<button type="button" class="card-zoom" data-action="card-zoom" data-value="${esc(c.id)}" aria-label="${esc(t('enlargeCard').replace('{name}',()=>l(c.name)))}">${art}</button>`:art;
+  return `<figure class="card-art">${content}${path?'':`<figcaption>${esc(t('placeholder'))}</figcaption>`}</figure>`;
+}
+function showCardZoom(id){
+  const drawnCard=card(id);
+  if(!drawnCard)return;
+  const dialog=document.createElement('dialog');
+  dialog.className='card-zoom-dialog';
+  dialog.setAttribute('aria-label',l(drawnCard.name));
+  dialog.innerHTML=`<form method="dialog"><button type="submit" class="card-zoom-close" aria-label="${esc(t('closeCard'))}">×</button></form>
+    <img src="${esc(drawnCard.image||deck.placeholder)}" alt="${esc(l(drawnCard.name))}">`;
+  dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+  dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+  app.append(dialog);
+  dialog.showModal();
+}
 function dailyContent(id,extended=false){const c=card(id),m=meanings[id];if(!c)return '';return `${image(c)}<h2 class="card-name">${esc(l(c.name))}</h2>${panel(t('advice'),`<p>${txt(l(m?.advice))}</p>`)}${l(m?.reflection)?panel(t('reflection'),`<p>${esc(l(m.reflection))}</p>`):''}${extended?panel(t('extended'),`<p>${txt(l(m?.extended))}</p>`):btn(t('extended'),'extended','','quiet')}`}
 const replayDailyReveal=new URLSearchParams(location.search).get('reveal-preview')==='1';
 let previewCardOpened=false;
@@ -17,36 +35,59 @@ function historyRow(h){
   const isDaily=h.type==='daily';
   const inHistory=tab==='history';
   const name=isDaily?(inHistory?t('daily'):l(card(h.cards[0])?.name)):l(spreads.find(s=>s.id===h.spread)?.name);
+  const customName=isDaily?'':h.spread==='work'?workResultTitle(h):spreadDisplayName(h);
   const previews=inHistory?h.cards.map(id=>{
     const c=card(id);
     return c?`<img src="${esc(c.image||deck.placeholder)}" alt="${esc(l(c.name))}" width="26" height="44" loading="lazy">`:'';
   }).join(''):'';
-  return `<button class="row" data-action="record" data-value="${esc(h.id)}"><span><strong>${esc(name)}</strong>${inHistory?'':`<small>${esc(date(h.date))}</small>`}</span>${previews?`<span class="history-previews">${previews}</span>`:''}<span aria-hidden="true">›</span></button>`;
+  return `<button class="row" data-action="record" data-value="${esc(h.id)}"><span class="history-entry-name"><strong>${esc(customName||name)}</strong>${customName&&h.spread!=='work'?`<small>${esc(name)}</small>`:''}${inHistory?'':`<small>${esc(date(h.date))}</small>`}</span>${previews?`<span class="history-previews">${previews}</span>`:''}<span aria-hidden="true">›</span></button>`;
 }
 function spreadGrid(spread,ids,revealed){
   return `<div class="eyebrow">${revealed} / ${spread.count}</div><div class="spread-grid">${spread.order.map((pid,index)=>{
     const position=spread.positions.find(item=>item.id===pid);
     const revealedCard=index<revealed?card(ids[index]):null;
-    return `<div><small>${esc(l(position.name))}</small>${image(revealedCard)}${revealedCard?`<strong>${esc(l(revealedCard.name))}</strong>`:''}</div>`;
+    return `<div><small>${esc(l(position.name))}</small>${image(revealedCard,true)}${revealedCard?`<strong>${esc(l(revealedCard.name))}</strong>`:''}</div>`;
   }).join('')}</div>`;
+}
+const spreadName=entry=>typeof entry?.name==='string'?entry.name.trim():'';
+const isNamedSpread=id=>id==='relationships'||id==='work';
+function spreadDisplayName(entry){
+  if(spreadName(entry))return spreadName(entry);
+  if(!isNamedSpread(entry.spread)||!Number.isSafeInteger(entry.unnamedNumber)||entry.unnamedNumber<1)return '';
+  const label=entry.spread==='work'?l(spreads.find(item=>item.id==='work')?.name):t('unnamedRelationship');
+  return `${label} ${entry.unnamedNumber}`;
+}
+function workResultTitle(entry){
+  const name=spreadName(entry);
+  return name?t('workResultTitle').replace('{name}',()=>name):spreadDisplayName(entry);
 }
 function spreadResult(h,showGrid=false){
   const spread=spreads.find(item=>item.id===h.spread);
   if(!spread)return '';
-  const hasCombination=['relationships','work'].includes(spread.id);
+  const hasMeaningFallback=['relationships','work'].includes(spread.id);
   const grid=showGrid?spreadGrid(spread,h.cards,spread.count):'';
   const readings=spread.order.map((pid,index)=>{
     const drawnCard=card(h.cards[index]);
     const position=spread.positions.find(item=>item.id===pid);
     const interpretation=l(positionTexts[drawnCard?.id]?.positions?.[spread.id]?.[pid]);
-    const fallback=hasCombination?l(meanings[drawnCard?.id]?.meaning):'';
+    const fallback=hasMeaningFallback?l(meanings[drawnCard?.id]?.meaning):'';
     const text=`<h3>${esc(l(drawnCard?.name))}</h3><p>${txt(interpretation||fallback)}</p>`;
-    return panel(l(position.name),showGrid?text:`<div class="result-card">${image(drawnCard)}<div>${text}</div></div>`);
+    return panel(l(position.name),showGrid?text:`<div class="result-card">${image(drawnCard,true)}<div>${text}</div></div>`);
   }).join('');
-  const combination=hasCombination?panel(t('combination'),`<p>${t('combinationIntro')}</p>`):'';
-  return `${grid}<p class="eyebrow">${esc(date(h.date))}</p>${readings}${combination}${btn(t('share'),'share',h.id,'primary')}`;
+  const name=spreadDisplayName(h);
+  const customName=spread.id==='work'?workResultTitle(h):name&&spread.id==='relationships'?t('relationshipResultTitle').replace('{name}',()=>name):name;
+  return `${customName?`<h2 class="spread-saved-name">${esc(customName)}</h2>`:''}${grid}${showGrid?'':`<p class="eyebrow">${esc(date(h.date))}</p>`}${readings}${btn(t('share'),'share',h.id,'primary')}`;
 }
-function spreadScreen(){const v=views.spreads;if(v?.record){const h=state.history.find(h=>h.id===v.record);return h?spreadResult(h,true):''};const s=spreads.find(s=>s.id===v?.id);if(!s)return spreads.filter(spread=>spread.id!=='three-cards').map(s=>`<button class="catalog panel" data-action="spread-detail" data-value="${esc(s.id)}"><h2>${esc(l(s.name))}</h2><p class="catalog-description"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${spreadIcons[s.id]??icons.spreads}</svg><span>${esc(l(s.description))}</span></p><span class="arrow">→</span></button>`).join('');if(v.session&&state.session?.spread===s.id){const a=state.session;return spreadGrid(s,a.cards,a.revealed)+btn(t('next'),'reveal','','primary')};return `<p>${esc(l(s.description))}</p>`+panel(t('position'),s.order.map((pid,index)=>`<p class="spread-position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">${cardOutline}<text x="12" y="12" text-anchor="middle" dominant-baseline="central" fill="currentColor" stroke="none" font-size="9">${index+1}</text></svg>${esc(l(s.positions.find(p=>p.id===pid).name))}</p>`).join(''))+`<section class="panel spread-instructions"><p>${esc(t('spreadQuestionIntro'))}</p></section>`+btn(state.session?.spread===s.id?t('resume'):t('start'),'start',s.id,'primary')}
+function spreadNameField(view){
+  const name=view.name??(state.session?.spread===view.id?spreadName(state.session):'');
+  const label=t(view.id==='work'?'workTopic':'spreadName');
+  const help=t(view.id==='work'?'workTopicHelp':'spreadNameHelp');
+  return `<section class="panel spread-name-field">
+    <input id="spread-name" type="text" placeholder="${esc(label)}" aria-label="${esc(label)}" maxlength="80" value="${esc(name)}" aria-describedby="spread-name-help">
+    <p id="spread-name-help">${esc(help)}</p>
+  </section>`;
+}
+function spreadScreen(){const v=views.spreads;if(v?.record){const h=state.history.find(h=>h.id===v.record);return h?spreadResult(h,true):''};const s=spreads.find(s=>s.id===v?.id);if(!s)return spreads.filter(spread=>spread.id!=='three-cards').map(s=>`<button class="catalog panel" data-action="spread-detail" data-value="${esc(s.id)}"><h2>${esc(l(s.name))}</h2><p class="catalog-description"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${spreadIcons[s.id]??icons.spreads}</svg><span>${esc(l(s.description))}</span></p><span class="arrow">→</span></button>`).join('');if(v.session&&state.session?.spread===s.id){const a=state.session;return spreadGrid(s,a.cards,a.revealed)+btn(t('next'),'reveal','','primary')};return (isNamedSpread(s.id)?'':`<p>${esc(l(s.description))}</p>`)+panel(t('position'),s.order.map((pid,index)=>`<p class="spread-position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">${cardOutline}<text x="12" y="12" text-anchor="middle" dominant-baseline="central" fill="currentColor" stroke="none" font-size="9">${index+1}</text></svg>${esc(l(s.positions.find(p=>p.id===pid).name))}</p>`).join(''))+(isNamedSpread(s.id)?spreadNameField(v):`<section class="panel spread-instructions"><p>${esc(t('spreadQuestionIntro'))}</p></section>`)+btn(state.session?.spread===s.id?t('resume'):t('start'),'start',s.id,'primary')}
 function historyScreen(){
   const h=state.history.find(record=>record.id===views.history);
   if(h)return h.type==='spread'?spreadResult(h):`<p>${esc(date(h.date))}</p>`+dailyContent(h.cards[0],views.daily===true)+btn(t('share'),'share',h.id,'primary');
@@ -62,8 +103,24 @@ function availableTimeZones(){
   try { if(typeof Intl.supportedValuesOf==='function')return Intl.supportedValuesOf('timeZone'); } catch {}
   return ['Europe/Moscow','Europe/London','America/New_York','Asia/Tokyo'];
 }
-function settingsScreen(){const v=views.settings;if(v==='support')return `<section class="panel"><p>${esc(t('noSupport'))}</p></section>`;if(v==='about'){const paragraphs=k=>t(k).split('\n\n').map(text=>`<p>${esc(text)}</p>`).join('');return `<img class="about-logo" src="assets/tarot_icon.png" alt="" width="256" height="256">`+paragraphs('notice')+panel(t('importantInfoTitle'),paragraphs('importantInfo'))+panel(t('spreadAccessTitle'),paragraphs('spreadAccess'))}const zones=[...new Set([state.zone,'UTC',...availableTimeZones()])];return `<p>${esc([user?.first_name,user?.last_name].filter(Boolean).join(' ')||t('guest'))}</p><section class="panel"><label>${t('language')}<select id="language"><option value="ru" ${state.lang==='ru'?'selected':''}>Русский</option><option value="en" ${state.lang==='en'?'selected':''}>English</option></select></label><label>${t('zone')}<select id="zone">${zones.map(z=>`<option ${z===state.zone?'selected':''}>${esc(z)}</option>`).join('')}</select></label></section>`+panel(t('deck'),`<a class="row deck-link" href="cards-preview.html?lang=${state.lang}"><span>${esc(t('aboutTitle'))}</span><span aria-hidden="true">›</span></a>`)+panel(t('support'),btn(t('support'),'settings-view','support','row')+btn(t('about'),'settings-view','about','row'))}
+const aboutPages=['importantInfo','spreadAccess'];
+function settingsScreen(){
+  const v=views.settings;
+  if(v==='support'){
+    const channel='https://t.me/victoriantarotsupport';
+    return `<section class="panel"><p>${esc(t('noSupport'))}</p>
+      <a class="primary support-link" href="${channel}?direct" target="_blank" rel="noopener" data-action="support-chat">${esc(t('writeSupport'))}</a></section>`;
+  }
+  const paragraphs=key=>t(key).split('\n\n').map(text=>`<p>${esc(text)}</p>`).join('');
+  if(v==='about'){
+    const links=aboutPages.map(page=>`<button type="button" class="row" data-action="settings-view" data-value="${page}"><span>${esc(t(page+'Title'))}</span><span aria-hidden="true">›</span></button>`).join('');
+    return `<img class="about-logo" src="assets/tarot_icon.png" alt="" width="256" height="256">`+
+      panel(t('about'),paragraphs('notice'))+`<section class="panel">${links}</section>`;
+  }
+  if(aboutPages.includes(v))return `<section class="panel">${paragraphs(v)}</section>`;
+  const zones=[...new Set([state.zone,'UTC',...availableTimeZones()])];return `<p>${esc([user?.first_name,user?.last_name].filter(Boolean).join(' ')||t('guest'))}</p><section class="panel"><label>${t('language')}<select id="language"><option value="ru" ${state.lang==='ru'?'selected':''}>Русский</option><option value="en" ${state.lang==='en'?'selected':''}>English</option></select></label><label>${t('zone')}<select id="zone">${zones.map(z=>`<option ${z===state.zone?'selected':''}>${esc(z)}</option>`).join('')}</select></label></section>`+panel(t('deck'),`<a class="row deck-link" href="cards-preview.html?lang=${state.lang}"><span>${esc(t('aboutTitle'))}</span><span aria-hidden="true">›</span></a>`)+panel(t('support'),btn(t('support'),'settings-view','support','row')+btn(t('about'),'settings-view','about','row'))}
 function screenTitle(){
+  if(tab==='settings'&&aboutPages.includes(views.settings))return t(views.settings+'Title');
   if(tab==='settings'&&['about','support'].includes(views.settings))return t(views.settings);
   if(tab==='spreads'||tab==='history'){
     const view=views[tab];
@@ -81,7 +138,7 @@ function screenHeader(){
     :'';
   return `<header class="screen-header">${leading}${title(screenTitle())}</header>`;
 }
-function render(){document.documentElement.lang=state.lang;lastDay=today();app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
+function render(){document.documentElement.lang=state.lang;lastDay=today();if(pruneHistory(state,lastDay))storageOK=save(store,key,state);app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
 function record(h){if(!state.history.some(x=>x.id===h.id))state.history.unshift(h)}
 async function share(id){
   const day=id.startsWith('daily:')?id.slice('daily:'.length):null;
@@ -177,6 +234,13 @@ async function revealSpreadCard(button){
   const art=app.querySelectorAll('.spread-grid .card-art')[index];
   if(session.revealed===spread.count){
     const result={id:'spread:'+(globalThis.crypto?.randomUUID?.()??Date.now()),type:'spread',spread:spread.id,date:today(),cards:session.cards};
+    const name=spreadName(session);
+    if(name){
+      result.name=name;
+    }else if(isNamedSpread(spread.id)){
+      const unnamedToday=state.history.filter(entry=>entry.spread===spread.id&&entry.date===result.date&&Number.isSafeInteger(entry.unnamedNumber));
+      result.unnamedNumber=Math.max(0,...unnamedToday.map(entry=>entry.unnamedNumber))+1;
+    }
     record(result);
     track('spread_completed',{spread_type:spread.id,card_count:spread.count});
     state.session=null;
@@ -191,7 +255,15 @@ async function revealSpreadCard(button){
   }
 }
 
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back')views[tab]=null;if(a==='daily-open'){await revealDailyCard(b);return}if(a==='daily-replay'){previewCardOpened=false;render();return}if(a==='extended')views.daily=true;if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard(b);return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view')views.settings=v;persist();render()});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='support-chat'){
+  if(telegram?.initData&&typeof telegram.openTelegramLink==='function'){
+    try{telegram.openTelegramLink(b.href);e.preventDefault()}catch{}
+  }
+  return;
+}if(a==='card-zoom'){showCardZoom(v);return}if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back'){views[tab]=tab==='settings'&&aboutPages.includes(views.settings)?'about':null;window.scrollTo(0,0)}if(a==='daily-open'){await revealDailyCard(b);return}if(a==='daily-replay'){previewCardOpened=false;render();return}if(a==='extended')views.daily=true;if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};const name=app.querySelector('#spread-name');if(name)state.session.name=name.value.trim();views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard(b);return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view'){views.settings=v;window.scrollTo(0,0)}persist();render()});
+app.addEventListener('input',e=>{
+  if(e.target.id==='spread-name')views.spreads.name=e.target.value;
+});
 document.addEventListener('change',e=>{if(e.target.id==='language')state.lang=e.target.value;else if(e.target.id==='zone')state.zone=e.target.value;else return;persist();render()});document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&deck&&!e.target.src.endsWith(deck.placeholder)){e.target.src=deck.placeholder;e.target.alt=t('placeholder')}},true);
 async function boot(){[locales,deck,cards,meanings,positionTexts,spreads]=await Promise.all([Promise.all(['ru','en'].map(x=>get(`locales/${x}.json`))).then(([ru,en])=>({ru,en})),get('content/deck/deck.config.json'),get('content/deck/cards.json'),get('content/interpretations/daily.json'),get('content/interpretations/spreads.json'),get('content/spreads/spreads.config.json').then(a=>Promise.all(a.map(get)))]);const ids=new Set(cards.map(c=>c.id));if(ids.size!==deck.count||cards.length!==deck.count)throw Error('Invalid deck');for(const [d,id] of Object.entries(state.daily))if(!ids.has(id))delete state.daily[d];state.history=state.history.filter(h=>h.cards.every(id=>ids.has(id))&&(h.type==='daily'?h.cards.length===1:spreads.some(s=>s.id===h.spread&&s.count===h.cards.length)));if(state.session&&!spreads.some(s=>s.id===state.session.spread&&s.count===state.session.cards.length&&state.session.cards.every(id=>ids.has(id))&&state.session.revealed>=0&&state.session.revealed<s.count))state.session=null;persist();init();if(tab==='daily')track('daily_screen_viewed');render();setInterval(()=>{if(today()!==lastDay)render()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&today()!==lastDay)render()})}boot().catch(err=>{console.error(err);app.textContent='Не удалось загрузить приложение / Unable to load app. Use HTTP hosting.'});
 
