@@ -1,1 +1,1 @@
-{"type":"module","scripts":{"test":"node --test tests/*.test.js","start":"python3 -m http.server 8000"},"private":true}
+{"type":"module","scripts":{"test":"node scripts/generate-tokens.js --check && node --test tests/*.test.js","start":"python3 -m http.server 8000","tokens":"node scripts/generate-tokens.js"},"private":true}
