@@ -2,3 +2,24 @@
 nav button{font-size:var(--type-size-12px)}
 footer .deck-name{margin-bottom:var(--space-12px);color:var(--gold);text-transform:uppercase}
 .header-back{display:grid;place-items:center;padding:0;border:0;background:transparent;font-size:var(--type-size-22px);line-height:var(--line-height-1)}
+
+.screen-header--daily{
+  position:relative;
+  border-bottom:0;
+  padding-bottom:var(--space-16px);
+}
+.screen-header--daily::after{
+  content:"❦";
+  content:"❦" / "";
+  position:absolute;
+  inset-inline:var(--space-16px);
+  bottom:0;
+  color:var(--gold);
+  font:var(--type-size-16px)/1 var(--font-heading);
+  text-align:center;
+  background:
+    linear-gradient(90deg,transparent,var(--gold)) left center,
+    linear-gradient(90deg,var(--gold),transparent) right center;
+  background-size:calc(50% - var(--space-12px)) var(--stroke-1px);
+  background-repeat:no-repeat;
+}

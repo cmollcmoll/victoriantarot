@@ -1,1 +1,1 @@
-export const telegram=globalThis.Telegram?.WebApp;export function init(){try{telegram?.ready();telegram?.expand();telegram?.setHeaderColor('#11171D');telegram?.setBackgroundColor('#11171D');}catch{}}export const user=telegram?.initDataUnsafe?.user; // display only, not authenticated
+export const telegram=globalThis.Telegram?.WebApp;export function init(){try{telegram?.ready();telegram?.expand();telegram?.setHeaderColor('#060B1E');telegram?.setBackgroundColor('#060B1E');}catch{}}export const user=telegram?.initDataUnsafe?.user; // display only, not authenticated

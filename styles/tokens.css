@@ -1,13 +1,13 @@
 /* Generated from design/tokens.json. */
 :root {
-  --bg: #11171D;
-  --panel: #1B242D;
-  --tab-bg: #161E26;
+  --bg: #060B1E;
+  --panel: #10182D;
+  --tab-bg: #0B1226;
   --gold: #F9D28A;
   --text: #F2E9DC;
   --muted: #BCB6AC;
   --ink: #070C12;
-  --line: #4D493F;
+  --line: #34384D;
   --control-line: #82745D;
   --tab-active: var(--gold);
   --tab-inactive: var(--muted);
