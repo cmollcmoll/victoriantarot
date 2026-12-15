@@ -151,6 +151,7 @@ const onboardingSlides=[
 const onboardingSlideCount=onboardingSlides.length;
 let onboardingIndex=0;
 let onboardingShown=false;
+let lastTrackedOnboardingSlide=-1;
 let onboardingDismissed=false;
 let onboardingTransitionAssets;
 let onboardingTransitionPending=false;
@@ -160,6 +161,14 @@ function shouldShowOnboarding(){
   if(location.hash||replayDailyReveal)return false;
   if(onboardingShown)return true;
   try{return store?.getItem(onboardingKey)!=='1'}catch{return true}
+}
+function trackOnboarding(eventType){
+  if(onboardingPreview)return;
+  track(eventType,{
+    slide_number:onboardingIndex+1,
+    slide_id:onboardingSlides[onboardingIndex].kind,
+    language:state.lang
+  });
 }
 function renderOnboarding(){
   if(!onboardingShown){
@@ -204,6 +213,10 @@ function renderOnboarding(){
       </div>
     </div>
   </main>`;
+  if(lastTrackedOnboardingSlide!==onboardingIndex){
+    lastTrackedOnboardingSlide=onboardingIndex;
+    trackOnboarding('onboarding_slide_viewed');
+  }
 }
 async function advanceOnboarding(skip=false){
   const next=onboardingIndex+1;
@@ -227,6 +240,7 @@ async function advanceOnboarding(skip=false){
     onboardingIndex++;
   }else{
     onboardingDismissed=true;
+    trackOnboarding(skip?'onboarding_skipped':'onboarding_completed');
     tab='daily';
   }
   render();
