@@ -11,9 +11,10 @@
   --control-line: #82745D;
   --tab-active: var(--gold);
   --tab-inactive: var(--muted);
-  --font-heading: "Cinzel", "Playfair Display", "Georgia", serif;
-  --font-body: "Playfair Display", "Georgia", serif;
-  --font-heading-ru: var(--font-body);
+  --font-heading: "Playfair Display", "Georgia", serif;
+  --font-body: var(--font-ui);
+  --font-ui: "Inter", system-ui, sans-serif;
+  --stroke-1px: 1px;
   --stroke-2px: 2px;
   --space-12px: 12px;
   --space-20px: 20px;

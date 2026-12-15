@@ -9,7 +9,7 @@ const lines = Object.values(tokens).flatMap(group =>
   Object.entries(group).filter(([name]) => !name.startsWith('$')).map(([name, token]) => {
     const value = token.$value;
     const css = Array.isArray(value)
-      ? value.map(font => font === 'serif' ? font : JSON.stringify(font)).join(', ')
+      ? value.map(font => ['serif', 'sans-serif', 'system-ui'].includes(font) ? font : JSON.stringify(font)).join(', ')
       : String(value).replace(aliases, (_, groupName, key) => {
         if (!tokens[groupName]?.[key]) throw new Error(`Unknown alias: ${value}`);
         return `var(--${key})`;

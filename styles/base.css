@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Playfair+Display:wght@400;600;700&display=swap');
 @import url('tokens.css');
 @import url('layout.css');
 @import url('components.css');
@@ -12,5 +12,6 @@
   color:var(--text);
 }
 
-:root:lang(ru){--font-heading:var(--font-heading-ru)}
 *{box-sizing:border-box}body{margin:0}button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:var(--stroke-2px) solid var(--gold);outline-offset:var(--space-2px)}h1,h2,h3{font-family:var(--font-heading);font-weight:var(--type-weight-400);line-height:var(--line-height-1-25)}h1{font-size:var(--type-size-28px);margin:var(--space-12px) 0 var(--space-20px)}h2{font-size:var(--type-size-22px);margin:0 0 var(--space-12px)}h3{font-size:var(--type-size-16px);margin:0 0 var(--space-8px)}p{line-height:var(--line-height-1-65);color:var(--muted);margin:var(--space-10px) 0}small{color:var(--muted)}
+
+button,.primary,.quiet,footer{font-family:var(--font-ui)}
