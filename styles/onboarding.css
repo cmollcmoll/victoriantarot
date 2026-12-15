@@ -105,15 +105,9 @@
   aspect-ratio: 5.06;
   margin: 0 auto;
   padding: 4px 8%;
-  border: 0;
-  border-radius: 999px;
-  background: #eab261 url('../assets/onboarding/bottom.png') center 68% / 155% auto no-repeat;
-  color: var(--ink);
-  font: 700 clamp(20px, 6cqw, 32px)/1.15 var(--font-heading);
+  font-size: clamp(20px, 6cqw, 32px);
+  line-height: 1.15;
   overflow-wrap: anywhere;
-}
-.onboarding-start:active {
-  filter: brightness(.92);
 }
 
 .onboarding-progress {
@@ -125,11 +119,12 @@
 }
 .onboarding-skip {
   min-height: 44px;
+  margin-top: var(--space-8px);
   padding: 0 16px;
   border: 0;
   background: transparent;
   color: var(--onboarding-cream);
-  font: 500 14px/1.3 var(--font-body);
+  font: 500 14px/1.3 var(--font-heading);
   text-decoration: none;
 }
 .onboarding-progress span {
