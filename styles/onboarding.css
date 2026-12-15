@@ -1,0 +1,167 @@
+#app.app-onboarding {
+  max-width: 520px;
+  padding: 0;
+}
+#nav[hidden] {
+  display: none;
+}
+.onboarding {
+  --onboarding-navy: #0b1322;
+  --onboarding-cream: #f0dfbb;
+  min-height: max(100dvh, var(--tg-viewport-stable-height, 0px));
+  padding: max(env(safe-area-inset-top), var(--tg-safe-area-inset-top, 0px), var(--tg-content-safe-area-inset-top, 0px)) 0 max(env(safe-area-inset-bottom), var(--tg-safe-area-inset-bottom, 0px), var(--tg-content-safe-area-inset-bottom, 0px));
+  container-type: inline-size;
+  background: var(--onboarding-navy);
+  overflow: clip;
+}
+.onboarding-hero {
+  position: relative;
+  height: clamp(180px, 48svh, 84cqw);
+}
+.onboarding-art, .onboarding-lace {
+  display: block;
+  width: 100%;
+}
+.onboarding-art {
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  mask-image: linear-gradient(black calc(100% - 21cqw), transparent calc(100% - 5cqw));
+}
+.onboarding-lace {
+  position: absolute;
+  inset: 0 0 auto;
+  height: auto;
+  pointer-events: none;
+}
+.onboarding-panel {
+  position: relative;
+  margin-top: -6cqw;
+  text-align: center;
+  background: linear-gradient(transparent 46cqw, #060d1d 47.7cqw);
+}
+.onboarding-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 4cqw, 22px);
+  min-height: 61.7cqw;
+  padding: 12cqw 10% 7cqw;
+  position: relative;
+  isolation: isolate;
+}
+/* Only the upper frame belongs in the copy area. */
+.onboarding-copy::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 47.7cqw;
+  background: url('../assets/onboarding/bottom.png') center top / 100% auto no-repeat;
+}
+.onboarding-actions {
+  position: relative;
+  isolation: isolate;
+  padding-bottom: calc(22cqw + var(--space-12px));
+}
+.onboarding-actions::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0;
+  height: 55.6cqw;
+  background: url('../assets/onboarding/bottom.png') center bottom / 100% auto no-repeat;
+  /* Retain the side ornaments and omit the button baked into this layer. */
+  clip-path: polygon(0 0, 17% 0, 17% 51%, 83% 51%, 83% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+.onboarding-copy h1, .onboarding-copy p {
+  margin: 0;
+  color: var(--onboarding-cream);
+  font-family: var(--font-heading);
+  overflow-wrap: anywhere;
+}
+.onboarding-copy h1 {
+  font-size: clamp(26px, 7cqw, 40px);
+}
+.onboarding-copy p {
+  max-width: 30ch;
+  font-size: clamp(17px, 5cqw, 26px);
+  line-height: 1.18;
+  white-space: pre-line;
+  text-wrap: balance;
+}
+.onboarding-divider {
+  display: block;
+  width: min(60%, 220px);
+  height: auto;
+}
+.onboarding-start {
+  display: block;
+  position: relative;
+  width: 64.5%;
+  min-height: 44px;
+  aspect-ratio: 5.06;
+  margin: 0 auto;
+  padding: 4px 8%;
+  border: 0;
+  border-radius: 999px;
+  background: #eab261 url('../assets/onboarding/bottom.png') center 68% / 155% auto no-repeat;
+  color: var(--ink);
+  font: 700 clamp(20px, 6cqw, 32px)/1.15 var(--font-heading);
+  overflow-wrap: anywhere;
+}
+.onboarding-start:active {
+  filter: brightness(.92);
+}
+
+.onboarding-progress {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-8px);
+  margin: var(--space-12px) auto 0;
+  pointer-events: none;
+}
+.onboarding-skip {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--onboarding-cream);
+  font: 500 14px/1.3 var(--font-body);
+  text-decoration: none;
+}
+.onboarding-progress span {
+  width: var(--space-8px);
+  height: var(--space-8px);
+  border: var(--stroke-1px) solid var(--gold);
+  border-radius: 50%;
+  background: var(--onboarding-navy);
+}
+.onboarding-progress .is-current {
+  background: var(--gold);
+}
+
+.onboarding--daily .onboarding-lace {
+  z-index: 1;
+}
+.onboarding:not(.onboarding--daily) .onboarding-hero {
+  isolation: isolate;
+}
+.onboarding-brand {
+  position: absolute;
+  inset: 3cqw 0 auto;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+}
+.onboarding:not(.onboarding--daily) .onboarding-art {
+  position: relative;
+  object-position: center top;
+  mask-image: none;
+}
+.onboarding:not(.onboarding--daily) .onboarding-copy h1 {
+  font-size: clamp(22px, 6.7cqw, 36px);
+  text-wrap: balance;
+}

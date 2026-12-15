@@ -138,7 +138,108 @@ function screenHeader(){
     :'';
   return `<header class="screen-header">${leading}${title(screenTitle())}</header>`;
 }
-function render(){document.documentElement.lang=state.lang;lastDay=today();if(pruneHistory(state,lastDay))storageOK=save(store,key,state);app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
+const onboardingParams=new URLSearchParams(location.search);
+const onboardingPreview=onboardingParams.get('onboarding-preview')==='1';
+const onboardingPreviewLanguage=onboardingParams.get('lang')==='en'?'en':'ru';
+const onboardingFadeLayers='.onboarding-art,.onboarding-brand,.onboarding-copy h1,.onboarding-copy p';
+const onboardingKey=key+'.onboarding.v1';
+const onboardingSlides=[
+  {kind:'daily', image:'hero.jpg',width:786,height:660,title:'onboardingTitle',description:'onboardingDescription'},
+  {kind:'relationships',image:'relationships.png',width:786,height:736,title:'onboardingRelationshipsTitle',description:'onboardingRelationshipsDescription'},
+  {kind:'work',image:'work.png',width:786,height:700,title:'onboardingWorkTitle',description:'onboardingWorkDescription'}
+];
+const onboardingSlideCount=onboardingSlides.length;
+let onboardingIndex=0;
+let onboardingShown=false;
+let onboardingDismissed=false;
+let onboardingTransitionAssets;
+let onboardingTransitionPending=false;
+function shouldShowOnboarding(){
+  if(onboardingDismissed)return false;
+  if(onboardingPreview)return true;
+  if(location.hash||replayDailyReveal)return false;
+  if(onboardingShown)return true;
+  try{return store?.getItem(onboardingKey)!=='1'}catch{return true}
+}
+function renderOnboarding(){
+  if(!onboardingShown){
+    onboardingShown=true;
+    if(!onboardingPreview){
+      try{store?.setItem(onboardingKey,'1')}catch{}
+    }
+  }
+  if(!onboardingTransitionAssets){
+    onboardingTransitionAssets=['relationships.png','work.png','logo.png'].map(file=>{
+      const image=new Image();
+      image.src='assets/onboarding/'+file;
+      return image.decode().then(()=>image,()=>null);
+    });
+  }
+  const slide=onboardingSlides[onboardingIndex];
+  const language=onboardingPreview?onboardingPreviewLanguage:state.lang;
+  const copy=locales[language];
+  const progress=copy.onboardingProgress.replace('{current}',String(onboardingIndex+1)).replace('{total}',String(onboardingSlideCount));
+  const dots=Array.from({length:onboardingSlideCount},(_,index)=>index===onboardingIndex?'<span class="is-current"></span>':'<span></span>').join('');
+  document.documentElement.lang=language;
+  nav.hidden=true;
+  app.classList.add('app-onboarding');
+  app.innerHTML=`<main class="onboarding onboarding--${slide.kind}" aria-labelledby="onboarding-title">
+    <div class="onboarding-hero" aria-hidden="true">
+      ${slide.kind!=='daily'?'<img class="onboarding-brand" src="assets/onboarding/logo.png" alt="" width="800" height="534">':''}
+      <img class="onboarding-lace" src="assets/onboarding/top.png" alt="" width="786" height="370">
+      <img class="onboarding-art" src="assets/onboarding/${slide.image}" alt="" width="${slide.width}" height="${slide.height}">
+    </div>
+    <div class="onboarding-panel">
+      <div class="onboarding-copy">
+        <h1 id="onboarding-title">${esc(copy[slide.title])}</h1>
+        <img class="onboarding-divider" src="assets/onboarding/line.svg" alt="" width="184" height="23">
+        <p>${esc(copy[slide.description])}</p>
+      </div>
+      <div class="onboarding-actions">
+        <button type="button" class="onboarding-start" data-action="onboarding-start">${esc(copy[onboardingIndex<onboardingSlides.length-1?'onboardingNext':'onboardingStart'])}</button>
+        <div class="onboarding-progress" role="img" aria-label="${esc(progress)}">
+          ${dots}
+        </div>
+        <button type="button" class="onboarding-skip" data-action="onboarding-skip">${esc(copy.onboardingSkip)}</button>
+      </div>
+    </div>
+  </main>`;
+}
+async function advanceOnboarding(skip=false){
+  const next=onboardingIndex+1;
+  const hasNext=!skip&&next<onboardingSlides.length;
+  let animate=false;
+  if(hasNext){
+    if(onboardingTransitionPending)return;
+    onboardingTransitionPending=true;
+    const [image]=await Promise.all([onboardingTransitionAssets[next-1],onboardingTransitionAssets[2]]);
+    animate=!onboardingDismissed&&Boolean(image)&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(animate){
+      const layers=app.querySelectorAll(onboardingFadeLayers);
+      await Promise.allSettled([...layers].map(layer=>layer.animate(
+        [{opacity:1},{opacity:0}],{duration:160,easing:'ease-in',fill:'forwards'}
+      ).finished));
+    }
+    onboardingTransitionPending=false;
+    if(onboardingDismissed)return;
+  }
+  if(hasNext){
+    onboardingIndex++;
+  }else{
+    onboardingDismissed=true;
+    tab='daily';
+  }
+  render();
+  if(animate){
+    for(const layer of app.querySelectorAll(onboardingFadeLayers)){
+      layer.animate([{opacity:0},{opacity:1}],{duration:220,easing:'ease-out'});
+    }
+  }
+  window.scrollTo(0,0);
+  const heading=app.querySelector('h1');
+  if(heading){heading.tabIndex=-1;heading.focus()}
+}
+function render(){lastDay=today();if(pruneHistory(state,lastDay))storageOK=save(store,key,state);if(shouldShowOnboarding()){renderOnboarding();return}app.classList.remove('app-onboarding');nav.hidden=false;document.documentElement.lang=state.lang;app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
 function record(h){if(!state.history.some(x=>x.id===h.id))state.history.unshift(h)}
 async function share(id){
   const day=id.startsWith('daily:')?id.slice('daily:'.length):null;
@@ -255,7 +356,7 @@ async function revealSpreadCard(button){
   }
 }
 
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='support-chat'){
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||!locales)return;const a=b.dataset.action,v=b.dataset.value;if(a==='onboarding-start'||a==='onboarding-skip'){advanceOnboarding(a==='onboarding-skip');return}if(a==='support-chat'){
   if(telegram?.initData&&typeof telegram.openTelegramLink==='function'){
     try{telegram.openTelegramLink(b.href);e.preventDefault()}catch{}
   }
