@@ -1,5 +1,6 @@
 import {track} from './analytics.js';import {dateKey,formatDate,draw,daily} from './modules/tarot.js';import {load,save,pruneHistory} from './storage.js';import {init,user,telegram} from './integrations/telegram.js';import {tabs,icons,cardOutline,spreadIcons} from './navigation.js';
-const app=document.querySelector('#app'),nav=document.querySelector('#nav');const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()};const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let store;try{store=localStorage}catch{}const key='lvt.v1.'+(user?.id??'guest');const state=load(store,key);state.lang??=(user?.language_code??navigator.language).startsWith('ru')?'ru':'en';let locales,deck,cards,meanings,positionTexts,spreads,tab=window.location.hash==='#settings'?'settings':'daily',views={spreads:null,history:null,settings:null},storageOK=true,lastDay;
+const launchTab=new URLSearchParams(location.search).get('screen')==='spreads'?'spreads':'daily';
+const app=document.querySelector('#app'),nav=document.querySelector('#nav');const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()};const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let store;try{store=localStorage}catch{}const key='lvt.v1.'+(user?.id??'guest');const state=load(store,key);state.lang??=(user?.language_code??navigator.language).startsWith('ru')?'ru':'en';let locales,deck,cards,meanings,positionTexts,spreads,tab=window.location.hash==='#settings'?'settings':launchTab,views={spreads:null,history:null,settings:null},storageOK=true,lastDay;
 const t=k=>locales[state.lang][k]??k, l=x=>x?.[state.lang]??'', card=id=>cards.find(c=>c.id===id), today=()=>dateKey(new Date(),state.zone), date=k=>formatDate(k,state.lang), persist=()=>{pruneHistory(state,today());storageOK=save(store,key,state)}, txt=x=>esc(x||t('missing')), title=x=>`<h1>${esc(x)}</h1>`, btn=(label,action,value='',cls='')=>`<button class="${cls}" data-action="${action}" data-value="${esc(value)}">${esc(label)}</button>`, panel=(heading,body)=>`<section class="panel"><h2>${esc(heading)}</h2>${body}</section>`;
 function image(c,zoom=false){
   const path=c?c.image:deck.back;
@@ -241,7 +242,7 @@ async function advanceOnboarding(skip=false){
   }else{
     onboardingDismissed=true;
     trackOnboarding(skip?'onboarding_skipped':'onboarding_completed');
-    tab='daily';
+    tab=launchTab;
   }
   render();
   if(animate){
