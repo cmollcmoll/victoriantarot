@@ -6,6 +6,16 @@ const schema = `CREATE TABLE IF NOT EXISTS telegram_bot_users (
 )`;
 const pageSize = 25;
 
+export async function recordTelegramUser(database, user) {
+  await database.batch([
+      database.prepare(schema),
+      database.prepare(`INSERT INTO telegram_bot_users (telegram_id, username)
+        VALUES (?, ?) ON CONFLICT(telegram_id) DO UPDATE SET
+          username = excluded.username, last_started = CURRENT_TIMESTAMP`)
+        .bind(user.id, user.username ?? null)
+    ]);
+}
+
 export async function handleTelegramUsers(message, env) {
   if (message?.chat?.type !== 'private' || typeof message.text !== 'string') return;
   const id = message.from?.id;
@@ -21,13 +31,7 @@ export async function handleTelegramUsers(message, env) {
     return reply(ru ? `Твой Telegram ID: ${id}` : `Your Telegram ID: ${id}`);
   }
   if (command === '/start' && database) {
-    await database.batch([
-      database.prepare(schema),
-      database.prepare(`INSERT INTO telegram_bot_users (telegram_id, username)
-        VALUES (?, ?) ON CONFLICT(telegram_id) DO UPDATE SET
-          username = excluded.username, last_started = CURRENT_TIMESTAMP`)
-        .bind(id, message.from.username ?? null)
-    ]);
+    await recordTelegramUser(database, message.from);
   }
   if (command !== '/users' || String(id) !== env.TELEGRAM_ADMIN_ID) return;
 
