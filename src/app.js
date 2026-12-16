@@ -159,7 +159,7 @@ let onboardingTransitionPending=false;
 function shouldShowOnboarding(){
   if(onboardingDismissed)return false;
   if(onboardingPreview)return true;
-  if(location.hash||replayDailyReveal)return false;
+  if(location.hash==='#settings'||replayDailyReveal)return false;
   if(onboardingShown)return true;
   try{return store?.getItem(onboardingKey)!=='1'}catch{return true}
 }
