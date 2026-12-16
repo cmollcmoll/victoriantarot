@@ -10,6 +10,13 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/telegram-menu"]
   },
+  "d1_databases": [
+    {
+      "binding": "TELEGRAM_USERS",
+      "database_name": "tarot-users",
+      "database_id": "9c713cf9-3a68-4730-873b-0d3301693b05"
+    }
+  ],
   "keep_vars": true,
   "workers_dev": true
 }
