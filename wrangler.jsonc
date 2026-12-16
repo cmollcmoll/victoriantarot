@@ -1,0 +1,14 @@
+{
+  "name": "victoriantarot",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-16",
+  "build": {
+    "command": "npm run build:pages"
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/telegram-menu"]
+  },
+  "workers_dev": true
+}
