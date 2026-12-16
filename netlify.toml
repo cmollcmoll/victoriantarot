@@ -1,0 +1,4 @@
+[build]
+  command = "mkdir -p dist && cp -R index.html cards-preview.html assets content locales src styles dist/"
+  publish = "dist"
+  functions = "netlify/functions"

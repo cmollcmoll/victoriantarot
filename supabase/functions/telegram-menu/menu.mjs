@@ -1,5 +1,4 @@
-const appUrl = 'https://cmollcmoll.github.io/victoriantarot/';
-const spreadsUrl = new URL('?screen=spreads', appUrl).href;
+const defaultAppUrl = 'https://cmollcmoll.github.io/victoriantarot/';
 const supportUrl = 'https://t.me/victoriantarotsupport?direct';
 const copy = {
   ru: {
@@ -22,7 +21,7 @@ const copy = {
   }
 };
 
-export function replyTo(message) {
+export function replyTo(message, appUrl = defaultAppUrl) {
   if (message?.chat?.type !== 'private' || typeof message.text !== 'string') return;
   const text = message.text.trim();
   const command = text.split(/\s/, 1)[0].split('@', 1)[0];
@@ -30,6 +29,7 @@ export function replyTo(message) {
   const chat_id = message.chat.id;
 
   if (command === '/start' || command === '/menu') {
+    const spreadsUrl = new URL('?screen=spreads', appUrl).href;
     return {
       chat_id,
       text: labels.prompt,
