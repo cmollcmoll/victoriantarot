@@ -131,9 +131,8 @@ const aboutPages=['importantInfo','spreadAccess'];
 function settingsScreen(){
   const v=views.settings;
   if(v==='support'){
-    const channel='https://t.me/victoriantarotsupport';
     return `<section class="panel"><p>${esc(t('noSupport'))}</p>
-      <a class="primary support-link" href="${channel}?direct" target="_blank" rel="noopener" data-action="support-chat">${esc(t('writeSupport'))}</a></section>`;
+      <a class="primary support-link" href="https://t.me/victoriantarotbot" target="_blank" rel="noopener" data-action="support-chat">${esc(t('writeSupport'))}</a></section>`;
   }
   const paragraphs=key=>t(key).split('\n\n').map(text=>`<p>${esc(text)}</p>`).join('');
   if(v==='about'){
