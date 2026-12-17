@@ -1,13 +1,13 @@
-.panel{background:var(--panel);border:var(--stroke-1px) solid var(--line);border-radius:var(--radius-8px);padding:var(--space-16px);margin:var(--space-14px) 0;text-align:left}.primary,.quiet{display:block;width:100%;min-height:var(--size-46px);margin:var(--space-14px) 0;padding:var(--space-10px) var(--space-16px)}.quiet{background:transparent;border:var(--stroke-1px) solid var(--control-line);color:var(--gold)}.row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-10px);text-align:left;width:100%;background:none;border:0;border-bottom:var(--stroke-1px) solid var(--line);padding:var(--space-12px) 0;min-height:var(--size-44px)}.row:last-child{border-bottom:0}.row small{display:block;margin-top:var(--space-4px)}.eyebrow{color:var(--gold);font-size:var(--type-size-12px);letter-spacing:var(--letter-spacing-0px)}.card-art{margin:var(--space-12px) auto;text-align:center;max-width:100%}.card-art img{display:block;width:100%;max-height:var(--size-350px);object-fit:contain;margin:auto}.card-art figcaption{font-size:var(--type-size-12px);color:var(--muted);margin-top:var(--space-4px)}label{display:block;color:var(--muted);margin:var(--space-12px) 0}select{display:block;width:100%;background:var(--bg);border:var(--stroke-1px) solid var(--control-line);border-radius:var(--radius-8px);padding:var(--space-12px);margin-top:var(--space-6px)}
+.panel{background:var(--panel);border:var(--stroke-1px) solid var(--line);border-radius:var(--radius-8px);padding:var(--space-16px);margin:var(--space-14px) 0;text-align:left}.primary,.quiet{display:block;width:100%;min-height:var(--size-46px);margin:var(--space-14px) 0;padding:var(--space-10px) var(--space-16px)}.quiet{background:transparent;border:var(--stroke-1px) solid var(--control-line);color:var(--gold)}.row{display:flex;border-radius:0;align-items:center;justify-content:space-between;gap:var(--space-10px);text-align:left;width:100%;background:none;border:0;border-bottom:var(--stroke-1px) solid var(--line);padding:var(--space-12px) 0;min-height:var(--size-44px)}.row:last-child{border-bottom:0}.row small{display:block;margin-top:var(--space-4px)}.eyebrow{color:var(--gold);font-size:var(--type-size-12px);letter-spacing:var(--letter-spacing-0px)}.card-art{margin:var(--space-12px) auto;text-align:center;max-width:100%}.card-art img{display:block;width:100%;max-height:var(--size-350px);object-fit:contain;margin:auto}.card-art figcaption{font-size:var(--type-size-12px);color:var(--muted);margin-top:var(--space-4px)}label{display:block;color:var(--muted);margin:var(--space-12px) 0}select{display:block;width:100%;background:var(--bg);border:var(--stroke-1px) solid var(--control-line);border-radius:var(--radius-8px);padding:var(--space-12px);margin-top:var(--space-6px)}
 .card-art>img,.daily-reveal-card>img,.history-previews img,.card-tile img,.lightbox-figure img{border-radius:var(--radius-8px)}
 
-.primary:is(button, a), .onboarding-start {
+.primary:is(button, a, .daily-cover-label), .onboarding-start {
   border: 0;
   background: #eab261 url('../assets/onboarding/bottom.png') center 68% / 155% auto no-repeat;
   color: var(--ink);
   font-weight: 700;
 }
-.primary:is(button, a) {
+.primary:is(button, a, .daily-cover-label) {
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -15,8 +15,8 @@
 }
 
 /* Keep the engraved ends at their original proportions on full-width buttons. */
-.primary:is(button, a)::before,
-.primary:is(button, a)::after {
+.primary:is(button, a, .daily-cover-label)::before,
+.primary:is(button, a, .daily-cover-label)::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -27,11 +27,11 @@
   background: url('../assets/onboarding/bottom.png') -64px 68% / 364px auto no-repeat;
   pointer-events: none;
 }
-.primary:is(button, a)::before {
+.primary:is(button, a, .daily-cover-label)::before {
   left: 0;
   mask-image: linear-gradient(to right, black 62%, transparent);
 }
-.primary:is(button, a)::after {
+.primary:is(button, a, .daily-cover-label)::after {
   right: 0;
   background-position: calc(100% + 64px) 68%;
   mask-image: linear-gradient(to left, black 62%, transparent);

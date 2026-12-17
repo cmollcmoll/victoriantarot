@@ -1,11 +1,16 @@
-import {track} from './analytics.js';import {dateKey,formatDate,draw,daily} from './modules/tarot.js';import {load,save,pruneHistory} from './storage.js';import {init,user,telegram} from './integrations/telegram.js';import {tabs,icons,cardOutline,spreadIcons} from './navigation.js';
+import {track} from './analytics.js';import {dateKey,formatDate,draw,daily} from './modules/tarot.js';import {load,save,pruneHistory} from './storage.js';import {init,user,telegram} from './integrations/telegram.js';import {tabs,icons,cardOutline} from './navigation.js';
 const launchTab=new URLSearchParams(location.search).get('screen')==='spreads'?'spreads':'daily';
 const app=document.querySelector('#app'),nav=document.querySelector('#nav');const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()};const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let store;try{store=localStorage}catch{}const key='lvt.v1.'+(user?.id??'guest');const state=load(store,key);state.lang??=(user?.language_code??navigator.language).startsWith('ru')?'ru':'en';let locales,deck,cards,meanings,positionTexts,spreads,tab=window.location.hash==='#settings'?'settings':launchTab,views={spreads:null,history:null,settings:null},storageOK=true,lastDay;
 const t=k=>locales[state.lang][k]??k, l=x=>x?.[state.lang]??'', card=id=>cards.find(c=>c.id===id), today=()=>dateKey(new Date(),state.zone), date=k=>formatDate(k,state.lang), persist=()=>{pruneHistory(state,today());storageOK=save(store,key,state)}, txt=x=>esc(x||t('missing')), title=x=>`<h1>${esc(x)}</h1>`, btn=(label,action,value='',cls='')=>`<button class="${cls}" data-action="${action}" data-value="${esc(value)}">${esc(label)}</button>`, panel=(heading,body)=>`<section class="panel"><h2>${esc(heading)}</h2>${body}</section>`;
-function image(c,zoom=false){
+function image(c,zoom=false,reveal=null){
   const path=c?c.image:deck.back;
-  const art=`<img src="${esc(path||deck.placeholder)}" alt="${esc(path?(c?l(c.name):t('open')):t('placeholder'))}">`;
-  const content=zoom&&c?`<button type="button" class="card-zoom" data-action="card-zoom" data-value="${esc(c.id)}" aria-label="${esc(t('enlargeCard').replace('{name}',()=>l(c.name)))}">${art}</button>`:art;
+  const art=`<img src="${esc(path||deck.placeholder)}" alt="${esc(reveal?'':path?(c?l(c.name):t('open')):t('placeholder'))}"${reveal?' width="768" height="1326"':''}>`;
+  let content=art;
+  if(reveal){
+    content=`<button type="button" class="spread-reveal-target" data-action="reveal" data-value="${reveal.index}" aria-label="${esc(t('open')+' — '+reveal.position)}">${art}</button>`;
+  }else if(zoom&&c){
+    content=`<button type="button" class="card-zoom" data-action="card-zoom" data-value="${esc(c.id)}" aria-label="${esc(t('enlargeCard').replace('{name}',()=>l(c.name)))}">${art}</button>`;
+  }
   return `<figure class="card-art">${content}${path?'':`<figcaption>${esc(t('placeholder'))}</figcaption>`}</figure>`;
 }
 function showCardZoom(id){
@@ -27,7 +32,7 @@ let previewCardOpened=false;
 function dailyScreen(){
   const day=today();
   const id=replayDailyReveal&&!previewCardOpened?null:state.daily[day];
-  const hero=id?dailyContent(id,views.daily===true)+btn(t('share'),'share','daily:'+day,'primary'):image(null)+btn(t('open'),'daily-open','','primary');
+  const hero=id?dailyContent(id,views.daily===true)+btn(t('share'),'share','daily:'+day,'primary'):`<div class="daily-card-cover">${image(null)}<button type="button" class="daily-cover-action" data-action="daily-open" aria-label="${esc(t('open'))}"><span class="primary daily-cover-label">${esc(t('openCover'))}</span></button></div>`;
   const replay=id&&replayDailyReveal
     ?btn(state.lang==='ru'?'Показать рубашку':'Show card back','daily-replay','','quiet'):'';
   return `<div class="hero">${hero}${replay}</div>`;
@@ -43,11 +48,13 @@ function historyRow(h){
   }).join(''):'';
   return `<button class="row" data-action="record" data-value="${esc(h.id)}"><span class="history-entry-name"><strong>${esc(customName||name)}</strong>${customName&&h.spread!=='work'?`<small>${esc(name)}</small>`:''}${inHistory?'':`<small>${esc(date(h.date))}</small>`}</span>${previews?`<span class="history-previews">${previews}</span>`:''}<span aria-hidden="true">›</span></button>`;
 }
-function spreadGrid(spread,ids,revealed){
-  return `<div class="eyebrow">${revealed} / ${spread.count}</div><div class="spread-grid">${spread.order.map((pid,index)=>{
+function spreadGrid(spread,ids,revealed=null){
+  return `<div class="eyebrow">${revealed?.length??spread.count} / ${spread.count}</div><div class="spread-grid">${spread.order.map((pid,index)=>{
     const position=spread.positions.find(item=>item.id===pid);
-    const revealedCard=index<revealed?card(ids[index]):null;
-    return `<div><small>${esc(l(position.name))}</small>${image(revealedCard,true)}${revealedCard?`<strong>${esc(l(revealedCard.name))}</strong>`:''}</div>`;
+    const visible=revealed===null||revealed.includes(index);
+    const revealedCard=visible?card(ids[index]):null;
+    const reveal=visible?null:{index,position:l(position.name)};
+    return `<div><small>${esc(l(position.name))}</small>${image(revealedCard,true,reveal)}${revealedCard?`<strong>${esc(l(revealedCard.name))}</strong>`:''}</div>`;
   }).join('')}</div>`;
 }
 const spreadName=entry=>typeof entry?.name==='string'?entry.name.trim():'';
@@ -66,7 +73,7 @@ function spreadResult(h,showGrid=false){
   const spread=spreads.find(item=>item.id===h.spread);
   if(!spread)return '';
   const hasMeaningFallback=['relationships','work'].includes(spread.id);
-  const grid=showGrid?spreadGrid(spread,h.cards,spread.count):'';
+  const grid=showGrid?spreadGrid(spread,h.cards):'';
   const readings=spread.order.map((pid,index)=>{
     const drawnCard=card(h.cards[index]);
     const position=spread.positions.find(item=>item.id===pid);
@@ -88,7 +95,23 @@ function spreadNameField(view){
     <p id="spread-name-help">${esc(help)}</p>
   </section>`;
 }
-function spreadScreen(){const v=views.spreads;if(v?.record){const h=state.history.find(h=>h.id===v.record);return h?spreadResult(h,true):''};const s=spreads.find(s=>s.id===v?.id);if(!s)return spreads.filter(spread=>spread.id!=='three-cards').map(s=>`<button class="catalog panel" data-action="spread-detail" data-value="${esc(s.id)}"><h2>${esc(l(s.name))}</h2><p class="catalog-description"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${spreadIcons[s.id]??icons.spreads}</svg><span>${esc(l(s.description))}</span></p><span class="arrow">→</span></button>`).join('');if(v.session&&state.session?.spread===s.id){const a=state.session;return spreadGrid(s,a.cards,a.revealed)+btn(t('next'),'reveal','','primary')};return (isNamedSpread(s.id)?'':`<p>${esc(l(s.description))}</p>`)+panel(t('position'),s.order.map((pid,index)=>`<p class="spread-position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">${cardOutline}<text x="12" y="12" text-anchor="middle" dominant-baseline="central" fill="currentColor" stroke="none" font-size="9">${index+1}</text></svg>${esc(l(s.positions.find(p=>p.id===pid).name))}</p>`).join(''))+(isNamedSpread(s.id)?spreadNameField(v):`<section class="panel spread-instructions"><p>${esc(t('spreadQuestionIntro'))}</p></section>`)+btn(state.session?.spread===s.id?t('resume'):t('start'),'start',s.id,'primary')}
+const spreadArtwork={
+  relationships:{file:'dating.png',width:430,height:384},
+  work:{file:'work.png',width:476,height:392}
+};
+function spreadCatalog(){
+  const entries=spreads.filter(spread=>spread.id!=='three-cards').map(spread=>{
+    const art=spreadArtwork[spread.id];
+    const illustration=art?`<img class="catalog-art" src="assets/ui/${art.file}" width="${art.width}" height="${art.height}" alt="">`:'';
+    return `<button type="button" class="catalog panel${art?' catalog-illustrated':''}" data-action="spread-detail" data-value="${esc(spread.id)}">
+      <span class="catalog-title">${esc(l(spread.name))}</span>
+      <span class="catalog-description">${esc(l(spread.description))}</span>
+      ${illustration}
+    </button>`;
+  });
+  return `<div class="spread-catalog">${entries.join('')}</div>`;
+}
+function spreadScreen(){const v=views.spreads;if(v?.record){const h=state.history.find(h=>h.id===v.record);return h?spreadResult(h,true):''};const s=spreads.find(s=>s.id===v?.id);if(!s)return spreadCatalog();if(v.session&&state.session?.spread===s.id){const a=state.session;return spreadGrid(s,a.cards,a.revealed)+btn(t('next'),'reveal','','primary')};return (isNamedSpread(s.id)?'':`<p>${esc(l(s.description))}</p>`)+panel(t('position'),s.order.map((pid,index)=>`<p class="spread-position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">${cardOutline}<text x="12" y="12" text-anchor="middle" dominant-baseline="central" fill="currentColor" stroke="none" font-size="9">${index+1}</text></svg>${esc(l(s.positions.find(p=>p.id===pid).name))}</p>`).join(''))+(isNamedSpread(s.id)?spreadNameField(v):`<section class="panel spread-instructions"><p>${esc(t('spreadQuestionIntro'))}</p></section>`)+btn(state.session?.spread===s.id?t('resume'):t('start'),'start',s.id,'primary')}
 function historyScreen(){
   const h=state.history.find(record=>record.id===views.history);
   if(h)return h.type==='spread'?spreadResult(h):`<p>${esc(date(h.date))}</p>`+dailyContent(h.cards[0],views.daily===true)+btn(t('share'),'share',h.id,'primary');
@@ -119,7 +142,7 @@ function settingsScreen(){
       panel(t('about'),paragraphs('notice'))+`<section class="panel">${links}</section>`;
   }
   if(aboutPages.includes(v))return `<section class="panel">${paragraphs(v)}</section>`;
-  const zones=[...new Set([state.zone,'UTC',...availableTimeZones()])];return `<p>${esc([user?.first_name,user?.last_name].filter(Boolean).join(' ')||t('guest'))}</p><section class="panel"><label>${t('language')}<select id="language"><option value="ru" ${state.lang==='ru'?'selected':''}>Русский</option><option value="en" ${state.lang==='en'?'selected':''}>English</option></select></label><label>${t('zone')}<select id="zone">${zones.map(z=>`<option ${z===state.zone?'selected':''}>${esc(z)}</option>`).join('')}</select></label></section>`+panel(t('deck'),`<a class="row deck-link" href="cards-preview.html?lang=${state.lang}"><span>${esc(t('aboutTitle'))}</span><span aria-hidden="true">›</span></a>`)+panel(t('support'),btn(t('support'),'settings-view','support','row')+btn(t('about'),'settings-view','about','row'))}
+  const zones=[...new Set([state.zone,'UTC',...availableTimeZones()])];return `<img class="settings-illustration" src="assets/ui/lvt-group.png" width="744" height="613" alt=""><p>${esc([user?.first_name,user?.last_name].filter(Boolean).join(' ')||t('guest'))}</p><section class="panel"><label>${t('language')}<select id="language"><option value="ru" ${state.lang==='ru'?'selected':''}>Русский</option><option value="en" ${state.lang==='en'?'selected':''}>English</option></select></label><label>${t('zone')}<select id="zone">${zones.map(z=>`<option ${z===state.zone?'selected':''}>${esc(z)}</option>`).join('')}</select></label></section>`+panel(t('deck'),`<a class="row deck-link" href="cards-preview.html?lang=${state.lang}"><span>${esc(t('aboutTitle'))}</span><span aria-hidden="true">›</span></a>`)+panel(t('support'),btn(t('support'),'settings-view','support','row')+btn(t('about'),'settings-view','about','row'))}
 function screenTitle(){
   if(tab==='settings'&&aboutPages.includes(views.settings))return t(views.settings+'Title');
   if(tab==='settings'&&['about','support'].includes(views.settings))return t(views.settings);
@@ -254,7 +277,10 @@ async function advanceOnboarding(skip=false){
   const heading=app.querySelector('h1');
   if(heading){heading.tabIndex=-1;heading.focus()}
 }
-function render(){lastDay=today();if(pruneHistory(state,lastDay))storageOK=save(store,key,state);if(shouldShowOnboarding()){renderOnboarding();return}app.classList.remove('app-onboarding');nav.hidden=false;document.documentElement.lang=state.lang;app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}<footer><div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}</footer></main>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
+function render(){lastDay=today();if(pruneHistory(state,lastDay))storageOK=save(store,key,state);if(shouldShowOnboarding()){renderOnboarding();return}app.classList.remove('app-onboarding');nav.hidden=false;document.documentElement.lang=state.lang;app.innerHTML=`${screenHeader()}<main${tab==='daily'?' class="daily-screen"':''}>${({daily:dailyScreen,spreads:spreadScreen,history:historyScreen,settings:settingsScreen}[tab])()}${!storageOK?`<p role="alert">${t('storageError')}</p>`:''}</main><footer class="app-footer">
+    <img class="footer-logo" src="assets/ui/logo-h.png" width="496" height="134" alt="">
+    <div class="deck-name">© ${esc(l(deck.name))}</div>${esc(deck.copyright)}
+  </footer>`;nav.innerHTML=tabs.map(key=>{const k=key==='profile'?'settings':key;return `<button data-action="tab" data-value="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">${icons[k]??icons[key]}</svg><span>${t(k)}</span></button>`}).join('');}
 function record(h){if(!state.history.some(x=>x.id===h.id))state.history.unshift(h)}
 async function share(id){
   const day=id.startsWith('daily:')?id.slice('daily:'.length):null;
@@ -283,7 +309,7 @@ async function animateRevealWithHand(art, drawnCard, speed=1){
   }
   if(!art.isConnected)return false;
 
-  const cardBody=document.createElement('div');
+  const cardBody=document.createElement('span');
   cardBody.className='daily-reveal-card';
   nextFace.className='daily-reveal-front';
   nextFace.alt=l(drawnCard.name);
@@ -339,16 +365,21 @@ async function revealDailyCard(button){
   }
 }
 
-async function revealSpreadCard(button){
+let revealingSpread=false;
+async function revealSpreadCard(value){
   const session=state.session;
-  if(tab!=='spreads'||!views.spreads?.session||session?.spread!==views.spreads.id)return;
+  if(revealingSpread||tab!=='spreads'||!views.spreads?.session||session?.spread!==views.spreads.id)return;
   const spread=spreads.find(item=>item.id===session.spread);
   if(!spread)return;
 
-  button.disabled=true;
-  const index=session.revealed++;
+  const index=value===''?session.cards.findIndex((_,index)=>!session.revealed.includes(index)):Number(value);
+  if(!Number.isInteger(index)||index<0||index>=spread.count||session.revealed.includes(index))return;
+
+  revealingSpread=true;
+  for(const button of app.querySelectorAll('[data-action="reveal"]'))button.disabled=true;
+  session.revealed.push(index);
   const art=app.querySelectorAll('.spread-grid .card-art')[index];
-  if(session.revealed===spread.count){
+  if(session.revealed.length===spread.count){
     const result={id:'spread:'+(globalThis.crypto?.randomUUID?.()??Date.now()),type:'spread',spread:spread.id,date:today(),cards:session.cards};
     const name=spreadName(session);
     if(name){
@@ -364,7 +395,12 @@ async function revealSpreadCard(button){
   }
   persist();
 
-  const animated=await animateRevealWithHand(art,card(session.cards[index]),1.75);
+  let animated;
+  try{
+    animated=await animateRevealWithHand(art,card(session.cards[index]),1.75);
+  }finally{
+    revealingSpread=false;
+  }
   if(tab==='spreads'&&art?.isConnected){
     render();
     if(!animated)animateCard(app.querySelectorAll('.spread-grid .card-art')[index]);
@@ -379,7 +415,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-acti
 }if(a==='card-zoom'){showCardZoom(v);return}if(a==='share'){await share(v);return}if(a==='tab'){tab=v==='profile'?'settings':v;if(tab==='daily')track('daily_screen_viewed');if(tab==='spreads')track('spread_list_viewed');window.scrollTo(0,0)}if(a==='back'){views[tab]=tab==='settings'&&aboutPages.includes(views.settings)?'about':null;window.scrollTo(0,0)}if(a==='daily-open'){await revealDailyCard(b);return}if(a==='daily-replay'){previewCardOpened=false;render();return}if(a==='extended'){
   if(tab==='daily')track('daily_extended_clicked');
   views.daily=true;
-}if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:0};const name=app.querySelector('#spread-name');if(name)state.session.name=name.value.trim();views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard(b);return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view'){views.settings=v;window.scrollTo(0,0)}persist();render()});
+}if(a==='spread-detail')views.spreads={id:v};if(a==='start'){const s=spreads.find(s=>s.id===v);if(!s)return;track('spread_started',{spread_type:s.id});if(state.session?.spread!==v)state.session={spread:v,cards:draw(cards,s.count),revealed:[]};const name=app.querySelector('#spread-name');if(name)state.session.name=name.value.trim();views.spreads={id:v,session:true}}if(a==='reveal'){await revealSpreadCard(v);return}if(a==='record'){tab='history';views.history=v;window.scrollTo(0,0)}if(a==='settings-view'){views.settings=v;window.scrollTo(0,0)}persist();render()});
 app.addEventListener('input',e=>{
   if(e.target.id==='spread-name')views.spreads.name=e.target.value;
 });

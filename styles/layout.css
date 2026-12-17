@@ -34,3 +34,25 @@ footer .deck-name{margin-bottom:var(--space-12px);color:var(--gold);text-transfo
 .screen-header + main > :first-child{
   margin-top:0;
 }
+
+#app:not(.app-onboarding) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding-bottom: calc(var(--size-68px) + var(--stroke-1px) + env(safe-area-inset-bottom));
+}
+.app-footer {
+  margin: auto calc(-1 * var(--app-gutter)) 0;
+  min-height: min(59vw, 350px);
+  padding: var(--space-30px) max(var(--app-gutter), 14%) max(74px, min(22vw, 135px));
+  background: url('../assets/ui/footer.png') center bottom / 100% auto no-repeat;
+}
+.app-footer .footer-logo {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  margin: 0 auto var(--space-16px);
+}
+.app-footer .deck-name {
+  margin-bottom: var(--space-6px);
+}

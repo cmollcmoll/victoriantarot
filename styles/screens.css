@@ -1,12 +1,10 @@
-.hero{text-align:center;margin-top:var(--space-22px)}.hero>.card-art{width:70%;perspective:var(--size-900px)}.hero>.card-art img{max-height:none;height:auto}.card-name{color:var(--gold);font-size:var(--type-size-28px)}.catalog{display:block;width:100%;min-height:var(--size-150px);color:var(--text);position:relative;padding-right:var(--space-38px)}.catalog h2{margin:var(--space-12px) 0}.arrow{position:absolute;right:15px;top:50%;color:var(--gold)}.spread-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-12px);margin:var(--space-20px) 0;text-align:center}.spread-grid>div{min-width:0;display:flex;flex-direction:column;align-items:center}.spread-grid small{min-height:var(--size-34px)}.spread-grid strong{font-size:var(--type-size-12px);overflow-wrap:anywhere}.spread-grid .card-art{width:100%}.spread-grid figcaption{font-size:var(--type-size-12px)}.result-card{display:flex;gap:var(--space-14px);align-items:flex-start}.result-card figure{width:var(--size-84px);flex:none;margin:0}.result-card>div{min-width:0}@media(max-width:350px){#app{--app-gutter:12px}nav button{font-size:var(--type-size-12px)}.panel{padding:var(--space-12px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.hero{text-align:center;margin-top:var(--space-22px)}.hero>.card-art{width:70%;perspective:var(--size-900px)}.hero>.card-art img{max-height:none;height:auto}.card-name{color:var(--gold);font-size:var(--type-size-28px)}.spread-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-12px);margin:var(--space-20px) 0;text-align:center}.spread-grid>div{min-width:0;display:flex;flex-direction:column;align-items:center}.spread-grid small{min-height:var(--size-34px)}.spread-grid strong{font-size:var(--type-size-12px);overflow-wrap:anywhere}.spread-grid .card-art{width:100%}.spread-grid figcaption{font-size:var(--type-size-12px)}.result-card{display:flex;gap:var(--space-14px);align-items:flex-start}.result-card figure{width:var(--size-84px);flex:none;margin:0}.result-card>div{min-width:0}@media(max-width:350px){#app{--app-gutter:12px}nav button{font-size:var(--type-size-12px)}.panel{padding:var(--space-12px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .daily-screen>.hero>.card-art:first-child{margin-top:0}
 .spread-instructions{text-align:center}
 .spread-instructions>p{margin:0}
 .spread-position{display:flex;align-items:center;gap:var(--space-8px)}
 .spread-position svg{flex:none;width:var(--size-22px);height:var(--size-22px);color:var(--gold)}
-.catalog-description{display:flex;align-items:flex-start;gap:var(--space-8px)}
-.catalog-description svg{flex:none;width:var(--size-22px);height:var(--size-22px);color:var(--gold)}
 .history-previews{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:var(--space-4px);margin-inline-start:auto;max-width:50%}
 .history-previews img{display:block;width:var(--size-26px);height:var(--size-44px);object-fit:contain}
 .history-date{font-family:inherit;font-size:var(--type-size-12px);color:var(--muted);margin:0}
@@ -52,7 +50,7 @@ select:is(#language,#zone){
   transform-origin:right center;
   transform:rotate(25deg);
 }
-.daily-reveal-card{position:relative;transform-style:preserve-3d}
+.daily-reveal-card{display:block;position:relative;transform-style:preserve-3d}
 .daily-reveal-card>img{backface-visibility:hidden}
 .daily-reveal-card>img.daily-reveal-front{position:absolute;inset:0;width:100%;height:100%;transform:rotateY(180deg)}
 .spread-name-field input{width:100%;min-height:var(--size-44px);padding:var(--space-10px) var(--space-12px);border:var(--stroke-1px) solid var(--control-line);border-radius:var(--radius-8px);background:var(--panel);color:var(--text);font:inherit;font-size:var(--type-size-16px)}
@@ -69,3 +67,125 @@ select:is(#language,#zone){
 .card-zoom-close{position:absolute;top:6px;right:12px;width:var(--size-44px);height:var(--size-44px);border:0;border-radius:var(--radius-8px);background:var(--panel);color:var(--gold);font-size:var(--icon-size-card-close);line-height:var(--line-height-1)}
 .support-link{text-align:center;text-decoration:none}
 .support-link:focus-visible{outline:var(--stroke-2px) solid var(--gold);outline-offset:var(--space-2px)}
+
+.spread-reveal-target {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-8px);
+  background: transparent;
+}
+
+.spread-reveal-target img {
+  height: auto;
+  aspect-ratio: 768 / 1326;
+}
+
+.spread-catalog {
+  display: grid;
+  padding-top: var(--size-34px);
+  gap: var(--space-14px);
+}
+.catalog {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-16px);
+  width: 100%;
+  min-height: var(--size-150px);
+  margin: 0;
+  overflow: hidden;
+  color: var(--text);
+}
+.catalog-illustrated {
+  aspect-ratio: 1.72;
+}
+.catalog-title,
+.catalog-description {
+  position: relative;
+  z-index: 1;
+}
+.catalog-title {
+  font-size: var(--type-size-22px);
+  line-height: var(--line-height-1-25);
+}
+.catalog-description {
+  display: block;
+  color: var(--muted);
+  font: var(--type-size-14px)/1.45 var(--font-body);
+}
+.catalog-illustrated .catalog-description {
+  width: 39%;
+}
+.catalog-art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 68%;
+  height: 97%;
+  object-fit: contain;
+  object-position: right bottom;
+  pointer-events: none;
+}
+.settings-illustration {
+  display: block;
+  width: min(100%, 372px);
+  height: auto;
+  margin: 0 auto var(--space-16px);
+}
+.daily-card-cover {
+  position: relative;
+  width: 70%;
+  margin: var(--space-20px) auto 0;
+}
+.daily-card-cover .card-art {
+  position: relative;
+  margin: 0;
+  perspective: var(--size-900px);
+}
+.daily-card-cover img {
+  max-height: none;
+  height: auto;
+}
+.daily-card-cover .daily-reveal-front {
+  height: 100%;
+}
+.daily-card-cover .daily-cover-action {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-8px);
+  background: transparent;
+}
+.daily-cover-action .daily-cover-label {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  width: max-content;
+  max-width: 90%;
+  min-width: 52%;
+  margin: 0;
+  transform: translateX(-50%);
+}
+.daily-card-cover:has(.reveal-hand) .daily-cover-action {
+  visibility: hidden;
+}
+@media (max-width: 350px) {
+  .spread-catalog {
+    padding-top: var(--space-16px);
+  }
+  .catalog {
+    gap: var(--space-10px);
+  }
+  .catalog-illustrated .catalog-description {
+    width: 43%;
+  }
+  .catalog-art {
+    width: 62%;
+  }
+}
