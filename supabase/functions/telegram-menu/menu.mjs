@@ -28,17 +28,18 @@ export function replyTo(message, appUrl = defaultAppUrl) {
   const labels = message.from?.language_code?.toLowerCase().startsWith('ru') ? copy.ru : copy.en;
   const chat_id = message.chat.id;
 
+  if (/^\/start(?:@\w+)?\s+about$/.test(text)) {
+    return { chat_id, text: labels.description };
+  }
   if (command === '/start' || command === '/menu') {
     const spreadsUrl = new URL('?screen=spreads', appUrl).href;
     return {
       chat_id,
       text: labels.prompt,
       reply_markup: {
-        resize_keyboard: true,
-        is_persistent: true,
-        keyboard: [
+        inline_keyboard: [
           [{ text: labels.daily, web_app: { url: appUrl } }, { text: labels.spreads, web_app: { url: spreadsUrl } }],
-          [{ text: labels.about }, { text: labels.support }]
+          [{ text: labels.about, url: 'https://t.me/victoriantarotbot?start=about' }, { text: labels.support, url: supportUrl }]
         ]
       }
     };
