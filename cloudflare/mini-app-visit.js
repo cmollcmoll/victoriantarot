@@ -33,12 +33,18 @@ async function verifiedUser(initData, token) {
 export async function recordMiniAppVisit(request, env) {
   if (request.method !== 'POST') return new Response(null, { status: 405 });
   const token = env.TELEGRAM_BOT_TOKEN;
-  if (!token || !env.TELEGRAM_USERS) return new Response(null, { status: 503 });
+  if (!token || !env.TELEGRAM_USERS) {
+    console.error("Telegram visit configuration unavailable");
+    return new Response(null, { status: 503 });
+  }
 
   const initData = await request.text();
   if (!initData || initData.length > 8192) return new Response(null, { status: 400 });
   const user = await verifiedUser(initData, token);
-  if (!user) return new Response(null, { status: 401 });
+  if (!user) {
+    console.warn("Telegram visit credentials rejected");
+    return new Response(null, { status: 401 });
+  }
 
   try {
     await recordTelegramUser(env.TELEGRAM_USERS, user);
